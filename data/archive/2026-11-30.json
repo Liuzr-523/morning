@@ -1,0 +1,393 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T11:39:01+08:00",
+  "generator": "github-actions-rss",
+  "perTag": 5,
+  "news": [
+    {
+      "title": "How Intentful uses dots to make more time for growth",
+      "sum": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "A more tailored Google Search that’s uniquely yours",
+      "sum": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "腾讯：Hy-Embodied-Apexio-1.0 发布新模型（开源权重）",
+      "sum": "发布于 2026-11-27 · 模型 · 0 下载",
+      "url": "https://hf-mirror.com/models/tencent/Hy-Embodied-Apexio-1.0",
+      "source": "腾讯",
+      "tag": "ai"
+    },
+    {
+      "title": "微软：CogACT2-RoboTwin-CleanRandom 发布新模型（开源权重）",
+      "sum": "发布于 2026-11-26 · 模型 · 11 下载",
+      "url": "https://hf-mirror.com/models/microsoft/CogACT2-RoboTwin-CleanRandom",
+      "source": "微软",
+      "tag": "ai"
+    },
+    {
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "sum": "",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "微软：CogACT2-RoboTwin-Clean 发布新模型（开源权重）",
+      "sum": "发布于 2026-11-26 · 模型 · 10 下载",
+      "url": "https://hf-mirror.com/models/microsoft/CogACT2-RoboTwin-Clean",
+      "source": "微软",
+      "tag": "ai"
+    },
+    {
+      "title": "OpenAI and Cisco introduce Shirudo",
+      "sum": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
+      "url": "https://openai.com/index/introducing-shirudo",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+      "sum": "SuperNav-1.5 uses an agent-built spatial memory and agent-guided relocalization to enable efficient multi-session robot navigation to successive objec",
+      "url": "https://hf-mirror.com/papers/2611.29912",
+      "source": "arXiv · 2611.29912",
+      "tag": "ai"
+    },
+    {
+      "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+      "sum": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We ",
+      "url": "https://hf-mirror.com/papers/2611.32172",
+      "source": "arXiv · 2611.32172",
+      "tag": "ai"
+    },
+    {
+      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training",
+      "sum": "BaseRSI internalizes harness improvements into a base model's weights through training-free, block-wise activation-guided edits, enabling recursive se",
+      "url": "https://hf-mirror.com/papers/2611.24578",
+      "source": "arXiv · 2611.24578",
+      "tag": "ai"
+    },
+    {
+      "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+      "sum": "Maco-RL scales mixed-task reinforcement learning through quota-based asynchronous rollout scheduling and Tri-Buffer Sampling, stabilizing training, al",
+      "url": "https://hf-mirror.com/papers/2611.34703",
+      "source": "arXiv · 2611.34703",
+      "tag": "ai"
+    },
+    {
+      "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+      "sum": "RoboHarness-RL improves compact open-weight vision-language models for robot manipulation through agentic reinforcement learning with tool calls and h",
+      "url": "https://hf-mirror.com/papers/2611.32016",
+      "source": "arXiv · 2611.32016",
+      "tag": "ai"
+    },
+    {
+      "title": "Endogenous and Exogenous Memory for World Action Models",
+      "sum": "EM-WAM combines goal-driven and event-driven memories to help world action models retain relevant past information and react to unexpected events duri",
+      "url": "https://hf-mirror.com/papers/2611.35690",
+      "source": "arXiv · 2611.35690",
+      "tag": "ai"
+    },
+    {
+      "title": "Agent Learning from Single-Feedback Deployment Experience",
+      "sum": "A testbed for sequential workspace and AI research tasks enables a self-rewarded exploration method that improves small self-hosted LLM assistants fro",
+      "url": "https://hf-mirror.com/papers/2611.35765",
+      "source": "arXiv · 2611.35765",
+      "tag": "ai"
+    },
+    {
+      "title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
+      "sum": "Scientific discovery requires revisiting the hypotheses in light of new evidence and identifying promising directions beyond those already explored. H",
+      "url": "https://hf-mirror.com/papers/2611.25214",
+      "source": "arXiv · 2611.25214",
+      "tag": "ai"
+    },
+    {
+      "title": "工信部：10月户均流量25.28GB创新高",
+      "sum": "据“工信微报”微信公众号消息，工业和信息化部30日发布2026年前10个月通信业经济运行情况。前10个月，通信业运行基本平稳。电信业务总量稳步增长，移动互联网接入流量延续较快增势，",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739971.shtml",
+      "source": "中新网",
+      "tag": "tech"
+    },
+    {
+      "title": "连摸鼻子都可能出错？航天员在轨一年，身体要过多少关？",
+      "sum": "近日，神舟二十四号载人飞行任务新闻发布会，公布航天员朱杨柱将执行我国首次一年期在轨驻留试验任务。今年5月25日，神舟二十三号航天员乘组进驻空间站，作为指令长，朱杨柱已在轨工作半年",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739845.shtml",
+      "source": "中新网社会",
+      "tag": "tech"
+    },
+    {
+      "title": "美媒曝：伊朗曾用“星链”协助打击美军，马斯克怒了",
+      "sum": "据美国《华盛顿邮报》28日援引相关人士的话报道称，伊朗曾于3月初使用“星链”卫星通信系统辅助其对美军的军事打击，这一消息令美国太空探索技术公司首席执行官埃隆·马斯克“怒不可遏”",
+      "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739688.shtml",
+      "source": "中新网国际",
+      "tag": "tech"
+    },
+    {
+      "title": "中俄经贸往来升温 专家建议延伸产业链合作",
+      "sum": "俄罗斯会展企业ITE集团首席执行官德米特里近日在广州表示，在他看来，真正值得中国企业关注的已不是俄罗斯“有没有市场”，而是在汽车、智能手机、工程机械、工业设备等主力品类中，中国供给",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739763.shtml",
+      "source": "中新网财经",
+      "tag": "tech"
+    },
+    {
+      "title": "奥运冠军侯志慧：精神的力量能够推动人突破自我",
+      "sum": "“中华体育精神是‘顽强拼搏’背后无数次‘再顶一下’的坚持，是‘科学求实’前提下拼尽全力却不盲目硬扛的清醒，更是一代代体育人薪火相传的‘为国争光’的信念与担当。”举重奥运冠军侯志慧这",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739776.shtml",
+      "source": "中新网体育",
+      "tag": "tech"
+    },
+    {
+      "title": "机构与中长期资金年内净买入A股近8500亿元",
+      "sum": "记者从中国证监会了解到，今年以来，公募基金、券商自营、各类养老金、保险资金等机构投资者和中长期资金积极入市，合计净买入A股近8500亿元。10月初以来，相关资金逆势净买入约2800",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739959.shtml",
+      "source": "中新网",
+      "tag": "fin"
+    },
+    {
+      "title": "拿什么捆住恶意差评的“黑手”",
+      "sum": "◆网络评价本是供消费者参考、商家接受监督的信用标尺，某些情况下却异化为可以“判店死刑”的工具。恶意差评背后，暗藏着职业差评黑产与不正当竞争的影子",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739817.shtml",
+      "source": "中新网社会",
+      "tag": "fin"
+    },
+    {
+      "title": "外媒关注中国经济持续向好多个积极信号",
+      "sum": "全球媒体聚焦 | 外媒关注中国经济持续向好多个积极信号",
+      "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739626.shtml",
+      "source": "中新网国际",
+      "tag": "fin"
+    },
+    {
+      "title": "金价直线拉升 现货黄金一度站上3700美元",
+      "sum": "金价直线拉升",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739922.shtml",
+      "source": "中新网财经",
+      "tag": "fin"
+    },
+    {
+      "title": "“跟着赛事去旅行”：2026黄山马拉松“赛事护照”激活体育文旅消费",
+      "sum": "29日，2026黄山马拉松暨首届亚洲大师马拉松赛在安徽省黄山市鸣枪开赛。跑者杜海楼和太太从香港赶来参赛。他说：“很方便，差不多要5个小时就到了。”",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739582.shtml",
+      "source": "中新网体育",
+      "tag": "fin"
+    },
+    {
+      "title": "水利部：全面推行河长制十年来累计清理河湖库“四乱”问题31.5万个",
+      "sum": "30日上午，国新办就全面推行河长制十周年有关情况举行新闻发布会，水利部副部长祖雷鸣在会上表示，推行河长制十年来，河湖乱象有力遏制、河湖面貌焕然一新",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739970.shtml",
+      "source": "中新网",
+      "tag": "cn"
+    },
+    {
+      "title": "中国·余姚2026四明山越野赛圆满收官",
+      "sum": "11月29日，中国·余姚2026四明山越野赛在余姚四明山区鸣枪开赛，来自国内各地的2000余名越野跑爱好者相聚浙东群山，共赴这场四明之巅的山野征途",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739720.shtml",
+      "source": "中新网体育",
+      "tag": "cn"
+    },
+    {
+      "title": "历时10年编纂 《岭南园林》丛书出版发布",
+      "sum": "《岭南园林》丛书新书发布、岭南园林学术活动暨2026年中国城市规划年会绿美广州分会场活动28日在广州市云溪植物园举办",
+      "url": "https://www.chinanews.com.cn/cul/2026/11-29/10739500.shtml",
+      "source": "中新网文化",
+      "tag": "cn"
+    },
+    {
+      "title": "给教材划清商业边界 为成长把好内容关",
+      "sum": "教育部在深入调研与广泛征求意见基础上，近日研究形成了《教材管理条例(征求意见稿)》，拟将教材规划、编写、审核、出版、发行、选用、使用等全流程纳入管理范畴，明确加强教材编审队伍建设，",
+      "url": "https://www.chinanews.com.cn/edu/2026/11-26/10738023.shtml",
+      "source": "中新网教育",
+      "tag": "cn"
+    },
+    {
+      "title": "银价回撤近七成，幅度近黄金两倍，为何超跌？",
+      "sum": "作者：齐琦",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739972.shtml",
+      "source": "中新网",
+      "tag": "cn"
+    },
+    {
+      "title": "韩国一中学发生持刀袭击事件：校外人员闯入办公室行凶致3人受伤",
+      "sum": "据韩联社报道，韩国世宗市一所中学当地时间30日上午发生持刀袭击事件，一名校外人员闯入学校行政办公室并持凶器袭击校内人员，造成3人受伤",
+      "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739945.shtml",
+      "source": "中新网",
+      "tag": "intl"
+    },
+    {
+      "title": "水、电、治安：南非约堡新市长上任“三把火”",
+      "sum": "南非最大城市约翰内斯堡新任市长赫尔曼·马沙巴29日走访水库、变电站和内城区，摸底长期困扰当地居民的供水、供电和治安问题",
+      "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739809.shtml",
+      "source": "中新网国际",
+      "tag": "intl"
+    },
+    {
+      "title": "直线拉升！黄金，大涨→",
+      "sum": "11月30日亚洲早盘交易时段，国际黄金现货价格一度突破每盎司3700美元，日内涨近1.4%，这也是现货金价近两周来首次站上这一整数关口",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739884.shtml",
+      "source": "中新网财经",
+      "tag": "intl"
+    },
+    {
+      "title": "国际乒联混团世界杯成都开赛 中国队一日双赛轻松晋级",
+      "sum": "2026年成都国际乒联混合团体世界杯(“成都混团世界杯”)29日开赛。中国队一日双赛，在小组赛中先后以8:1战胜巴西队、印度队，取得两连胜",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739773.shtml",
+      "source": "中新网体育",
+      "tag": "intl"
+    },
+    {
+      "title": "星火照亮征程 军旅舞剧《我是一个兵》南昌首演",
+      "sum": "28日晚，军旅舞剧《我是一个兵》在江西南昌首演，该剧以少共国际师英雄部队为创作蓝本，聚焦少年战士在烽火岁月中的淬炼成长，用舞蹈艺术诠释强军精神",
+      "url": "https://www.chinanews.com.cn/cul/2026/11-29/10739517.shtml",
+      "source": "中新网文化",
+      "tag": "intl"
+    },
+    {
+      "title": "第二届新时代党的基层组织建设研讨会在京举办",
+      "sum": "中国人民大学近日在北京举办第二届新时代党的基层组织建设研讨会。会议以“学习贯彻党的二十届五中全会精神，创新推进新形势下基层党组织建设”为主题，来自高校、党校系统的专家学者和各领域党",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739968.shtml",
+      "source": "中新网",
+      "tag": "edu"
+    },
+    {
+      "title": "“星润童心”慈善项目落地广州市天河区启慧学校",
+      "sum": "2026年广州市天河区启慧学校亲子融合趣味运动会暨普特融合嘉年华28日在广州举行。活动现场，由广东省星河湾慈善基金会、广州市教育基金会共同支持的“星润童心”慈善项目正式启动，落地天",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739756.shtml",
+      "source": "中新网社会",
+      "tag": "edu"
+    },
+    {
+      "title": "巴西帕尔梅拉斯队第四次夺得南美解放者杯冠军",
+      "sum": "当地时间11月28日晚，2026年南美解放者杯决赛在乌拉圭首都蒙得维的亚举行。巴西帕尔梅拉斯队以1比0击败阿根廷拉普拉塔大学生队夺冠",
+      "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739530.shtml",
+      "source": "中新网国际",
+      "tag": "edu"
+    },
+    {
+      "title": "海内外高校跑者以跑会友 2026高百接力赛总决赛在沪举行",
+      "sum": "2026高校百英里接力赛(以下简称“高百接力赛”)总决赛29日在上海徐汇西岸鸣枪开跑。80余支海内外顶尖高校赛队齐聚申城，展开一场总距离160公里的团队较量",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739680.shtml",
+      "source": "中新网体育",
+      "tag": "edu"
+    },
+    {
+      "title": "主流媒体湾区行暨第四届新闻短视频业务研讨会举办",
+      "sum": "11月28日，由首都青年编辑记者协会、南方都市报社、中国传媒大学新闻传播学部、中国报业协会行业报分会共同主办的“行走湾区·读懂亚太——主流媒体湾区行暨第四届新闻短视频业务研讨会”在",
+      "url": "https://www.chinanews.com.cn/cul/2026/11-28/10739215.shtml",
+      "source": "中新网文化",
+      "tag": "edu"
+    },
+    {
+      "title": "“翼起船政——中国航空工业从船政起飞”主题展览开幕 多件展品首次面向中国公众亮相",
+      "sum": "“翼起船政——中国航空工业从船政起飞”主题展览29日在船政文化景区的铁胁厂开幕。展览中，福州船政局时期的航空工业史料以及航空先驱王助的相关研究资料，多件展品系首次面向中国公众亮相",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739869.shtml",
+      "source": "中新网社会",
+      "tag": "cul"
+    },
+    {
+      "title": "四川阿坝县文旅推介走进广州 对接大湾区客源市场",
+      "sum": "以“四川有个阿坝县·跨粤山海来相见”为主题的推介活动29日在广州举行。此次阿坝县以独立城市文旅品牌形象系统对接粤港澳大湾区客源市场，加快推进“川甘青结合部生态文化旅游目的地”建设",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739762.shtml",
+      "source": "中新网财经",
+      "tag": "cul"
+    },
+    {
+      "title": "2026萨马兰奇杯气排球超级精英总决赛宜宾启幕",
+      "sum": "宜宾长江首城·2026萨马兰奇杯气排球超级精英赛总决赛28日晚在四川省宜宾市兴文石海景区启幕。作为连续第二年落户宜宾的全国性群众体育品牌赛事，本届总决赛延续“公益+文化+旅游+竞技",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739558.shtml",
+      "source": "中新网体育",
+      "tag": "cul"
+    },
+    {
+      "title": "三星堆金面具“掉渣” 用前沿技术为文物找“病根”寻“解药”",
+      "sum": "表面依旧金光闪闪，边缘却已经残损“掉渣”。在三星堆出土的部分金面具上，科研人员发现了残损、碎裂的现象。黄金通常能历经千年不腐坏，可这些金面具为何会出现这样的变化？这是三星堆金器保护",
+      "url": "https://www.chinanews.com.cn/cul/2026/11-30/10739832.shtml",
+      "source": "中新网文化",
+      "tag": "cul"
+    },
+    {
+      "title": "文艺并重、素养为先 2027年艺术类专业省级统考陆续开考",
+      "sum": "2027年艺术类专业省级统考陆续开考，按照各地考试安排，部分省份统考将持续到2027年1月中下旬",
+      "url": "https://www.chinanews.com.cn/edu/2026/11-29/10739535.shtml",
+      "source": "中新网教育",
+      "tag": "cul"
+    },
+    {
+      "title": "全国近百名选手齐聚深汕特别合作区扬桨竞逐",
+      "sum": "2026粤港澳大湾区海洋运动会桨板比赛(简称“赛事”)29日在深圳市深汕特别合作区鲘门街道百安半岛海域开赛。赛事现场，来自粤港澳大湾区、福建、广西等地的近百名选手齐聚碧海之上，在3",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-30/10739963.shtml",
+      "source": "中新网",
+      "tag": "sport"
+    },
+    {
+      "title": "全国24支醒狮队伍齐聚广州争夺狮王桂冠",
+      "sum": "“2026年中国狮王超级挑战赛”29日在广州落下赛幕。作为国家级龙狮顶级赛事，赛事集结全国24支顶尖醒狮队伍同台竞技，以狮为媒、以赛会友，共逐狮王荣誉",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739754.shtml",
+      "source": "中新网社会",
+      "tag": "sport"
+    },
+    {
+      "title": "2026福达揭阳马拉松鸣枪 全国首条“英歌赛道”亮相",
+      "sum": "11月29日6时30分，2026福达揭阳马拉松在揭阳古城潮侨坊鸣枪起跑。来自全国各地的9265名跑者沿串联古城街巷与榕江岸线的赛道，途经南浦渔歌、状元牌坊、中山路百年骑楼、揭阳学宫",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-30/10739873.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "第四届嵊州村越落幕 吸引1800余名海内外越剧爱好者参与",
+      "sum": "“越享嵊州·剧绽四海”第四届“越嵊州 越有戏”乡村越剧联赛(嵊州村越)闭幕式晚会27日在嵊州市体育中心举行",
+      "url": "https://www.chinanews.com.cn/cul/2026/11-28/10739340.shtml",
+      "source": "中新网文化",
+      "tag": "sport"
+    },
+    {
+      "title": "2026粤港澳大湾区海洋运动会沙滩排球比赛在汕尾举行",
+      "sum": "2026粤港澳大湾区海洋运动会(简称“本届海洋运动会”)沙滩排球比赛(简称“赛事”)28日至29日在汕尾红树林沙滩举行",
+      "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10739965.shtml",
+      "source": "中新网",
+      "tag": "sport"
+    },
+    {
+      "title": "成都：4万余株银杏树迎来最佳观赏期 市民林间露营、漫步",
+      "sum": "图为市民在林间露营。向雨 摄 图为小朋友在银杏树林中游玩。向雨 摄 图为市民漫步于银杏树林中。向雨 摄 图为市民在银杏树林中露营享受美食。向雨 摄 图为市民在银杏树林中游玩。向雨 ",
+      "url": "https://www.chinanews.com.cn/tp/2026/11-30/10739956.shtml",
+      "source": "中新网",
+      "tag": "life"
+    },
+    {
+      "title": "适老化改造设计师：先“问诊”再“开方”",
+      "sum": "□ 本报记者 孙天骄",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739980.shtml",
+      "source": "中新网社会",
+      "tag": "life"
+    },
+    {
+      "title": "受厄尔尼诺与洪灾双重冲击 南非水果出口承压",
+      "sum": "南非鲜食葡萄行业协会本周下调了截至2027年3月的出口季预测，目前预计葡萄产量将比上一季减少10%。协会表示，此次下调预期主要是因为天气条件导致葡萄提前采收，同时早熟葡萄品种的产量",
+      "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739533.shtml",
+      "source": "中新网国际",
+      "tag": "life"
+    },
+    {
+      "title": "2026年全国大众冰雪季暨湖南省百万人上冰活动在长沙启幕",
+      "sum": "29日，2026年全国大众冰雪季暨“激扬中国梦·冰雪酝新篇”湖南省百万人上冰活动、2026长沙大王山第四届冰雪旅游节在长沙湘江冰雪世界正式启幕",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739604.shtml",
+      "source": "中新网体育",
+      "tag": "life"
+    },
+    {
+      "title": "免疫力长期低下，癌症风险会升高！记住“3做2不做”增强免疫力",
+      "sum": "免疫力低下",
+      "url": "https://www.chinanews.com.cn/jk/2026/11-30/10739854.shtml",
+      "source": "中新网健康",
+      "tag": "life"
+    }
+  ]
+}
