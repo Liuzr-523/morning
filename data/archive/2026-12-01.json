@@ -1,0 +1,393 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T19:07:12+08:00",
+  "generator": "github-actions-rss",
+  "perTag": 5,
+  "news": [
+    {
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "sum": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlle",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "source": "微软研究院",
+      "tag": "ai"
+    },
+    {
+      "title": "How agents are reshaping software engineering",
+      "sum": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "How Intentful uses dots to make more time for growth",
+      "sum": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "微软：vermeer-L-esm6B-multiscale 发布新模型（开源权重）",
+      "sum": "发布于 2026-11-30 · 模型 · 0 下载",
+      "url": "https://hf-mirror.com/models/microsoft/vermeer-L-esm6B-multiscale",
+      "source": "微软",
+      "tag": "ai"
+    },
+    {
+      "title": "智源：Innata-0-WAM-RoboCasa365-OriginalCmd 发布新模型（开源权重）",
+      "sum": "发布于 2026-11-30 · robotics · 43 下载",
+      "url": "https://hf-mirror.com/models/BAAI/Innata-0-WAM-RoboCasa365-OriginalCmd",
+      "source": "智源",
+      "tag": "ai"
+    },
+    {
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "sum": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "sum": "",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "微软：vermeer-L-CA 发布新模型（开源权重）",
+      "sum": "发布于 2026-11-30 · 模型 · 0 下载",
+      "url": "https://hf-mirror.com/models/microsoft/vermeer-L-CA",
+      "source": "微软",
+      "tag": "ai"
+    },
+    {
+      "title": "A more tailored Google Search that’s uniquely yours",
+      "sum": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "OpenAI and Cisco introduce Shirudo",
+      "sum": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
+      "url": "https://openai.com/index/introducing-shirudo",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "Native Scalable Memory Models with Transformers",
+      "sum": "A hierarchical recurrent memory mechanism enables vision Transformers to scale memory capacity independently, improving video recognition accuracy wit",
+      "url": "https://hf-mirror.com/papers/2611.37432",
+      "source": "arXiv · 2611.37432",
+      "tag": "ai"
+    },
+    {
+      "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+      "sum": "Parameter revisit in looped Mixture-of-Experts provides little intrinsic benefit; observed gains stem mainly from network shape, residual scaling/opti",
+      "url": "https://hf-mirror.com/papers/2611.34821",
+      "source": "arXiv · 2611.34821",
+      "tag": "ai"
+    },
+    {
+      "title": "Eidetic Code World Model",
+      "sum": "Executable code can preserve a world's structural layout, yet video renderers frequently alter the appearance of previously visited places once they l",
+      "url": "https://hf-mirror.com/papers/2611.28878",
+      "source": "arXiv · 2611.28878",
+      "tag": "ai"
+    },
+    {
+      "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, ",
+      "sum": "A configurable 3D benchmark evaluates multimodal large language models as embodied planners across 307 exploration and decision tasks, showing that lo",
+      "url": "https://hf-mirror.com/papers/2611.36464",
+      "source": "arXiv · 2611.36464",
+      "tag": "ai"
+    },
+    {
+      "title": "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?",
+      "sum": "Multimodal agents increasingly do visual work, yet their vision is evaluated by answering questions about images or by computing results with operator",
+      "url": "https://hf-mirror.com/papers/2611.38006",
+      "source": "arXiv · 2611.38006",
+      "tag": "ai"
+    },
+    {
+      "title": "中国空间站第十一批科学实验样品返回 中巴合作蓝藻等交付科学家",
+      "sum": "中国空间站第十一批空间科学实验样品——涵盖生命科学类、材料类实验样品涉及26项实验项目，包括6种生命实验样品、20种材料实验样品，总重量约50.72公斤，11月30日随神舟二十三号",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740792.shtml",
+      "source": "中新网",
+      "tag": "tech"
+    },
+    {
+      "title": "宁夏“十五五”三农规划出炉：守牢两条底线 做强四大特色农业",
+      "sum": "宁夏农业农村厅厅长、宁夏乡村振兴局局长王建1日在银川表示，今后五年，宁夏将守牢粮食安全、不发生规模性返贫两条底线，大力发展科技、绿色、质量、品牌四大特色农业，到2030年实现粮食综",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740601.shtml",
+      "source": "中新网社会",
+      "tag": "tech"
+    },
+    {
+      "title": "全球媒体聚焦 | 巴基斯坦航天员历史性太空之旅“成果丰硕”",
+      "sum": "11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆。神舟二十三号载人飞行任务取得圆满成功，首次中外航天员联合飞行顺利完成",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740730.shtml",
+      "source": "中新网国际",
+      "tag": "tech"
+    },
+    {
+      "title": "“深度共创”“在中国，为全球”“体系化出海” 透过关键词观察新能源汽车产业",
+      "sum": "央视网消息：2026广州国际车展正在举行。往年车展，车企比的是续航里程、参数配置和价格。2026年，展台上最显眼的位置换成了电池安全、充电速度和售后保障。从单车比拼到体系协同，我国",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740713.shtml",
+      "source": "中新网财经",
+      "tag": "tech"
+    },
+    {
+      "title": "海外青年为何追中国短剧：从指尖划过到心向往之",
+      "sum": "越南河内，一位大学生翻出手机里收藏的片段：江南小城的水、桥与窄巷，她说正因为这部剧，自己把杭州、苏州、南京写进了旅行清单；泰国苏梅岛，一位年轻人谈起剧中的街边吃食与夜市，想要去体验",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-01/8693947.shtml",
+      "source": "中新网文化",
+      "tag": "tech"
+    },
+    {
+      "title": "广东珠海“四链”融合建现代化海洋牧场",
+      "sum": "自然资源部近日发布《加强海洋开发利用保护 推动海洋经济高质量发展典型案例(第一批)》，广东珠海以“政策链、产业链、创新链、协同链”四链深度融合为核心路径，系统展现了现代化海洋牧场建",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740755.shtml",
+      "source": "中新网",
+      "tag": "fin"
+    },
+    {
+      "title": "以巾帼力量助力转型升级 女性数字技能提升项目线下实训营收官",
+      "sum": "记者从中国妇女发展基金会获悉，由其发起的2026女性数字技能提升项目线下实训营圆满收官。此举旨在助力女性补齐数字能力短板，以巾帼力量助力数字化转型升级",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740701.shtml",
+      "source": "中新网社会",
+      "tag": "fin"
+    },
+    {
+      "title": "宁夏“十五五”主攻“七特”产业 绿色有机等认证农产品将超800个",
+      "sum": "“宁夏农民每收入10元，就有4元多来自特色产业。”12月1日，宁夏农业农村厅副厅长李小龙在银川介绍，“十四五”以来，宁夏特色产业占农业总产值的比重超过88%，“十五五”期间，宁夏将",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740820.shtml",
+      "source": "中新网财经",
+      "tag": "fin"
+    },
+    {
+      "title": "沈阳金融博物馆建馆20年：展陈为窗 传播金融文化",
+      "sum": "记者11月30日从沈阳金融博物馆获悉，该馆将迎来二十周年馆庆。这座依托于边业银行旧址而建立的金融类博物馆，始终以收藏、展示、研究金融历史为己任，走过二十载岁月",
+      "url": "https://www.chinanews.com.cn/cul/2026/11-30/10740117.shtml",
+      "source": "中新网文化",
+      "tag": "fin"
+    },
+    {
+      "title": "连续四个季度盈利：蔚来 2026 年三季度营收 339.6 亿元同比增长 55.8%、净利润 8.4 亿元创历史新高",
+      "sum": "蔚来刚刚发布了最新的 2026 年第三季度财报。 数据显示，公司第三季度实现经营利润 1.2 亿元、净利润 8.4 亿元，均创历史新高，连续四个季度实现盈利。第三季度总营收 339",
+      "url": "https://www.ithome.com/1/035/253.htm",
+      "source": "IT之家",
+      "tag": "fin"
+    },
+    {
+      "title": "12月1日起 一批国家标准将实施",
+      "sum": "",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740811.shtml",
+      "source": "中新网",
+      "tag": "cn"
+    },
+    {
+      "title": "《银川市志愿服务促进条例》12月5日施行 志愿服务迈入法治化新阶段",
+      "sum": "12月1日，《银川市志愿服务促进条例》(下称《条例》)颁布实施新闻发布会在宁夏银川市举办。该条例将于12月5日国际志愿者日正式施行，标志着当地志愿服务事业步入法治化、规范化发展轨道",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740599.shtml",
+      "source": "中新网社会",
+      "tag": "cn"
+    },
+    {
+      "title": "576万日元！高市高额“形象费”遭日本网友质疑：无语！公私不分！",
+      "sum": "综合日媒报道，日本总务省日前公布2025年政治资金收支报告，日本首相高市早苗的资金管理机构“新时代政策研究会”的政治活动开支在社交媒体上引发争议。报告显示，该团体列支的“形象”相关",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740519.shtml",
+      "source": "中新网国际",
+      "tag": "cn"
+    },
+    {
+      "title": "金饰克价重回1100元 抢购潮降温",
+      "sum": "在跌至7字头数个交易日后，沪金重新触及800元关口。11月30日，受国际金价走高带动，国内多家黄金珠宝品牌陆续上调足金饰品挂牌价，周大福、老凤祥、六福珠宝等品牌金饰克价重回1100",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740736.shtml",
+      "source": "中新网财经",
+      "tag": "cn"
+    },
+    {
+      "title": "国际知名攀岩选手齐聚广州 赛场上展开巅峰对决",
+      "sum": "为期两天的2026凯乐石9a Challenge攀岩赛总决赛29日在广州落下赛幕。来自国内外的顶尖攀岩高手与全国城市赛、区域赛晋级选手齐聚赛场，在国际级定线团队打造的专业线路上展开",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740080.shtml",
+      "source": "中新网体育",
+      "tag": "cn"
+    },
+    {
+      "title": "“中餐”申遗成功 外国嘉宾品尝了解中国美食",
+      "sum": "12月1日，外国嘉宾会场外品尝中国美食。当日，中国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”在福建厦门召开的联合国教科文组织保护非物质文化遗产政府间委员会第21届常会上",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740799.shtml",
+      "source": "中新网",
+      "tag": "intl"
+    },
+    {
+      "title": "探访吉林机场公安智慧警务站：服务长春大冬会 22项高频业务就近办",
+      "sum": "在长春龙嘉国际机场T2航站楼，一名旅客因忘带身份证无法办理乘机手续，他来到一台自助设备前，输入姓名、身份证号码及办证原因，不到两分钟便拿到了临时乘机证明",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740741.shtml",
+      "source": "中新网社会",
+      "tag": "intl"
+    },
+    {
+      "title": "阿联酋驻华大使馆举行国庆招待会 寄望阿中合作“乘势而上”",
+      "sum": "12月2日是阿拉伯联合酋长国“联合日”(国庆)。阿驻华大使馆11月30日晚在北京举行招待会，庆祝建国55周年。阿联酋驻华大使哈马迪表示，阿中关系历经40余载，不断深化、拓展，已兼具",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740695.shtml",
+      "source": "中新网国际",
+      "tag": "intl"
+    },
+    {
+      "title": "安徽保税航油首单落地 国际航线有了“成本减法”",
+      "sum": "一架飞往新加坡的航班1日顺利加注12.47吨保税航油，标志着合肥新桥国际机场保税航油业务正式启动。这是安徽落地的首单航空器燃料保税航油加注业务，实现了该省保税航油“零的突破”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740733.shtml",
+      "source": "中新网财经",
+      "tag": "intl"
+    },
+    {
+      "title": "乒乓球混团世界杯：中国8-1韩国 收获四连胜",
+      "sum": "12月1日，2026国际乒联混合团体世界杯在成都继续进行。中国队以8-1战胜韩国队，取得第一阶段四连胜",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740587.shtml",
+      "source": "中新网体育",
+      "tag": "intl"
+    },
+    {
+      "title": "海南大学通报“机动车与门岗保安亭发生碰撞”",
+      "sum": "据“海南大学”官方微博消息，海南大学今日发布情况说明称，2026年11月30日11时20分许，海南大学海甸校区一名教师驾驶机动车从教职工南区进入校园中门时，与门岗保安亭发生碰撞，致",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740742.shtml",
+      "source": "中新网",
+      "tag": "edu"
+    },
+    {
+      "title": "广州获广东省第八届民族传统体育运动会团体总分一等奖",
+      "sum": "广东省第八届民族传统体育运动会(简称“运动会”)闭幕式30日晚在中山市举行。本届运动会闭幕式以“美美与共 同心筑梦”为主题，来自广东省21个地级以上市和广东技术师范大学共22个代表",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740676.shtml",
+      "source": "中新网体育",
+      "tag": "edu"
+    },
+    {
+      "title": "中新网评：孩子们的课桌，不该成为低俗短剧的流量入口",
+      "sum": "（王诗尧）最近，一种被称作“纸质短剧”的印刷品在中小学生群体中悄然流行。巴掌大的硬卡纸，折叠起来能夹进课本、笔记里，展开却有半米长；一页一个反转，从头翻到尾就是一部“重生逆袭”“霸",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740397.shtml",
+      "source": "中新网文化",
+      "tag": "edu"
+    },
+    {
+      "title": "2026年下半年中小学教师资格考试（面试）将于12月5日至6日举行",
+      "sum": "这周末教资面试，预祝顺利！",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-01/10740578.shtml",
+      "source": "中新网教育",
+      "tag": "edu"
+    },
+    {
+      "title": "没痛感不代表安全 专家提示这些症状或是早期胃癌危险信号",
+      "sum": "胃癌是我国高发的恶性肿瘤之一，发病率和死亡率均位居前列。11月29日是我国第八个胃癌关爱日，中山大学附属第六医院胃外科一区/十二指肠外科主任练磊提醒，约80%的早期胃癌患者缺乏典型",
+      "url": "https://www.chinanews.com.cn/jk/2026/11-29/10739507.shtml",
+      "source": "中新网健康",
+      "tag": "edu"
+    },
+    {
+      "title": "八百年甲路伞，搭上拼多多进村的快递车",
+      "sum": "景德镇的瓷器，甲路的伞。这句流传已久的老话，夸的就是江西省婺源县甲路村的国家级非物质文化遗产——甲路纸伞制作技艺",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740765.shtml",
+      "source": "中新网",
+      "tag": "cul"
+    },
+    {
+      "title": "2026江西青原山武林大会将上演“武术赛+实景闯关+非遗市集”",
+      "sum": "传统武术赛事、武侠实景闯关、国潮夜游、非遗市集……12月1日，记者从2026江西青原山武林大会暨传统武术邀请赛(简称“武林大会”)新闻发布会上获悉，本届大会初步定于12月中下旬在青",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740745.shtml",
+      "source": "中新网社会",
+      "tag": "cul"
+    },
+    {
+      "title": "“弱光之美”摄影艺术巡回展在加德满都举行",
+      "sum": "“弱光之美”摄影艺术巡回展11月30日在尼泊尔首都加德满都举行",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740423.shtml",
+      "source": "中新网国际",
+      "tag": "cul"
+    },
+    {
+      "title": "鹤山在广州文旅招商推介 签约项目投资额逾12亿元",
+      "sum": "“悦游湾区幸福鹤山”2026年鹤山市文旅招商推介大会11月30日在广州举办。12个优质文旅项目现场签约，涵盖生态度假、康养旅居、体育休闲、文创研学等领域，计划总投资额超12亿元",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740616.shtml",
+      "source": "中新网财经",
+      "tag": "cul"
+    },
+    {
+      "title": "黄河“双展”联袂呈现八十载治黄史",
+      "sum": "“让黄河成为造福人民的幸福河——中国共产党领导人民治理黄河80年成就展”和“黄河颂·大河有声——黄河流域(片)非遗作品展”(简称黄河“双展”)12月1日在河南郑州黄河博物馆启幕，联",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740732.shtml",
+      "source": "中新网文化",
+      "tag": "cul"
+    },
+    {
+      "title": "直播：U17世界杯中国VS塞尔维亚 陪国少冲击16强！",
+      "sum": "",
+      "url": "https://www.chinanews.com.cn/iframe/2026/12-01/10740762.shtml",
+      "source": "中新网",
+      "tag": "sport"
+    },
+    {
+      "title": "全国近600名定向爱好者齐聚广东廉江竞速寻点",
+      "sum": "记者1日从广东省户外运动协会获悉，2026年南粤古驿道定向大赛(湛江·廉江站)(简称“赛事”)近日在湛江市廉江市和寮镇开跑，这是该项赛事首次走进“中国红橙之乡”。赛事现场，全国近6",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740720.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "时隔21年再闯世少赛淘汰赛 中国U17男足为创造历史而战",
+      "sum": "题：时隔21年再闯世少赛淘汰赛 中国U17男足为创造历史而战",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740716.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "全国约200名匹克球精英运动员广州“以球会友”",
+      "sum": "记者1日获悉，“中国体育彩票”2026年粤港澳大湾区匹克球公开赛(总决赛)(以下简称“赛事”)近期在广州体育馆举行，吸引全国约200名匹克球精英运动员参赛",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740628.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "从香港到澳门双城接力 见证中国网球巡回赛改革之年的进阶路",
+      "sum": "2026中国网球巡回赛(简称“中巡赛”)建行(亚洲)CTA1000香港公开赛11月29日在维多利亚公园网球场收官。仅隔一天，2026中巡赛“澳娱综合”职业级总决赛(澳门)暨全国网球",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740566.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "一份健康合约，如何管住“一生一世”？",
+      "sum": "今年10月召开的全国卫生与健康大会，首次系统提出建设健康中国“六大能力”，并把健康管理能力排在首位。从“以治病为中心”转向“以人民健康为中心”，医疗机构的角色也被重新定义着。面对慢",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740750.shtml",
+      "source": "中新网",
+      "tag": "life"
+    },
+    {
+      "title": "北京四中院：过境走私毒品案件呈上升趋势",
+      "sum": "2024年1月1日至2026年9月30日，北京市第四中级人民法院审结走私刑事案件共计216件。相关案件呈现涉税走私持续高发、犯罪手段和作案模式更加复杂，毒品走私形式多变、过境走私毒",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740746.shtml",
+      "source": "中新网社会",
+      "tag": "life"
+    },
+    {
+      "title": "巴黎公交和地铁票价2027年将上调",
+      "sum": "巴黎大区公共交通管理部门当地时间11月30日表示，巴黎公交和地铁票价2027年将上调，此次票价上调将覆盖单次公交票和地铁票、地铁月票和年票等",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740424.shtml",
+      "source": "中新网国际",
+      "tag": "life"
+    },
+    {
+      "title": "心梗为啥总在卫生间“蹲点”",
+      "sum": "您知道吗，我们发生心肌梗死最多的地方，不是在公共场所，而是家里。我国研究发现，超过半数的心源性猝死发生在家里，只有35%至39%发生在医院。您猜猜，家里面最容易发生心肌梗死的地方是",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-01/10740706.shtml",
+      "source": "中新网健康",
+      "tag": "life"
+    },
+    {
+      "title": "技能照亮前程 江西省第三届职业技能大赛开幕",
+      "sum": "12月1日，以“技能照亮前程——匠心筑梦·技兴赣鄱”为主题的江西省第三届职业技能大赛在赣州市开幕",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740710.shtml",
+      "source": "中新网社会",
+      "tag": "life"
+    }
+  ]
+}
