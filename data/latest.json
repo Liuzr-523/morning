@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T11:44:52+08:00",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T11:24:31+08:00",
   "generator": "github-actions-rss",
   "perTag": 5,
   "news": [
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "sum": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffe",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
     {
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "sum": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "source": "Google",
-      "tag": "ai"
-    },
-    {
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "sum": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "source": "OpenAI",
       "tag": "ai"
     },
     {
@@ -27,9 +27,16 @@
     },
     {
       "title": "微软：Sico-GUI-9B 发布新模型（开源权重）",
-      "sum": "发布于 2026-12-04 · image-text-to-text · 38 下载",
+      "sum": "发布于 2026-12-04 · image-text-to-text · 164 下载",
       "url": "https://hf-mirror.com/models/microsoft/Sico-GUI-9B",
       "source": "微软",
+      "tag": "ai"
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "sum": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "source": "OpenAI",
       "tag": "ai"
     },
     {
@@ -40,17 +47,17 @@
       "tag": "ai"
     },
     {
+      "title": "微软：Sico-GUI-4B 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-04 · image-text-to-text · 201 下载",
+      "url": "https://hf-mirror.com/models/microsoft/Sico-GUI-4B",
+      "source": "微软",
+      "tag": "ai"
+    },
+    {
       "title": "The demand for frontier intelligence",
       "sum": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "source": "OpenAI",
-      "tag": "ai"
-    },
-    {
-      "title": "微软：Sico-GUI-4B 发布新模型（开源权重）",
-      "sum": "发布于 2026-12-04 · image-text-to-text · 50 下载",
-      "url": "https://hf-mirror.com/models/microsoft/Sico-GUI-4B",
-      "source": "微软",
       "tag": "ai"
     },
     {
@@ -61,15 +68,8 @@
       "tag": "ai"
     },
     {
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "sum": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "source": "OpenAI",
-      "tag": "ai"
-    },
-    {
       "title": "微软：Sico-GUI-2B 发布新模型（开源权重）",
-      "sum": "发布于 2026-12-04 · image-text-to-text · 52 下载",
+      "sum": "发布于 2026-12-04 · image-text-to-text · 171 下载",
       "url": "https://hf-mirror.com/models/microsoft/Sico-GUI-2B",
       "source": "微软",
       "tag": "ai"
@@ -110,65 +110,65 @@
       "tag": "ai"
     },
     {
-      "title": "中国新型CR450动车组完成设计定型",
-      "sum": "记者5日从中国国家铁路集团有限公司(国铁集团)获悉，近日，由国铁集团承担的国家“十四五”规划重大工程项目之一的CR450动车组经全面评审，圆满完成了设计定型，标志着“CR450科技",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743210.shtml",
+      "title": "云南旅居与医康养产业如何发展？专家学者在腾冲建言",
+      "sum": "12月5日，作为2026腾冲科学家论坛分论坛之一的旅居与医康养创新发展论坛在云南腾冲举办。约150名院士专家及政企代表等参会，共探云南旅居医康养产业发展路径",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743611.shtml",
       "source": "中新网",
       "tag": "tech"
     },
     {
-      "title": "第二届中国（拉萨）—尼泊尔经贸推介会在加德满都举行",
-      "sum": "第二届中国(拉萨)—尼泊尔经贸推介会4日在尼泊尔首都加德满都举行。中尼两国政商界百余人出席，围绕跨境电商、新能源、商贸物流等领域合作展开交流",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742959.shtml",
+      "title": "哪些情形算跨境赌博？新防治条例明确了→",
+      "sum": "出国旅游，在境外打打牌、赢点小钱，算不算跨境赌博？在家拿手机给境外赌场下注，又算不算？ 答案就在国务院近日公布的《跨境赌博防治条例》里，条例明年1月1日起施行",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743574.shtml",
+      "source": "中新网社会",
+      "tag": "tech"
+    },
+    {
+      "title": "英国扶持量子科技企业 助推新一轮再工业化",
+      "sum": "英国政府5日宣布新一轮量子科技产业扶持计划，投入1.4亿英镑专项资金，扶持本土11家前沿量子企业，加速科研成果产业化，助力英国开启新一轮再工业化进程",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743559.shtml",
       "source": "中新网国际",
       "tag": "tech"
     },
     {
-      "title": "前三季度科技活动获保险保障金额同比增63.9%",
-      "sum": ".9%",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743160.shtml",
+      "title": "二手平台卖闲置要交税？官方给说法了！",
+      "sum": "最近你有没有刷到这个聊天截图？闲鱼、转转这些二手平台的交易记录，都同步到个税App里了，卖个旧手机、旧包包，几百到上万的收入都要交税，不少人心里直打鼓：我就转手点家里闲置的旧东西，",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743624.shtml",
       "source": "中新网财经",
       "tag": "tech"
     },
     {
-      "title": "银川西夏第七届诗词大会收官 八方诗友飞花竞诗",
-      "sum": "12月4日，宁夏银川市西夏区第七届诗词大会决赛在银川科技学院剧院举行。伴随着情景剧朗诵《地名里的西夏》，决赛正式拉开大幕，15名诗词选手同台角逐，在一问一答、飞花接句之间，感受中华",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-04/10743072.shtml",
+      "title": "文化观察：云湖遗址对世界海洋文化研究意味着什么？",
+      "sum": "12月4日，万年云湖遗址重大考古发现新闻发布会在浙江宁波举行。会上，中国社会科学院学部委员、一级研究员，宁波地域文明探源工程首席专家王巍表示，宁波发现中国目前年代最早、埋藏最深的海",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743243.shtml",
       "source": "中新网文化",
       "tag": "tech"
     },
     {
-      "title": "无手机自习室走红，青年要做自我管理的主角",
-      "sum": "不久前，多所高校通过发布倡议、增设专属学习区等方式，助力学生做好校园手机管理。其中“无手机自习室”受到学生欢迎，北京工业大学通州校区的相关活动发起仅1小时，50个名额便被一抢而空。",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-04/10742472.shtml",
-      "source": "中新网教育",
-      "tag": "tech"
-    },
-    {
-      "title": "数智赋能产教融合，启牛学堂携手河北金融学院共育金融人才",
-      "sum": "12月3日，河北金融学院、启牛学堂集团校企合作交流会暨校企合作签约仪式在河北保定举行。双方围绕深化产教融合和数智赋能、创新人才培养模式、拓展校企合作领域等方面进行深入交流，并签署校",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743195.shtml",
+      "title": "秋假、雪假接续落地——错峰游让秋冬旅游“淡季不淡”",
+      "sum": "11月以来，各地秋假、雪假相继落地，旅游市场迎来一波持续热度，不少景区客流量增长，冰雪游、避寒游、研学游亮点不断。这股出游热改写了秋冬传统旅游淡季的市场节奏，为旅游消费市场带来新增",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743623.shtml",
       "source": "中新网",
       "tag": "fin"
     },
     {
-      "title": "拉加德将接任世界经济论坛主席",
-      "sum": "世界经济论坛理事会当地时间4日一致投票决定，邀请现任欧洲中央银行行长克里斯蒂娜·拉加德出任世界经济论坛主席。理事会提议，拉加德于2027年3月下半月开始履职，具体日期尚待确定，并须",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743136.shtml",
-      "source": "中新网国际",
+      "title": "部分机构擅自开展研学游活动导致问题频出 研学游如何有保障见实效？",
+      "sum": "安徽省文化和旅游厅日前公布最新一批旅游行业导游乱象、强制消费等问题行政处罚典型案例，其中一则某艺术培训机构未经许可经营旅行社业务的案例，更是直指近年来部分研学机构违规擅自开展研学游",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743577.shtml",
+      "source": "中新网社会",
       "tag": "fin"
     },
     {
-      "title": "探厂鉴真章 透明铸品质——张涵予探厂直播解码“红星粮爽”的品质底气",
-      "sum": "光瓶酒赛道步入品质升级关键期，消费者对纯粮品质的诉求，正从“概念认证”转向“可感可验”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743193.shtml",
+      "title": "11月中国仓储指数重回扩张区间 行业运行企稳向好",
+      "sum": "中国物流与采购联合会5日发布的数据显示，11月份，中国仓储指数为51.4%，较上月回升1.6个百分点，时隔三个月重回扩张区间，行业运行企稳向好",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743506.shtml",
       "source": "中新网财经",
       "tag": "fin"
     },
     {
-      "title": "第十届上海体博会开幕 上海体育产业2025年总规模突破3361亿元",
-      "sum": "2026上海国际赛事文化及体育用品博览会(简称“上海体博会”)3日在上海世博展览馆开幕。作为上海体育消费季核心项目，本届体博会迎来第十届，以“探索无限·EXPLORE MORE”为",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-03/10742155.shtml",
+      "title": "“骑遇广西”桂林阳朔开赛 千骑竞速山水画廊",
+      "sum": "12月5日上午，2026“桂野仙踪·户外运动总有一款适合你”体育消费嘉年华系列活动之“骑遇广西·桂林阳朔自行车骑行挑战赛”在阳朔湾码头鸣笛开赛，近千名区内外骑行爱好者进入阳朔山水画",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743571.shtml",
       "source": "中新网体育",
       "tag": "fin"
     },
@@ -180,213 +180,213 @@
       "tag": "fin"
     },
     {
-      "title": "北京短池游泳世锦赛：张雨霏、余依婷晋级女子100米蝶泳决赛",
-      "sum": "",
-      "url": "https://www.chinanews.com.cn/tp/hd2011/2026/12-05/1212716.shtml",
+      "title": "以星航运美西电商快线ZX3首航厦门港",
+      "sum": "“以星梅丽娜”轮5日靠泊厦门港海天码头，预计于6日离泊，标志着由以星航运运营的美西电商快线ZX3首航厦门港",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743587.shtml",
       "source": "中新网",
       "tag": "cn"
     },
     {
-      "title": "“我的铁路风景”主题宣传“家国季”活动圆满结束",
-      "sum": "11月30日，由中宣部文明创建局、中央网信办网络传播局、广电总局宣传司、文化和旅游部资源开发司、中国文联国内联络部、中国作协创作联络部、中国国家铁路集团有限公司党组宣传部联合举办的",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743128.shtml",
-      "source": "中新网社会",
+      "title": "日本民众举行抗议活动 反对政府部署远程导弹",
+      "sum": "综合日媒报道，当地时间12月5日，日本市民团体在北海道上富良野町举行抗议活动，反对日本将在当地部署远程导弹“25式高速滑翔弹”",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743591.shtml",
+      "source": "中新网国际",
       "tag": "cn"
     },
     {
-      "title": "国际领先！CR450动车组完成设计定型",
-      "sum": "据“中国铁路”微信公众号消息，近日，由中国国家铁路集团有限公司承担的国家“十四五”规划重大工程项目之一的CR450动车组经全面评审，圆满完成了设计定型。相关院士和专家组成的评审委员",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743161.shtml",
+      "title": "国内航线燃油附加费今起上调",
+      "sum": "",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743397.shtml",
       "source": "中新网财经",
       "tag": "cn"
     },
     {
-      "title": "如何推进基础教育均衡发展？教育部：首先要在公平上下功夫",
-      "sum": "中共中央办公厅、国务院办公厅日前印发了《关于深入推进基础教育高质量发展的意见》(以下简称《意见》)。《意见》提出，推进基础教育均衡发展",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-04/10742618.shtml",
+      "title": "上海动员部署2027年港澳台侨青年学生实习计划",
+      "sum": "近日，2026年港澳台侨青年学生实习计划总结交流会暨2027年实习计划动员部署会在上海召开。上海市政府侨办主任、上海海外联谊会副会长王霄汉出席并讲话，实习计划工作专班项目负责人、联",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743498.shtml",
       "source": "中新网教育",
       "tag": "cn"
     },
     {
-      "title": "中新健康｜一个小伤口可能导致截肢！医生提醒：糖尿病患者应格外注意",
-      "sum": "糖尿病足是糖尿病常见且较为严重的慢性并发症，主要表现为踝关节以远的足部组织感染、溃疡或深层组织破坏。国内流行病学研究显示，中国糖尿病足溃疡年发病率为8.1%，年截肢(趾)率为5.1",
-      "url": "https://www.chinanews.com.cn/jk/2026/12-02/10741592.shtml",
-      "source": "中新网健康",
+      "title": "2060 年我国能源自给率将提升至 95%，2035 年一次能源需求达峰",
+      "sum": "据央视新闻报道，12 月 3 日至 4 日，2026 国际能源发展论坛在北京举行。论坛上发布的《世界与中国能源展望报告（2026 版）》显示，依托国内产能稳步抬升、能源自给水平持续",
+      "url": "https://www.ithome.com/1/037/554.htm",
+      "source": "IT之家",
       "tag": "cn"
     },
     {
-      "title": "中东部大范围雨雪来袭 中国气象局启动暴雪寒潮强对流四级应急响应",
-      "sum": "中国天气网讯 12月5日至8日，中东部将出现大范围雨雪天气，陕西中北部、甘肃南部、山西、河北北部、河南中北部、内蒙古中西部等局地有大到暴雪，河南南部、安徽中南部、江苏中南部、江西东",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743215.shtml",
+      "title": "以侨为“桥”聚侨智 海外专家走进宁德寻觅合作新机",
+      "sum": "5日，“海外人才宁德行”——2026年侨智专家宁德考察交流活动走进福建省宁德市，专家们实地探访当地发展变化和产业投资环境，深化联络对接、交流合作，共寻合作机遇",
+      "url": "https://www.chinanews.com.cn/hr/2026/12-06/10743595.shtml",
       "source": "中新网",
       "tag": "intl"
     },
     {
-      "title": "中东部将有大范围雨雪天气 安徽江苏等地将有强对流天气",
-      "sum": "据中央气象台网站5日消息，预计5日至8日，中东部地区将有大范围雨雪降温过程，局地有冻雨，关注积雪、道路结冰等对交通出行、城市运行等的影响，做好设施农业、临时搭建物、大跨度建筑等加固",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743147.shtml",
+      "title": "中东部将有大范围雨雪和强降温天气 四川盆地等地有大雾天气",
+      "sum": "据中央气象台网站消息，今晨，陕西关中、山西、四川盆地等地出现大雾。预计未来三天，中东部地区将有大范围雨雪和强降温天气，大部地区降温显著，内蒙古、华北、东北等地部分地区降雪较强，局地",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743572.shtml",
       "source": "中新网社会",
       "tag": "intl"
     },
     {
-      "title": "“雄奇长城看河北”主题影像展在布鲁塞尔开展",
-      "sum": "以总长两千余公里的河北省现存长城为主题，“美丽中国，雄奇长城看河北”主题影像展4日在布鲁塞尔开展，向比利时及欧洲民众展示河北长城的多元风貌",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743179.shtml",
+      "title": "美国胡德堡军事基地枪击案凶手被执行死刑",
+      "sum": "综合美媒报道，美国得克萨斯州胡德堡军事基地枪击案凶手尼达尔·哈桑5日被执行死刑",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743583.shtml",
       "source": "中新网国际",
       "tag": "intl"
     },
     {
-      "title": "11月份中国大宗商品价格指数同比上涨15.5%",
-      "sum": "央视网消息：中国物流与采购联合会12月5日公布11月份中国大宗商品价格指数。从指数运行情况看，受中东局势缓和、美联储加息预期升温，以及部分产业进入传统淡季等影响，指数环比有所回落，",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743200.shtml",
+      "title": "国产储能产品走俏海外 订单按小时调度发货",
+      "sum": "临近年底，广东深圳储能企业迎来集中出货高峰，便携储能、家庭储能产品在欧洲、北美等市场持续热销，部分品类出现脱销。火热行情快速传导至生产端，企业满负荷运转、两班倒赶交付，部分企业订单",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743555.shtml",
       "source": "中新网财经",
       "tag": "intl"
     },
     {
-      "title": "中国队三战全胜夺永川国际女足锦标赛冠军",
-      "sum": "11月28日至12月4日，2026CFA中国之队·“茶山竹海杯”永川国际女足锦标赛在重庆永川举行。在4日晚举行的收官之战中，中国队以4比0战胜马拉维队。至此，中国队以三战全胜零失球",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743134.shtml",
+      "title": "滑雪大跳台世界杯北京站：中国选手刘梦婷摘银 苏翊鸣无缘奖牌",
+      "sum": "2026-2027赛季国际雪联单板及自由式滑雪大跳台世界杯北京站5日在首钢滑雪大跳台“雪飞天”收官。中国选手刘梦婷连续第二次在“雪飞天”获得自由式滑雪女子组亚军，两届冬奥会冠军、中",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743525.shtml",
       "source": "中新网体育",
       "tag": "intl"
     },
     {
-      "title": "大学生理财：如何守好“青春钱包”",
-      "sum": "月初生活费刚到账，没过几天就花掉大半；到了月底，只能靠泡面“续命”。江西师范大学大四学生林晓回忆，刚上大学时就是如此。一次她向室友借钱应急时，对方随口问了一句：“这才月初，你的钱花",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743205.shtml",
-      "source": "中新网",
-      "tag": "edu"
-    },
-    {
-      "title": "第十三个国家宪法日：四川青年把人大制度“答”进心里",
-      "sum": "12月4日是第十三个国家宪法日。当天，在成都大学东盟艺术中心，100多名高校学生手握答题器，展开了一场关于人民代表大会制度的知识较量",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743104.shtml",
+      "title": "青海首个国家区域医疗中心满“周岁”：在家门口看得好病",
+      "sum": "12月5日，青海首个国家区域医疗中心——西安交通大学第一附属医院青海医院迎来揭牌运营一周年",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743575.shtml",
       "source": "中新网社会",
       "tag": "edu"
     },
     {
-      "title": "马来西亚SPM泄题案波及逾42万考生 政府将严厉追责",
-      "sum": "马来西亚2026年教育文凭考试(SPM)发生大规模泄题事件，已影响全国逾42万名考生。马来西亚总理安瓦尔4日要求加快印制替代试卷，争取于明年1月中旬前举行重考，并表示政府将严厉处理",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-04/10743121.shtml",
-      "source": "中新网国际",
-      "tag": "edu"
-    },
-    {
-      "title": "云南巧家举办龙舟大赛 20余所高校健儿逐浪金沙江",
-      "sum": "4日，学体联2026年全国大学生龙舟锦标赛(丙A组、丙B组)在云南省昭通市巧家县开赛。来自全国13个省(区、市)23所高校的530余名健儿齐聚金沙江畔，奋楫竞渡、以舟会友",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-04/10742964.shtml",
+      "title": "搭职工体育交流桥梁 中国职工匹克球系列赛商洛站开赛",
+      "sum": "2026年中国职工匹克球系列赛暨秦岭商臻·城市匹克球挑战赛5日在商洛职业技术学院大学生活动中心开赛。来自全国的28支代表队、400余人齐聚秦岭腹地，在为期两天的赛程中展开竞技交流，",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743352.shtml",
       "source": "中新网体育",
       "tag": "edu"
     },
     {
-      "title": "聚焦在探索中突破 “新时代诗歌研讨会”举办",
-      "sum": "由天津大学人文艺术学院与《诗刊》社联合主办的“新时代诗歌研讨会”日前在天津举行",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742163.shtml",
-      "source": "中新网文化",
+      "title": "2026年北师大版书法教材实验区交流研讨会在京举行",
+      "sum": "“翰墨修身 以书育人——2026年北师大版书法教材实验区交流研讨会”12月2日至4日在北京举行",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743366.shtml",
+      "source": "中新网教育",
       "tag": "edu"
     },
     {
-      "title": "百年骑楼作卷 海口艺术周让城市成开放式剧场",
-      "sum": "4日晚，海口骑楼老街天后宫牌楼前，琼剧锣鼓点渐起，戏迷三三两两围拢。百年廊柱、南洋窗棂成了天然布景，《刁蛮公主》《秦香莲》等经典折子戏轮番上演。年轻游客在骑楼下，听见了琼剧的韵味",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743185.shtml",
-      "source": "中新网",
-      "tag": "cul"
-    },
-    {
-      "title": "2026浙江非遗嘉年华启幕 打造“非遗慢闪店”推出新品牌",
-      "sum": "12月4日，“非同凡享”2026浙江非遗嘉年华暨第四届“焕新茶生活”非遗联创大赛成果展在湖州市德清县新市古镇拉开帷幕。首家“浙派非遗慢闪店”正式对外运营，向世界传递“可带走的浙江”",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743099.shtml",
-      "source": "中新网社会",
-      "tag": "cul"
-    },
-    {
-      "title": "中韩跆拳道文化交流活动在重庆举行 奥运冠军指导青年切磋",
-      "sum": "2026中韩跆拳道文化交流活动4日走进重庆多所院校，中韩跆拳道奥运冠军代表与近百名跆拳道学员齐聚，通过冠军分享、技术切磋等方式，深化中韩体育人文交流",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-04/10743053.shtml",
-      "source": "中新网体育",
-      "tag": "cul"
-    },
-    {
-      "title": "北京文化艺术基金资助项目、音乐剧《在路上》将登台",
-      "sum": "北京文化艺术基金资助项目、原创群像音乐剧《在路上》即将开启首轮演出。该剧以“在路上”为核心意象，讲述了一段跨越虚拟与现实、交织代码与诗意的旅程",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-04/10743083.shtml",
-      "source": "中新网文化",
-      "tag": "cul"
-    },
-    {
-      "title": "铸牢中华民族共同体意识湖南文物古籍图片展示活动首展开展",
-      "sum": "“石榴花开 同心筑梦”——铸牢中华民族共同体意识湖南文物古籍图片展示活动首展4日在长沙举行。106件跨越千年的湖湘文物古籍影像集中亮相，吸引民众驻足观展，沉浸式感悟中华文脉与民族团",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743183.shtml",
-      "source": "中新网",
-      "tag": "cul"
-    },
-    {
-      "title": "逾百名粤港澳大湾区沙滩足球运动员阳江竞技",
-      "sum": "2026粤港澳大湾区海洋运动会沙滩足球比赛(简称“赛事”)4日在阳江市海陵岛螺洲公园开赛。来自粤港澳大湾区的9支队伍、155名运动员及相关人员齐聚海陵岛，在碧海金沙之间展开速度与力",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-05/10743171.shtml",
-      "source": "中新网",
-      "tag": "sport"
-    },
-    {
-      "title": "中越边关残疾人体育交流活动举行 搭建跨境助残交流平台",
-      "sum": "12月4日，2026年中越边关(崇左—谅山)残疾人事务(体育)交流活动在广西凭祥市举行。中越两国残疾人运动员同台竞技、切磋交流，以体育为桥增进情谊",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743116.shtml",
-      "source": "中新网社会",
-      "tag": "sport"
-    },
-    {
-      "title": "刘梦婷、苏翊鸣领衔 多名中国选手今日首钢大跳台冲金",
-      "sum": "今日13:30自由式滑雪大跳台世界杯北京站进行决赛。资格赛中，中国选手刘梦婷斩获头名，张家颖、程家慧同样晋级决赛，三名中国选手将一同冲击这枚金牌",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743162.shtml",
-      "source": "中新网体育",
-      "tag": "sport"
-    },
-    {
-      "title": "CBA常规赛第9轮：广东队胜深圳队",
-      "sum": "2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第9轮4日晚在东莞进行。广东东阳光队(简称“广东队”)主场迎战深圳马可波罗队(简称“深圳队”)，最终以82:78战胜对手。",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743133.shtml",
-      "source": "中新网体育",
-      "tag": "sport"
-    },
-    {
-      "title": "北京短池游泳世锦赛：中国选手徐嘉余、李冰洁再摘铜",
-      "sum": "2026年世界短池游泳锦标赛4日在国家游泳中心“水立方”继续进行，中国队收获两枚铜牌。徐嘉余夺得男子50米仰泳铜牌，李冰洁在女子1500米自由泳决赛中排名第三并打破亚洲纪录",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743131.shtml",
-      "source": "中新网体育",
-      "tag": "sport"
-    },
-    {
-      "title": "寒潮蓝色预警：江汉江淮江南等地部分地区降温可达14℃至18℃",
-      "sum": "中国天气网讯 中央气象台12月5日10时发布寒潮蓝色预警：",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743220.shtml",
-      "source": "中新网",
-      "tag": "life"
-    },
-    {
-      "title": "强对流天气蓝色预警：河南安徽江苏湖北等局地有雷暴大风或冰雹",
-      "sum": "中国天气网讯 中央气象台12月5日10时继续发布强对流天气蓝色预警：",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743204.shtml",
-      "source": "中新网社会",
-      "tag": "life"
-    },
-    {
-      "title": "2026年成英国有记录以来气候异常年份",
-      "sum": "英国气象局与气象机构4日发布综合数据显示，2026年英国遭遇风暴、极端高温、大范围干旱、山林野火等多重极端天气轮番冲击，成为近现代英国气候最为异常的年份之一，年内整体气温大幅高于常",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743169.shtml",
-      "source": "中新网国际",
-      "tag": "life"
-    },
-    {
-      "title": "从冰雪到暖阳 四川冬季旅游吸引境外旅行商",
-      "sum": "“前一天我从莫斯科飞到成都，飞机上九成是俄罗斯游客。”4日，俄罗斯Russiantour LLC旅游顾问哈林·亚历山大在四川省乐山市峨眉山市接受采访时表示，如今来四川旅游的俄罗斯人",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743026.shtml",
-      "source": "中新网财经",
-      "tag": "life"
-    },
-    {
-      "title": "这个小动作能防血栓、控血糖！躺着也能练",
-      "sum": "防血栓、辅助控制血糖、健脾和胃……一个看似不起眼的小动作——踮脚，经常做，好处真不少",
-      "url": "https://www.chinanews.com.cn/jk/2026/12-05/10743158.shtml",
+      "title": "中德胰腺外科合作交流活动在波鸿举办",
+      "sum": "上海交通大学医学院附属瑞金医院与波鸿鲁尔大学附属圣约瑟夫医院胰腺外科合作交流活动2日在波鸿举办。中国驻杜塞尔多夫总领事余勇、波鸿医院院长哈讷菲尔德、瑞金医院副院长沈柏用、德国大外科",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-03/10741790.shtml",
       "source": "中新网健康",
+      "tag": "edu"
+    },
+    {
+      "title": "拼多多「免费送货入村」满一年 乡村市场投入初见成效",
+      "sum": "作者｜李苏 编辑｜郑玄 拼多多的长期主义，在乡村物流上的投入还在持续。 11 月中旬，江西省婺源县甲路村的伞艺基地接待了四百多名前来研学的学生。这个村子制作纸伞的历史相传始于南宋咸",
+      "url": "https://www.geekpark.net/news/374869",
+      "source": "极客公园",
+      "tag": "edu"
+    },
+    {
+      "title": "“之江同心·我们的幸福计划”走进浙江仙居 绿色发展促共富",
+      "sum": "共富市集上，仙居杨梅、油茶等特色农副产品摆满摊位；会场中，同心商城、米赢文化与神仙大农签下助农订单；与此同时，医疗专家深入乡村，把“专家号”送到村民家门口——12月4日至5日，“之",
+      "url": "https://www.chinanews.com.cn/txy/2026/12-06/10743590.shtml",
+      "source": "中新网",
+      "tag": "cul"
+    },
+    {
+      "title": "赣港两地市集文化“云牵手”",
+      "sum": "题：赣港两地市集文化“云牵手”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743399.shtml",
+      "source": "中新网社会",
+      "tag": "cul"
+    },
+    {
+      "title": "全国近3000名户外爱好者竞速武汉江夏“矿坑秘境”",
+      "sum": "2026中国城市户外运动大赛暨中国家庭户外运动挑战赛(湖北·武汉江夏站)5日鸣枪开赛，全国各地近3000名户外运动爱好者齐聚江夏灵山生态文化旅游区，沿着矿坑蓝湖、悬崖飞瀑的“高颜值",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743452.shtml",
+      "source": "中新网体育",
+      "tag": "cul"
+    },
+    {
+      "title": "巩俐首演电视剧是“下凡”“降身价”？影视“鄙视链”早该翻篇了",
+      "sum": "12月2日，优酷官宣与演员巩俐合作其首部剧集作品，巩俐担任领衔主演，并出任创意总监。据平台方披露，该项目将讲述一个关于母子情感关系的故事",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743542.shtml",
+      "source": "中新网文化",
+      "tag": "cul"
+    },
+    {
+      "title": "欢乐起鱼庆丰年 杭州西溪干塘活动尽显江南渔耕文化",
+      "sum": "12月5日，浙江杭州西溪湿地举办干塘活动，吸引众多游人下塘快乐捕鱼。中新社记者 王刚 摄 12月5日，游人在鱼塘中捕获大鱼。当日，浙江杭州西溪湿地举办干塘活动，吸引众多游人下塘快乐",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-06/10743582.shtml",
+      "source": "中新网",
+      "tag": "cul"
+    },
+    {
+      "title": "安东尼奥·普切出任中国U-21国家男子足球队主教练",
+      "sum": "据中国足球协会网站消息，为进一步做好2028年洛杉矶奥运会预选赛备战工作，经中国足球协会技术委员会评估组评议，中国足球协会研究决定，聘任安东尼奥·普切(Antonio Puche)",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743617.shtml",
+      "source": "中新网",
+      "tag": "sport"
+    },
+    {
+      "title": "2026年“中华美食·西藏味道”美食大赛总决赛在拉萨开赛",
+      "sum": "2026年“中华美食·西藏味道”美食大赛总决赛5日在拉萨开赛。大赛设健康营养套餐主体赛事和甜茶、藏面制作单项技能挑战赛配套赛事，来自西藏各市地的94名厨艺精英齐聚赛场，开启为期两天",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743509.shtml",
+      "source": "中新网社会",
+      "tag": "sport"
+    },
+    {
+      "title": "广西智慧农业（数字乡村）创新大赛收官 赛事成果集中签约",
+      "sum": "2026年广西智慧农业(数字乡村)创新大赛成果交流暨合作签约活动5日在广西钦州市举行。获奖团队代表、投融资机构、农业龙头企业及专家学者齐聚一堂，共同见证创新项目牵手产业平台",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743573.shtml",
+      "source": "中新网财经",
+      "tag": "sport"
+    },
+    {
+      "title": "2026年粤港澳大湾区青少年网球比赛在广州开赛",
+      "sum": "“中国体育彩票”2026年粤港澳大湾区青少年网球比赛(简称“赛事”)5日在广州市黄埔区开赛。来自粤港澳三地的近200名青少年网球选手同场竞技，以球会友",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743570.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "消息称拳头游戏正开发全新 3V3 街机风格足球游戏“Project G/FLX”，采用快节奏对战机制",
+      "sum": "据消息源 Sarge OP 透露，拳头游戏（Riot Games）正在开发一款全新的 3V3 街机风格足球游戏，项目代号为“Project G / FLX”，将同时登陆 PC 和主",
+      "url": "https://www.ithome.com/1/037/581.htm",
+      "source": "IT之家",
+      "tag": "sport"
+    },
+    {
+      "title": "冬季寒冷 取暖谨防低温烫伤",
+      "sum": "朝“问”健康丨冬季寒冷 取暖谨防低温烫伤",
+      "url": "https://www.chinanews.com.cn/life/2026/12-06/10743609.shtml",
+      "source": "中新网",
+      "tag": "life"
+    },
+    {
+      "title": "从落地到落细 雪假“上新” 体验升级",
+      "sum": "近日，收到雪假通知后，吉林长春家长陶女士第一时间订好去安徽的机票，“女儿读小学二年级，语文课上学了《黄山奇石》，打算带她去实地看看。亲身感受印象才更深，老师也很支持”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743588.shtml",
+      "source": "中新网社会",
+      "tag": "life"
+    },
+    {
+      "title": "中国援莱索托医疗队向马塞卢两家医院捐赠药械",
+      "sum": "中国驻莱索托大使馆与莱索托卫生部在马塞卢地区医院共同举行医疗物资捐赠活动。中国(湖北)第20批援莱索托医疗队向马塞卢地区医院和马费腾医院捐赠89个品规药械",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743364.shtml",
+      "source": "中新网国际",
+      "tag": "life"
+    },
+    {
+      "title": "（投资中国）正大集团从“在中国，为中国”迈向“在中国，为世界”",
+      "sum": "上海浦东陆家嘴核心商圈地标正大广场新一轮业态升级将引入泰国正大集团首创的“快乐健康幸福城”商业模式，从传统购物场所转向全龄化生活体验空间。正大集团资深副董事长罗家顺近日在上海接受中",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743505.shtml",
+      "source": "中新网财经",
+      "tag": "life"
+    },
+    {
+      "title": "古装断案笑语健康 微短剧《健康开心府》传播成效研讨会在京举行",
+      "sum": "一声惊堂木响，百姓带着各自的健康困惑走进公堂，一场场别开生面的“审理”就此展开……以古装包公断案形式演绎、由广西一线医务人员出演的健康科普微短剧《健康开心府》，已在多个网络平台上线",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743234.shtml",
+      "source": "中新网文化",
       "tag": "life"
     }
   ]

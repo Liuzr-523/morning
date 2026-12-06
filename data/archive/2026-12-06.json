@@ -1,0 +1,393 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T11:24:31+08:00",
+  "generator": "github-actions-rss",
+  "perTag": 5,
+  "news": [
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "sum": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffe",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "sum": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "sum": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlle",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "source": "微软研究院",
+      "tag": "ai"
+    },
+    {
+      "title": "微软：Sico-GUI-9B 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-04 · image-text-to-text · 164 下载",
+      "url": "https://hf-mirror.com/models/microsoft/Sico-GUI-9B",
+      "source": "微软",
+      "tag": "ai"
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "sum": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "sum": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "微软：Sico-GUI-4B 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-04 · image-text-to-text · 201 下载",
+      "url": "https://hf-mirror.com/models/microsoft/Sico-GUI-4B",
+      "source": "微软",
+      "tag": "ai"
+    },
+    {
+      "title": "The demand for frontier intelligence",
+      "sum": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "How agents are reshaping software engineering",
+      "sum": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "微软：Sico-GUI-2B 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-04 · image-text-to-text · 171 下载",
+      "url": "https://hf-mirror.com/models/microsoft/Sico-GUI-2B",
+      "source": "微软",
+      "tag": "ai"
+    },
+    {
+      "title": "Agentic Geometric Perception",
+      "sum": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies r",
+      "url": "https://arxiv.org/abs/2612.06322v1",
+      "source": "arXiv · 2612.06322v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Linear? Representation? Hypothesis?",
+      "sum": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yieldi",
+      "url": "https://arxiv.org/abs/2612.06321v1",
+      "source": "arXiv · 2612.06321v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Learning to Learn Experiential Knowledge",
+      "sum": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: conver",
+      "url": "https://arxiv.org/abs/2612.06319v1",
+      "source": "arXiv · 2612.06319v1",
+      "tag": "ai"
+    },
+    {
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "sum": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have ",
+      "url": "https://arxiv.org/abs/2612.06318v1",
+      "source": "arXiv · 2612.06318v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Ho",
+      "sum": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dyn",
+      "url": "https://arxiv.org/abs/2612.06312v1",
+      "source": "arXiv · 2612.06312v1",
+      "tag": "ai"
+    },
+    {
+      "title": "云南旅居与医康养产业如何发展？专家学者在腾冲建言",
+      "sum": "12月5日，作为2026腾冲科学家论坛分论坛之一的旅居与医康养创新发展论坛在云南腾冲举办。约150名院士专家及政企代表等参会，共探云南旅居医康养产业发展路径",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743611.shtml",
+      "source": "中新网",
+      "tag": "tech"
+    },
+    {
+      "title": "哪些情形算跨境赌博？新防治条例明确了→",
+      "sum": "出国旅游，在境外打打牌、赢点小钱，算不算跨境赌博？在家拿手机给境外赌场下注，又算不算？ 答案就在国务院近日公布的《跨境赌博防治条例》里，条例明年1月1日起施行",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743574.shtml",
+      "source": "中新网社会",
+      "tag": "tech"
+    },
+    {
+      "title": "英国扶持量子科技企业 助推新一轮再工业化",
+      "sum": "英国政府5日宣布新一轮量子科技产业扶持计划，投入1.4亿英镑专项资金，扶持本土11家前沿量子企业，加速科研成果产业化，助力英国开启新一轮再工业化进程",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743559.shtml",
+      "source": "中新网国际",
+      "tag": "tech"
+    },
+    {
+      "title": "二手平台卖闲置要交税？官方给说法了！",
+      "sum": "最近你有没有刷到这个聊天截图？闲鱼、转转这些二手平台的交易记录，都同步到个税App里了，卖个旧手机、旧包包，几百到上万的收入都要交税，不少人心里直打鼓：我就转手点家里闲置的旧东西，",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743624.shtml",
+      "source": "中新网财经",
+      "tag": "tech"
+    },
+    {
+      "title": "文化观察：云湖遗址对世界海洋文化研究意味着什么？",
+      "sum": "12月4日，万年云湖遗址重大考古发现新闻发布会在浙江宁波举行。会上，中国社会科学院学部委员、一级研究员，宁波地域文明探源工程首席专家王巍表示，宁波发现中国目前年代最早、埋藏最深的海",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743243.shtml",
+      "source": "中新网文化",
+      "tag": "tech"
+    },
+    {
+      "title": "秋假、雪假接续落地——错峰游让秋冬旅游“淡季不淡”",
+      "sum": "11月以来，各地秋假、雪假相继落地，旅游市场迎来一波持续热度，不少景区客流量增长，冰雪游、避寒游、研学游亮点不断。这股出游热改写了秋冬传统旅游淡季的市场节奏，为旅游消费市场带来新增",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743623.shtml",
+      "source": "中新网",
+      "tag": "fin"
+    },
+    {
+      "title": "部分机构擅自开展研学游活动导致问题频出 研学游如何有保障见实效？",
+      "sum": "安徽省文化和旅游厅日前公布最新一批旅游行业导游乱象、强制消费等问题行政处罚典型案例，其中一则某艺术培训机构未经许可经营旅行社业务的案例，更是直指近年来部分研学机构违规擅自开展研学游",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743577.shtml",
+      "source": "中新网社会",
+      "tag": "fin"
+    },
+    {
+      "title": "11月中国仓储指数重回扩张区间 行业运行企稳向好",
+      "sum": "中国物流与采购联合会5日发布的数据显示，11月份，中国仓储指数为51.4%，较上月回升1.6个百分点，时隔三个月重回扩张区间，行业运行企稳向好",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743506.shtml",
+      "source": "中新网财经",
+      "tag": "fin"
+    },
+    {
+      "title": "“骑遇广西”桂林阳朔开赛 千骑竞速山水画廊",
+      "sum": "12月5日上午，2026“桂野仙踪·户外运动总有一款适合你”体育消费嘉年华系列活动之“骑遇广西·桂林阳朔自行车骑行挑战赛”在阳朔湾码头鸣笛开赛，近千名区内外骑行爱好者进入阳朔山水画",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743571.shtml",
+      "source": "中新网体育",
+      "tag": "fin"
+    },
+    {
+      "title": "牙膏强制性新国标今天发布 2028年6月实施",
+      "sum": "牙膏作为日用消费品，直接关系全民口腔健康。由国家药监局组织起草、国家标准委发布的首个牙膏强制性国家标准——《牙膏安全通用技术要求》，今天正式出台，2028年6月开始实施",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-04/10742463.shtml",
+      "source": "中新网健康",
+      "tag": "fin"
+    },
+    {
+      "title": "以星航运美西电商快线ZX3首航厦门港",
+      "sum": "“以星梅丽娜”轮5日靠泊厦门港海天码头，预计于6日离泊，标志着由以星航运运营的美西电商快线ZX3首航厦门港",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743587.shtml",
+      "source": "中新网",
+      "tag": "cn"
+    },
+    {
+      "title": "日本民众举行抗议活动 反对政府部署远程导弹",
+      "sum": "综合日媒报道，当地时间12月5日，日本市民团体在北海道上富良野町举行抗议活动，反对日本将在当地部署远程导弹“25式高速滑翔弹”",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743591.shtml",
+      "source": "中新网国际",
+      "tag": "cn"
+    },
+    {
+      "title": "国内航线燃油附加费今起上调",
+      "sum": "",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743397.shtml",
+      "source": "中新网财经",
+      "tag": "cn"
+    },
+    {
+      "title": "上海动员部署2027年港澳台侨青年学生实习计划",
+      "sum": "近日，2026年港澳台侨青年学生实习计划总结交流会暨2027年实习计划动员部署会在上海召开。上海市政府侨办主任、上海海外联谊会副会长王霄汉出席并讲话，实习计划工作专班项目负责人、联",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743498.shtml",
+      "source": "中新网教育",
+      "tag": "cn"
+    },
+    {
+      "title": "2060 年我国能源自给率将提升至 95%，2035 年一次能源需求达峰",
+      "sum": "据央视新闻报道，12 月 3 日至 4 日，2026 国际能源发展论坛在北京举行。论坛上发布的《世界与中国能源展望报告（2026 版）》显示，依托国内产能稳步抬升、能源自给水平持续",
+      "url": "https://www.ithome.com/1/037/554.htm",
+      "source": "IT之家",
+      "tag": "cn"
+    },
+    {
+      "title": "以侨为“桥”聚侨智 海外专家走进宁德寻觅合作新机",
+      "sum": "5日，“海外人才宁德行”——2026年侨智专家宁德考察交流活动走进福建省宁德市，专家们实地探访当地发展变化和产业投资环境，深化联络对接、交流合作，共寻合作机遇",
+      "url": "https://www.chinanews.com.cn/hr/2026/12-06/10743595.shtml",
+      "source": "中新网",
+      "tag": "intl"
+    },
+    {
+      "title": "中东部将有大范围雨雪和强降温天气 四川盆地等地有大雾天气",
+      "sum": "据中央气象台网站消息，今晨，陕西关中、山西、四川盆地等地出现大雾。预计未来三天，中东部地区将有大范围雨雪和强降温天气，大部地区降温显著，内蒙古、华北、东北等地部分地区降雪较强，局地",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743572.shtml",
+      "source": "中新网社会",
+      "tag": "intl"
+    },
+    {
+      "title": "美国胡德堡军事基地枪击案凶手被执行死刑",
+      "sum": "综合美媒报道，美国得克萨斯州胡德堡军事基地枪击案凶手尼达尔·哈桑5日被执行死刑",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743583.shtml",
+      "source": "中新网国际",
+      "tag": "intl"
+    },
+    {
+      "title": "国产储能产品走俏海外 订单按小时调度发货",
+      "sum": "临近年底，广东深圳储能企业迎来集中出货高峰，便携储能、家庭储能产品在欧洲、北美等市场持续热销，部分品类出现脱销。火热行情快速传导至生产端，企业满负荷运转、两班倒赶交付，部分企业订单",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743555.shtml",
+      "source": "中新网财经",
+      "tag": "intl"
+    },
+    {
+      "title": "滑雪大跳台世界杯北京站：中国选手刘梦婷摘银 苏翊鸣无缘奖牌",
+      "sum": "2026-2027赛季国际雪联单板及自由式滑雪大跳台世界杯北京站5日在首钢滑雪大跳台“雪飞天”收官。中国选手刘梦婷连续第二次在“雪飞天”获得自由式滑雪女子组亚军，两届冬奥会冠军、中",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743525.shtml",
+      "source": "中新网体育",
+      "tag": "intl"
+    },
+    {
+      "title": "青海首个国家区域医疗中心满“周岁”：在家门口看得好病",
+      "sum": "12月5日，青海首个国家区域医疗中心——西安交通大学第一附属医院青海医院迎来揭牌运营一周年",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743575.shtml",
+      "source": "中新网社会",
+      "tag": "edu"
+    },
+    {
+      "title": "搭职工体育交流桥梁 中国职工匹克球系列赛商洛站开赛",
+      "sum": "2026年中国职工匹克球系列赛暨秦岭商臻·城市匹克球挑战赛5日在商洛职业技术学院大学生活动中心开赛。来自全国的28支代表队、400余人齐聚秦岭腹地，在为期两天的赛程中展开竞技交流，",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743352.shtml",
+      "source": "中新网体育",
+      "tag": "edu"
+    },
+    {
+      "title": "2026年北师大版书法教材实验区交流研讨会在京举行",
+      "sum": "“翰墨修身 以书育人——2026年北师大版书法教材实验区交流研讨会”12月2日至4日在北京举行",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743366.shtml",
+      "source": "中新网教育",
+      "tag": "edu"
+    },
+    {
+      "title": "中德胰腺外科合作交流活动在波鸿举办",
+      "sum": "上海交通大学医学院附属瑞金医院与波鸿鲁尔大学附属圣约瑟夫医院胰腺外科合作交流活动2日在波鸿举办。中国驻杜塞尔多夫总领事余勇、波鸿医院院长哈讷菲尔德、瑞金医院副院长沈柏用、德国大外科",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-03/10741790.shtml",
+      "source": "中新网健康",
+      "tag": "edu"
+    },
+    {
+      "title": "拼多多「免费送货入村」满一年 乡村市场投入初见成效",
+      "sum": "作者｜李苏 编辑｜郑玄 拼多多的长期主义，在乡村物流上的投入还在持续。 11 月中旬，江西省婺源县甲路村的伞艺基地接待了四百多名前来研学的学生。这个村子制作纸伞的历史相传始于南宋咸",
+      "url": "https://www.geekpark.net/news/374869",
+      "source": "极客公园",
+      "tag": "edu"
+    },
+    {
+      "title": "“之江同心·我们的幸福计划”走进浙江仙居 绿色发展促共富",
+      "sum": "共富市集上，仙居杨梅、油茶等特色农副产品摆满摊位；会场中，同心商城、米赢文化与神仙大农签下助农订单；与此同时，医疗专家深入乡村，把“专家号”送到村民家门口——12月4日至5日，“之",
+      "url": "https://www.chinanews.com.cn/txy/2026/12-06/10743590.shtml",
+      "source": "中新网",
+      "tag": "cul"
+    },
+    {
+      "title": "赣港两地市集文化“云牵手”",
+      "sum": "题：赣港两地市集文化“云牵手”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743399.shtml",
+      "source": "中新网社会",
+      "tag": "cul"
+    },
+    {
+      "title": "全国近3000名户外爱好者竞速武汉江夏“矿坑秘境”",
+      "sum": "2026中国城市户外运动大赛暨中国家庭户外运动挑战赛(湖北·武汉江夏站)5日鸣枪开赛，全国各地近3000名户外运动爱好者齐聚江夏灵山生态文化旅游区，沿着矿坑蓝湖、悬崖飞瀑的“高颜值",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743452.shtml",
+      "source": "中新网体育",
+      "tag": "cul"
+    },
+    {
+      "title": "巩俐首演电视剧是“下凡”“降身价”？影视“鄙视链”早该翻篇了",
+      "sum": "12月2日，优酷官宣与演员巩俐合作其首部剧集作品，巩俐担任领衔主演，并出任创意总监。据平台方披露，该项目将讲述一个关于母子情感关系的故事",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743542.shtml",
+      "source": "中新网文化",
+      "tag": "cul"
+    },
+    {
+      "title": "欢乐起鱼庆丰年 杭州西溪干塘活动尽显江南渔耕文化",
+      "sum": "12月5日，浙江杭州西溪湿地举办干塘活动，吸引众多游人下塘快乐捕鱼。中新社记者 王刚 摄 12月5日，游人在鱼塘中捕获大鱼。当日，浙江杭州西溪湿地举办干塘活动，吸引众多游人下塘快乐",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-06/10743582.shtml",
+      "source": "中新网",
+      "tag": "cul"
+    },
+    {
+      "title": "安东尼奥·普切出任中国U-21国家男子足球队主教练",
+      "sum": "据中国足球协会网站消息，为进一步做好2028年洛杉矶奥运会预选赛备战工作，经中国足球协会技术委员会评估组评议，中国足球协会研究决定，聘任安东尼奥·普切(Antonio Puche)",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743617.shtml",
+      "source": "中新网",
+      "tag": "sport"
+    },
+    {
+      "title": "2026年“中华美食·西藏味道”美食大赛总决赛在拉萨开赛",
+      "sum": "2026年“中华美食·西藏味道”美食大赛总决赛5日在拉萨开赛。大赛设健康营养套餐主体赛事和甜茶、藏面制作单项技能挑战赛配套赛事，来自西藏各市地的94名厨艺精英齐聚赛场，开启为期两天",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743509.shtml",
+      "source": "中新网社会",
+      "tag": "sport"
+    },
+    {
+      "title": "广西智慧农业（数字乡村）创新大赛收官 赛事成果集中签约",
+      "sum": "2026年广西智慧农业(数字乡村)创新大赛成果交流暨合作签约活动5日在广西钦州市举行。获奖团队代表、投融资机构、农业龙头企业及专家学者齐聚一堂，共同见证创新项目牵手产业平台",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743573.shtml",
+      "source": "中新网财经",
+      "tag": "sport"
+    },
+    {
+      "title": "2026年粤港澳大湾区青少年网球比赛在广州开赛",
+      "sum": "“中国体育彩票”2026年粤港澳大湾区青少年网球比赛(简称“赛事”)5日在广州市黄埔区开赛。来自粤港澳三地的近200名青少年网球选手同场竞技，以球会友",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743570.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "消息称拳头游戏正开发全新 3V3 街机风格足球游戏“Project G/FLX”，采用快节奏对战机制",
+      "sum": "据消息源 Sarge OP 透露，拳头游戏（Riot Games）正在开发一款全新的 3V3 街机风格足球游戏，项目代号为“Project G / FLX”，将同时登陆 PC 和主",
+      "url": "https://www.ithome.com/1/037/581.htm",
+      "source": "IT之家",
+      "tag": "sport"
+    },
+    {
+      "title": "冬季寒冷 取暖谨防低温烫伤",
+      "sum": "朝“问”健康丨冬季寒冷 取暖谨防低温烫伤",
+      "url": "https://www.chinanews.com.cn/life/2026/12-06/10743609.shtml",
+      "source": "中新网",
+      "tag": "life"
+    },
+    {
+      "title": "从落地到落细 雪假“上新” 体验升级",
+      "sum": "近日，收到雪假通知后，吉林长春家长陶女士第一时间订好去安徽的机票，“女儿读小学二年级，语文课上学了《黄山奇石》，打算带她去实地看看。亲身感受印象才更深，老师也很支持”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743588.shtml",
+      "source": "中新网社会",
+      "tag": "life"
+    },
+    {
+      "title": "中国援莱索托医疗队向马塞卢两家医院捐赠药械",
+      "sum": "中国驻莱索托大使馆与莱索托卫生部在马塞卢地区医院共同举行医疗物资捐赠活动。中国(湖北)第20批援莱索托医疗队向马塞卢地区医院和马费腾医院捐赠89个品规药械",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743364.shtml",
+      "source": "中新网国际",
+      "tag": "life"
+    },
+    {
+      "title": "（投资中国）正大集团从“在中国，为中国”迈向“在中国，为世界”",
+      "sum": "上海浦东陆家嘴核心商圈地标正大广场新一轮业态升级将引入泰国正大集团首创的“快乐健康幸福城”商业模式，从传统购物场所转向全龄化生活体验空间。正大集团资深副董事长罗家顺近日在上海接受中",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743505.shtml",
+      "source": "中新网财经",
+      "tag": "life"
+    },
+    {
+      "title": "古装断案笑语健康 微短剧《健康开心府》传播成效研讨会在京举行",
+      "sum": "一声惊堂木响，百姓带着各自的健康困惑走进公堂，一场场别开生面的“审理”就此展开……以古装包公断案形式演绎、由广西一线医务人员出演的健康科普微短剧《健康开心府》，已在多个网络平台上线",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743234.shtml",
+      "source": "中新网文化",
+      "tag": "life"
+    }
+  ]
+}
