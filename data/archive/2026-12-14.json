@@ -1,0 +1,393 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T18:08:18+08:00",
+  "generator": "github-actions-rss",
+  "perTag": 5,
+  "news": [
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "sum": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "sum": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work ",
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "source": "微软研究院",
+      "tag": "ai"
+    },
+    {
+      "title": "New updates to SynthID Detector",
+      "sum": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "微软：moge-2-vitb-normal 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-11 · depth-estimation · 0 下载",
+      "url": "https://hf-mirror.com/models/microsoft/moge-2-vitb-normal",
+      "source": "微软",
+      "tag": "ai"
+    },
+    {
+      "title": "Additional privacy information for Australian users",
+      "sum": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "sum": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "微软：moge-2-vits-normal 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-11 · depth-estimation · 0 下载",
+      "url": "https://hf-mirror.com/models/microsoft/moge-2-vits-normal",
+      "source": "微软",
+      "tag": "ai"
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "sum": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular st",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "sum": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "微软：moge-2-vitl-normal 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-11 · depth-estimation · 0 下载",
+      "url": "https://hf-mirror.com/models/microsoft/moge-2-vitl-normal",
+      "source": "微软",
+      "tag": "ai"
+    },
+    {
+      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+      "sum": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed ",
+      "url": "https://hf-mirror.com/papers/2612.16318",
+      "source": "arXiv · 2612.16318",
+      "tag": "ai"
+    },
+    {
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "sum": "OpenSauce separates platform-agnostic task skills from platform-specific environment interfaces, allowing coding agents to transfer robot experience a",
+      "url": "https://hf-mirror.com/papers/2612.17072",
+      "source": "arXiv · 2612.17072",
+      "tag": "ai"
+    },
+    {
+      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete ",
+      "sum": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow",
+      "url": "https://hf-mirror.com/papers/2612.18627",
+      "source": "arXiv · 2612.18627",
+      "tag": "ai"
+    },
+    {
+      "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Pa",
+      "sum": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy lear",
+      "url": "https://hf-mirror.com/papers/2612.17541",
+      "source": "arXiv · 2612.17541",
+      "tag": "ai"
+    },
+    {
+      "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+      "sum": "An action-conditioned video world model is adapted into a robotic data platform that generates audited clips with commanded actions and provenance, im",
+      "url": "https://hf-mirror.com/papers/2612.18985",
+      "source": "arXiv · 2612.18985",
+      "tag": "ai"
+    },
+    {
+      "title": "中国科学家在二氧化碳合成液化石油气领域获重大突破",
+      "sum": "记者14日获悉，安徽工业大学等单位科研人员研发出一种新型催化剂，成功以二氧化碳和氢气直接合成液化石油气",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748439.shtml",
+      "source": "中新网",
+      "tag": "tech"
+    },
+    {
+      "title": "“中国式现代化与坦桑尼亚农村发展”主题讲座举办",
+      "sum": "记者14日获悉，近日，中国社会科学院国家高端智库理事会秘书处与坦桑尼亚农村发展规划研究所在坦桑尼亚多多马联合举办“中国式现代化与坦桑尼亚农村发展”主题讲座",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748250.shtml",
+      "source": "中新网国际",
+      "tag": "tech"
+    },
+    {
+      "title": "从一辆单车到城市能源网络，科曼与哈啰共话绿色出行下一程",
+      "sum": "一辆共享单车、一块可以循环使用的电池、一辆能够自主行驶的汽车，看似属于不同的产业，却可能在未来的城市能源系统中产生新的交集",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748395.shtml",
+      "source": "中新网财经",
+      "tag": "tech"
+    },
+    {
+      "title": "第五届“两岸书院与经世致用文化研究”论坛在福建三明举行",
+      "sum": "第五届“两岸书院与经世致用文化研究”论坛12月11日至13日在福建三明举行。论坛以“两岸书院与中国自主知识体系”为主题，由福建省社会科学界联合会指导、三明学院主办，吸引两岸高校及文",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747949.shtml",
+      "source": "中新网文化",
+      "tag": "tech"
+    },
+    {
+      "title": "2026年“青春华章·青知讲说人”网络大思政课在京举行",
+      "sum": "12月10日，由北京市委网信办、市委教育工委、团市委、北京航空航天大学联合主办，中国青年网承办的2026年“青春华章·青知讲说人”网络大思政课在北京航空航天大学举行",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-10/10746504.shtml",
+      "source": "中新网教育",
+      "tag": "tech"
+    },
+    {
+      "title": "稳中求进，夯实经济高质量发展坚实根基",
+      "sum": "好评中国｜稳中求进，夯实经济高质量发展坚实根基",
+      "url": "https://www.chinanews.com.cn/ll/2026/12-14/10748446.shtml",
+      "source": "中新网",
+      "tag": "fin"
+    },
+    {
+      "title": "冰雪消费升温 开辟文旅产业新的增长空间",
+      "sum": "视频丨冰雪消费升温 开辟文旅产业新的增长空间",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748361.shtml",
+      "source": "中新网社会",
+      "tag": "fin"
+    },
+    {
+      "title": "大同—怀来—天津南1000千伏特高压交流工程山西段全线贯通",
+      "sum": "14日，国网山西省电力有限公司建设分公司传来消息，大同—怀来—天津南1000千伏特高压交流线路工程山西段于日前完成紧线作业、附件安装，标志着该工程山西段实现全线贯通",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748409.shtml",
+      "source": "中新网财经",
+      "tag": "fin"
+    },
+    {
+      "title": "宁夏银川：赛事引流聚人气 体商融合激活力",
+      "sum": "眼下正值“双十二”消费节点，宁夏银川市相关部门推动体育流量高效转化为消费客流，实现体育惠民与商业增效双向共赢",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748252.shtml",
+      "source": "中新网体育",
+      "tag": "fin"
+    },
+    {
+      "title": "中疾控：今年国家对重点人群接种流感疫苗出台一系列免费和支持性政策",
+      "sum": "国家卫生健康委举行新闻发布会，介绍时令节气与健康有关情况。中国疾病预防控制中心研究员安志杰在会上表示，我国的流感疫苗接种越来越经济便捷。今年，国家对重点人群流感疫苗接种出台了一系列",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-14/10748332.shtml",
+      "source": "中新网健康",
+      "tag": "fin"
+    },
+    {
+      "title": "“清水北上”六集纪录片《南水北调》上线仪式在京举行",
+      "sum": "近日，在南水北调东中线一期工程全面通水12周年之际，“清水北上”——六集纪录片《南水北调》上线仪式在北京举行。该片由农业农村部、水利部、中国文联指导，在北京市发改委、北京市文联、河",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-14/10748432.shtml",
+      "source": "中新网",
+      "tag": "cn"
+    },
+    {
+      "title": "宁夏：初步排查暂未发现地震造成的公路基础设施安全隐患",
+      "sum": "12月14日，甘肃会宁县发生5.8级地震，宁夏固原市西吉县震感强烈。地震发生后，宁夏交通运输厅迅速响应、紧急部署，公路管养、执法、运营企业等单位迅速上路，对辖区公路、桥梁、隧道、涵",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748390.shtml",
+      "source": "中新网社会",
+      "tag": "cn"
+    },
+    {
+      "title": "市场监管总局集中纠治限制商品要素自由流动卡点堵点问题",
+      "sum": "据市场监管总局网站消息，为贯彻落实党中央、国务院关于纵深推进全国统一大市场建设有关部署，市场监管总局于今年5月起组织开展破除妨碍统一市场和公平竞争卡点堵点专项行动，重点纠治限制商品",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748362.shtml",
+      "source": "中新网财经",
+      "tag": "cn"
+    },
+    {
+      "title": "2026年度山东省五大考古新发现揭晓 岗上遗址发现大型成规模祭祀区",
+      "sum": "“2026年，考古人员在滕州市岗上遗址核心区发现一处独立规划、社会性和集体性突出、性质明确的大型祭祀区，这是海岱地区首次发现大汶口文化时期大型成规模祭祀区。”山东省文物考古研究院副",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-14/10748408.shtml",
+      "source": "中新网文化",
+      "tag": "cn"
+    },
+    {
+      "title": "长城汽车：不法分子冒用欧拉名义向车主发送“重要召回提醒”，警惕诈骗信息",
+      "sum": "长城汽车旗下欧拉汽车官方微博发布声明，提醒国内车主警惕冒用“欧拉汽车”名义发送的“重要召回提醒”诈骗短信，公司已就相关冒名诈骗线索向公安机关报案。 IT之家从声明获悉，近期长城汽车",
+      "url": "https://www.ithome.com/1/041/626.htm",
+      "source": "IT之家",
+      "tag": "cn"
+    },
+    {
+      "title": "韩国前行政安全部长官李祥敏涉内乱案被判有期徒刑9年",
+      "sum": "韩国大法院(最高法院)14日就韩国前行政安全部长官李祥敏涉内乱案作出终审判决，李祥敏被判处有期徒刑9年",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748430.shtml",
+      "source": "中新网",
+      "tag": "intl"
+    },
+    {
+      "title": "外媒聚焦G20峰会：从发展共识到务实合作，中国为全球发展贡献力量",
+      "sum": "当地时间12月14日至15日，二十国集团(G20)领导人第二十一次峰会将在美国迈阿密举行",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748424.shtml",
+      "source": "中新网国际",
+      "tag": "intl"
+    },
+    {
+      "title": "IFRS 18落地在即 企业联营投资“记账规则”生变",
+      "sum": "上证报中国证券网讯(记者马慜)2027年1月1日起，《国际财务报告准则第18号——财务报表列示和披露》(IFRS18)将正式生效",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748294.shtml",
+      "source": "中新网财经",
+      "tag": "intl"
+    },
+    {
+      "title": "速度滑冰世界杯挪威斯塔万格站：中国队共获3金1银2铜",
+      "sum": "据国际滑联官网消息，2026-2027赛季速度滑冰世界杯挪威斯塔万格站于当地时间13日落下帷幕，中国队共获3金1银2铜，其中米兰冬奥会冠军宁忠岩斩获三枚金牌",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748185.shtml",
+      "source": "中新网体育",
+      "tag": "intl"
+    },
+    {
+      "title": "光影架桥，和合共生：第八届海南岛国际电影节东南亚系列文化活动收官",
+      "sum": "随着第八届海南岛国际电影节12日晚闭幕，本届电影节东南亚系列文化活动也在三亚圆满收官",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747830.shtml",
+      "source": "中新网文化",
+      "tag": "intl"
+    },
+    {
+      "title": "以服务暖客心 吉林市12条举措优化文旅全链条保障",
+      "sum": "随着长春2027第33届世界大学生冬季运动会(下称“长春大冬会”)筹备进入关键阶段，吉林市近日出台《吉林市分赛区服务保障措施12条》，聚焦“食、住、行、游、购、娱”和“两站一场”全",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748444.shtml",
+      "source": "中新网",
+      "tag": "edu"
+    },
+    {
+      "title": "长春大冬会首场雪上项目测试赛在吉林市举行",
+      "sum": "13日，长春2027第33届世界大学生冬季运动会单板滑雪平行项目测试赛暨2026-2027赛季全国单板滑雪平行项目U系列比赛(松花湖站U18组)在吉林省吉林市开赛。这是长春大冬会首",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-13/10747936.shtml",
+      "source": "中新网体育",
+      "tag": "edu"
+    },
+    {
+      "title": "谢投八先生后裔藏品捐赠仪式在福建师范大学举行",
+      "sum": "“文脉赓续百廿薪传·珍品献礼建校华诞——谢投八先生后裔藏品捐赠仪式”13日在福建师范大学旗山校区举行",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747842.shtml",
+      "source": "中新网文化",
+      "tag": "edu"
+    },
+    {
+      "title": "广州校园里的“世界课堂”：先认识自己，才能走向世界",
+      "sum": "题：广州校园里的“世界课堂”：先认识自己，才能走向世界",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-14/10748221.shtml",
+      "source": "中新网教育",
+      "tag": "edu"
+    },
+    {
+      "title": "全国儿童青少年心血管健康调查与干预项目扎实推进",
+      "sum": "近日，记者获悉，由国家体育总局青少司指导、国家体育总局运动医学研究所主办，国家应急部总医院大力支持的“全国儿童青少年心血管健康调查与干预项目”正扎实推进，一支跨医疗、体育、教育的团",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-13/10747833.shtml",
+      "source": "中新网健康",
+      "tag": "edu"
+    },
+    {
+      "title": "感受人与人的温度 艺术项目“暖手一分钟”启幕",
+      "sum": "艺术家杨烨炘发起的社会参与式艺术项目“暖手一分钟”日前在北京798艺术区价值空间开幕，展览由杜曦云担任策展人",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-14/10748421.shtml",
+      "source": "中新网",
+      "tag": "cul"
+    },
+    {
+      "title": "湖北出现低温雨雪冰冻天气 发布文旅行业风险提示",
+      "sum": "湖北省文旅厅14日发布《全省文旅行业风险工作提示》，各地文旅部门应加强安全生产各类风险研判，做好所属区域旅游景区风险点位防范应对",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748400.shtml",
+      "source": "中新网社会",
+      "tag": "cul"
+    },
+    {
+      "title": "少林功夫在柬埔寨受青睐",
+      "sum": "当地时间12月13日，柬埔寨少林寺文化中心在金边举行2026年度少林功夫年终考核，这场融合多元面孔、饱含禅武精神的年终考功吸引众多不同国籍、不同年龄层次的学员参与。当地各界代表齐聚",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748387.shtml",
+      "source": "中新网体育",
+      "tag": "cul"
+    },
+    {
+      "title": "第十五届海峡两岸电视艺术节昆明开幕",
+      "sum": "第十五届海峡两岸电视艺术节14日在云南昆明开幕。两岸视听行业专家、创作者以及青年主持新秀齐聚，通过两岸视听主题研讨会、两岸青年影像创作营、两岸艺术家主题采风、海峡两岸电视主持新秀会",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-14/10748341.shtml",
+      "source": "中新网文化",
+      "tag": "cul"
+    },
+    {
+      "title": "2026“智创未来”福建文旅高质量发展研讨活动在泉州举办",
+      "sum": "2026智创未来福建文旅高质量发展研讨活动12日在福建泉州举办，与会专家学者围绕福建文旅发展对策、闽式生活赋能文旅发展、政产学研用融合发展与研究联盟的职责担当等议题展开深入研讨，为",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-12/10747490.shtml",
+      "source": "中新网教育",
+      "tag": "cul"
+    },
+    {
+      "title": "WCBA常规赛第11轮：广东队战胜武汉队",
+      "sum": "2026—2027赛季中国女子篮球联赛(WCBA)常规赛第11轮13日晚在东莞举行，坐镇主场的广东奥普特女篮(简称“广东队”)以97:76战胜武汉盛帆黄鹤队(简称“武汉队”)，迎来",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748418.shtml",
+      "source": "中新网",
+      "tag": "sport"
+    },
+    {
+      "title": "中国足协回应“中青赛男子U13组冠军无人入选精英训练营”",
+      "sum": "据中国足协微博消息，针对网络上反映的“中青赛男子U13组冠军无人入选2026年南北地区青少年球员精英训练营(2013年龄段)”一事，中国足协已对选拔程序和入营名单进行核查，现将有关",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748371.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "海边 “体校” 走红海南万宁 青年解锁运动度假新风尚",
+      "sum": "题：海边 “体校” 走红海南万宁 青年解锁运动度假新风尚",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748297.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "2026年全国智能魔方大赛在广州举行",
+      "sum": "记者14日从赛事组委会获悉，中国体育彩票·2026年全国智能魔方大赛暨段级位积分赛(广东站)(简称“赛事”)近日在广州市花都区东风体育馆举行。来自全国20余个城市的魔方运动爱好者同",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748262.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "传奇攀岩者亚历克斯与艾米丽亮相上海 点赞中国攀岩发展",
+      "sum": "12月13日，曾徒手登顶酋长岩的传奇攀岩运动员亚历克斯·霍诺德，与首位在24小时内自由攀登酋长岩的女性运动员艾米丽·哈林顿一同来到上海，参加北面举办的“开路探索局”社群活动，与现场",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748241.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "读懂“稳就业”释放的民生信号",
+      "sum": "财米油盐丨读懂“稳就业”释放的民生信号",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748365.shtml",
+      "source": "中新网社会",
+      "tag": "life"
+    },
+    {
+      "title": "重庆完成基层医疗机构医用计量器具全覆盖检定 合格率达98.4%",
+      "sum": "重庆市市场监督管理局14日对外公布，重庆市2026年完成基层医疗机构医用计量器具全覆盖检定10万台(件)，整体合格率达98.4%，为基层医疗计量精准度装上了“安全锁”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748410.shtml",
+      "source": "中新网财经",
+      "tag": "life"
+    },
+    {
+      "title": "专家：冬季脑卒中高发 识别这些预警信号",
+      "sum": "国家卫生健康委举行新闻发布会，介绍时令节气与健康有关情况。北京医院主任医师苏闻介绍，脑卒中俗称“中风”，是急性脑血管病，主要分缺血性和出血性两大类。冬天确实是脑血管病的高发季，核心",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-14/10748343.shtml",
+      "source": "中新网健康",
+      "tag": "life"
+    },
+    {
+      "title": "吉林冰雪巧思：一外一内游人邂逅两种雾凇浪漫",
+      "sum": "赏完松花江边凝在枝头的天然雾凇，新加坡游客陈俊豪转身走进雾凇实验室，霜花同样裹满枝桠。他对着两组画面拍摄短视频发到社交平台，配文发问：“哪个雾凇是室外的，哪个是室内的？傻傻分不清。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748422.shtml",
+      "source": "中新网社会",
+      "tag": "life"
+    },
+    {
+      "title": "不是流感！这种病毒来势汹汹，普遍易感！",
+      "sum": "进入冬季",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-14/10748265.shtml",
+      "source": "中新网健康",
+      "tag": "life"
+    }
+  ]
+}
