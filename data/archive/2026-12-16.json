@@ -1,0 +1,393 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T00:10:27+08:00",
+  "generator": "github-actions-rss",
+  "perTag": 5,
+  "news": [
+    {
+      "title": "How scientists really use AI, according to new data",
+      "sum": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "sum": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classi",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense p",
+      "sum": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "source": "微软研究院",
+      "tag": "ai"
+    },
+    {
+      "title": "腾讯：LIVoice-Simul-4B 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-14 · audio-to-audio · 0 下载",
+      "url": "https://hf-mirror.com/models/tencent/LIVoice-Simul-4B",
+      "source": "腾讯",
+      "tag": "ai"
+    },
+    {
+      "title": "DeepSeek：DeepSeek-V4.1-Flash-1214 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-12 · image-text-to-text · 22018 下载",
+      "url": "https://hf-mirror.com/models/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source": "DeepSeek",
+      "tag": "ai"
+    },
+    {
+      "title": "微软：moge-2-vitb-normal 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-11 · depth-estimation · 0 下载",
+      "url": "https://hf-mirror.com/models/microsoft/moge-2-vitb-normal",
+      "source": "微软",
+      "tag": "ai"
+    },
+    {
+      "title": "New updates to SynthID Detector",
+      "sum": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "Meet Skydive",
+      "sum": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "sum": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work ",
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "source": "微软研究院",
+      "tag": "ai"
+    },
+    {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "sum": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "sum": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the",
+      "url": "https://hf-mirror.com/papers/2612.18501",
+      "source": "arXiv · 2612.18501",
+      "tag": "ai"
+    },
+    {
+      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "sum": "ArcheOne-3D is a 3D-native multimodal large language model that performs instruction-guided 3D object grounding with structured 3D bounding boxes and ",
+      "url": "https://hf-mirror.com/papers/2612.19038",
+      "source": "arXiv · 2612.19038",
+      "tag": "ai"
+    },
+    {
+      "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+      "sum": "AuxGeoWAM uses an auxiliary geometry diffusion transformer to supervise a robotic policy backbone with ground-truth XYZ point maps, improving manipula",
+      "url": "https://hf-mirror.com/papers/2612.21728",
+      "source": "arXiv · 2612.21728",
+      "tag": "ai"
+    },
+    {
+      "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Syste",
+      "sum": "OpenOCRv2 combines scalable automated data construction with compact task-specific detection and recognition models to achieve accurate, efficient gen",
+      "url": "https://hf-mirror.com/papers/2612.19433",
+      "source": "arXiv · 2612.19433",
+      "tag": "ai"
+    },
+    {
+      "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+      "sum": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine",
+      "url": "https://hf-mirror.com/papers/2612.20313",
+      "source": "arXiv · 2612.20313",
+      "tag": "ai"
+    },
+    {
+      "title": "云南德宏发现中国植物新记录物种中缅藏瓜",
+      "sum": "近日，研究人员在云南铜壁关省级自然保护区采集到兼具花、叶、果实的完整葫芦科植物标本，经中国科学院西双版纳热带植物园研究员谭运洪鉴定确认，该物种为中国新记录植物——中缅藏瓜",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749379.shtml",
+      "source": "中新网",
+      "tag": "tech"
+    },
+    {
+      "title": "“海牛Ⅲ号”全海深海底取芯钻机系统海试成功 最大作业水深7742.5米刷新世界纪录",
+      "sum": "据中国船舶集团有限公司第七〇四研究所12月15日发布的消息，由湖南科技大学牵头，中国船舶集团有限公司第七〇四研究所与中天科技海缆股份有限公司联合研制的世界首套全海深海底取芯钻机系统",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749229.shtml",
+      "source": "中新网社会",
+      "tag": "tech"
+    },
+    {
+      "title": "首届中国对话大会在德国柏林举行",
+      "sum": "由Quadriga柏林应用科学大学主办的首届中国对话大会(China Dialog 2026)14日至15日在德国柏林举行",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749261.shtml",
+      "source": "中新网国际",
+      "tag": "tech"
+    },
+    {
+      "title": "江西科技型企业贷款余额突破6000亿元",
+      "sum": "江西省科技厅党组成员、副厅长储怡士15日在南昌举行的新闻发布会上介绍，截至今年9月末，江西省科技型企业贷款余额达6046.45亿元，同比增长24.12%，高出全省各项贷款平均增速近",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749305.shtml",
+      "source": "中新网财经",
+      "tag": "tech"
+    },
+    {
+      "title": "新一届人形机器人半马拟于明年4月北京亦庄开赛",
+      "sum": "2027年人形机器人半程马拉松拟于2027年4月18日在北京经济技术开发区(也称“北京亦庄”)开跑，将突出“更稳定、更安全、更自主、更拟人”四大技术导向",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748506.shtml",
+      "source": "中新网体育",
+      "tag": "tech"
+    },
+    {
+      "title": "香港“内地企业出海专班”已协助逾370家内地企业在港设立或扩展业务",
+      "sum": "香港特区政府商务及经济发展局局长丘应桦15日在港介绍，2025年10月以来，香港“内地企业出海专班”已协助超370家内地企业在香港设立或扩展业务，举办超过40场推广活动，接触超过8",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10749382.shtml",
+      "source": "中新网",
+      "tag": "fin"
+    },
+    {
+      "title": "俄罗斯学者：让“全球南方”成为全球经济治理的重要力量",
+      "sum": "12月14日至15日，二十国集团(G20)领导人第二十一次峰会在美国迈阿密举行。莫斯科国立国际关系学院国际问题研究所首席研究员丹尼斯·库兹涅佐夫接受人民网记者采访表示，俄罗斯和中国",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749000.shtml",
+      "source": "中新网国际",
+      "tag": "fin"
+    },
+    {
+      "title": "（经济观察）中国民企发债规模走高 企业积蓄发展动力",
+      "sum": "根据中国央行最新发布的数据，前11个月的社会融资规模增量中，债券、股票等直接融资占比约54%，已超信贷占比，融资方式正从银行信贷主导向多元市场融资拓展",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749328.shtml",
+      "source": "中新网财经",
+      "tag": "fin"
+    },
+    {
+      "title": "广西“县超”延续群众足球底色 球员 “为家乡而战”",
+      "sum": "广西壮族自治区人民政府新闻办公室14日召开新闻发布会介绍，为进一步推动足球运动普及，以赛事带动体文旅商农融合发展，促进县域经济活力提升，广西壮族自治区体育局联合14个设区市人民政府",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748443.shtml",
+      "source": "中新网体育",
+      "tag": "fin"
+    },
+    {
+      "title": "（文化新纪行）山东“微短剧+文旅”风起 “剧游联动”带火县域小城",
+      "sum": "数据显示，当前中国微短剧累计用户规模已突破8.5亿，市场迈入千亿量级，微短剧日渐成为大众文化消费里不容忽视的文艺形态。山东多地借此契机，将风土人情、非遗民俗、舌尖美食“搬”进微短剧",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-15/10748903.shtml",
+      "source": "中新网文化",
+      "tag": "fin"
+    },
+    {
+      "title": "上海市政府代表团抵达台北参加“2026上海台北城市论坛”",
+      "sum": "上海市副市长卢山率上海市政府代表团15日搭机抵达台北，将出席16日举办的“2026上海台北城市论坛”",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749387.shtml",
+      "source": "中新网",
+      "tag": "cn"
+    },
+    {
+      "title": "中国儿基会、中国妇基会携手爱心力量驰援甘肃地震灾区",
+      "sum": "12月14日凌晨，甘肃白银市会宁县发生5.8级地震。记者15日获悉，全国妇联第一时间通过甘肃省妇联了解受灾情况，专门召开会议部署相关工作。党组书记梁惠玲要求，甘肃省妇联组织要在当地",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749320.shtml",
+      "source": "中新网社会",
+      "tag": "cn"
+    },
+    {
+      "title": "国际观察：日本“新型军国主义”正在亮出更多吃人獠牙",
+      "sum": "12月11日，日本防卫省正式将“25式高速滑翔弹”部署在北海道的上富良野基地。这是日本国内第二处部署该型远程高超音速导弹的地点。今年3月，日本已在静冈县富士基地部署“25式高速滑翔",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749326.shtml",
+      "source": "中新网国际",
+      "tag": "cn"
+    },
+    {
+      "title": "海外中餐，不止一种“打开方式”",
+      "sum": "截至去年底，国际中餐市场规模突破三千九百亿美元，国内品牌海外门店超七十万家——",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-15/10748788.shtml",
+      "source": "中新网文化",
+      "tag": "cn"
+    },
+    {
+      "title": "漫威电影《复仇者联盟 5》今日上映：预售破 3 亿，口碑两极分化",
+      "sum": "漫威新片《复仇者联盟 5：毁灭之日》今日在中国内地正式上映，比北美提前两天。 据灯塔专业版实时数据，截至 12 月 15 日 21 时 14 分，该片预售总票房突破 3 亿元。城市",
+      "url": "https://www.ithome.com/1/042/514.htm",
+      "source": "IT之家",
+      "tag": "cn"
+    },
+    {
+      "title": "探访北京丽泽城市航站楼：2027年投用 解锁“轻装出行”",
+      "sum": "五线交汇、24分钟直达北京大兴国际机场、行李可提前托运……北京丽泽城市航站楼(简称丽泽航站楼)主体封顶在即，记者15日走进这座“扎”入地下的枢纽施工现场了解到，项目主体结构已完成9",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749362.shtml",
+      "source": "中新网",
+      "tag": "intl"
+    },
+    {
+      "title": "韩国首尔多车连环碰撞致1死2伤",
+      "sum": "当地时间15日，韩国首尔市永登浦区发生一起多车连环碰撞事故，造成1人死亡、2人受伤",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749281.shtml",
+      "source": "中新网国际",
+      "tag": "intl"
+    },
+    {
+      "title": "“十五五”中国将推动更多中国认证检测机构走向国际市场",
+      "sum": "中国国家市场监管总局认证监管司司长周智高15日在北京举行的新闻发布会上介绍，“十五五”时期，官方将推动更多的中国认证检测机构走向国际市场，让更多的中国认证证书、检验检测报告得到国际",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749249.shtml",
+      "source": "中新网财经",
+      "tag": "intl"
+    },
+    {
+      "title": "LEV逆转AG获V26收官战冠军 新赛季赛制公布",
+      "sum": "V26无畏巡回厦门站暨2026无畏契约源能国际邀请赛12日于厦门收官。决赛中，LEV在0比2落后的情况下完成逆转，以3比2击败来自CN赛区的AG，夺得本次赛事冠军",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748612.shtml",
+      "source": "中新网体育",
+      "tag": "intl"
+    },
+    {
+      "title": "跟着赛事去旅游 郑州6条精品路线冀展“文武双全”",
+      "sum": "郑州市政府新闻办15日召开新闻发布会通报称，第十四届中国郑州国际少林武术大赛将于12月18日至22日在河南郑州举行，围绕赛事该市推出“功夫开赛，郑州启程——跟着赛事去旅游”6条Ci",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-15/10749173.shtml",
+      "source": "中新网文化",
+      "tag": "intl"
+    },
+    {
+      "title": "香港智能建造研发中心主任李泽湘：建设北都应推“小步快跑”、先行试点",
+      "sum": "“在北部都会区(简称‘北都’)推行教育、人才、科创、产业、体制机制一体化模式，需要采用‘小步快跑’的方法，在大规模铺开之前推出先行试点，快速试错，把整套模式跑通后再逐步推广。”香港",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10749375.shtml",
+      "source": "中新网",
+      "tag": "edu"
+    },
+    {
+      "title": "面向“十五五” 浙江如何建设教育强省？",
+      "sum": "题：面向“十五五” 浙江如何建设教育强省？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749277.shtml",
+      "source": "中新网社会",
+      "tag": "edu"
+    },
+    {
+      "title": "长春大冬会倒计时30天：场馆就位 赛程敲定",
+      "sum": "长春2027第33届世界大学生冬季运动会(下称“长春大冬会”)倒计时30天新闻发布会15日举行。长春市委常委、副市长江慧丰介绍，当前赛事场馆已就位，赛事赛程全部敲定",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-15/10749113.shtml",
+      "source": "中新网体育",
+      "tag": "edu"
+    },
+    {
+      "title": "“与星同行——中国百位作家手稿人大特展”开幕",
+      "sum": "“与星同行——中国百位作家手稿人大特展”开幕式暨“名家新作”阅读分享会(第4期)近日在中国人民大学举行",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-15/10749200.shtml",
+      "source": "中新网文化",
+      "tag": "edu"
+    },
+    {
+      "title": "武汉市教育局通知：明天继续停课一天",
+      "sum": "据“武汉教育”官方微博消息，为保障学生安全，据最新天气预报，武汉市教育局发布通知：全市幼儿园、小学、初中明天(12月16日)停课。家长无法照料的，可将孩子送到学校，学校将妥善安排到",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-15/10749073.shtml",
+      "source": "中新网教育",
+      "tag": "edu"
+    },
+    {
+      "title": "北京怀柔打造东西贯通长城文旅带 推进农文商旅体科深度融合",
+      "sum": "北京市怀柔区积极打造东西贯通长城文旅带，推进农文商旅体科深度融合。目前，长城文旅带串联怀柔区16处景区、800余家精品民宿及近千家特色业态，逐步形成全域联动的文旅发展格局。“十五五",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749359.shtml",
+      "source": "中新网",
+      "tag": "cul"
+    },
+    {
+      "title": "北京将打造“中轴线上”文化IP 推出文旅线路和系列文化活动",
+      "sum": "北京市西城区文化和旅游局党组书记、局长孙丽莉在15日举行的新闻发布会上介绍，该区将携手东城区共同打造“中轴线上”文化IP，策划推出中轴线主题文旅线路，设计制作文旅资源地图，开展阅读",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749260.shtml",
+      "source": "中新网社会",
+      "tag": "cul"
+    },
+    {
+      "title": "“都江堰的治水智慧与中国传统医学”讲座在巴黎举办",
+      "sum": "巴黎中国文化中心当地时间近日举办“都江堰的治水智慧与中国传统医学——从水利工程到人体生命的平衡之道”专题讲座",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749214.shtml",
+      "source": "中新网国际",
+      "tag": "cul"
+    },
+    {
+      "title": "少林功夫在柬埔寨受青睐",
+      "sum": "当地时间12月13日，柬埔寨少林寺文化中心在金边举行2026年度少林功夫年终考核，这场融合多元面孔、饱含禅武精神的年终考功吸引众多不同国籍、不同年龄层次的学员参与。当地各界代表齐聚",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748387.shtml",
+      "source": "中新网体育",
+      "tag": "cul"
+    },
+    {
+      "title": "六小龄童：以美猴王为桥 向世界传递团结友善",
+      "sum": "“俺老孙来也！”一袭红衣、红框眼镜、红色运动鞋，67岁的六小龄童步履轻盈登台。挠腮、瞭望、耍“金箍棒”，一连串经典猴戏动作，瞬间唤醒观众记忆里鲜活的孙悟空",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-15/10749316.shtml",
+      "source": "中新网文化",
+      "tag": "cul"
+    },
+    {
+      "title": "职业化迈出新一步 首届中国台球俱乐部职业联赛将迎总决赛",
+      "sum": "2026年中国台球俱乐部职业联赛(简称“CBL联赛”)1/2淘汰赛日前落下帷幕，12月22日至27日，8家创始俱乐部将齐聚四川成都，迎来首届CBL联赛的总决赛",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-15/10749334.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "跑完马拉松到底要休息多久再跑步，请记住这些原则",
+      "sum": "2026年的秋冬季马拉松赛季依旧在继续，不少跑者还在经历着“甜蜜的烦恼”。每个周末或者隔一个周末，就会有一场中签的赛事",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-15/10748917.shtml",
+      "source": "中新网健康",
+      "tag": "sport"
+    },
+    {
+      "title": "女子中巡锦标赛将在珠海开杆 108位球员角逐年度收官战",
+      "sum": "2026女子中巡锦标赛15日在珠海举办赛前新闻发布会。该锦标赛将于12月16日至18日在东方(珠海)高尔夫球会举行，包括卫冕冠军石昱莉在内的108位球员将同场竞逐，决出本站冠军及赛",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-15/10749219.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "青岛男篮发布公告：刘维伟因身体原因辞去球队主教练职务",
+      "sum": "青岛国信海天篮球俱乐部15日发布公告称，球队主教练刘维伟因身体原因，已于近日提出辞去主教练职务。经充分沟通和友好协商，该俱乐部尊重其个人意愿，同意其辞职",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-15/10749161.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "广西第十六届运动会闭幕 刷新多项纪录创历届之最",
+      "sum": "12月14日晚，广西第十六届运动会(以下简称：广西区运会)闭幕式在北海市体育馆举行。历经4个月的赛程，本届广西区运会全部竞赛项目已圆满落幕，赛事在竞技成绩、全民健身、城市赋能等多方",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-15/10749024.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "香港跨年烟花汇演时长将延至15分钟 陈慧琳张智霖献唱",
+      "sum": "香港旅游发展局(简称“旅发局”)15日宣布，将于12月31日举行“中银香港2027香港跨年倒数”烟花汇演，与世界各地旅客欢度跨年时刻，共迎2027年",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10749374.shtml",
+      "source": "中新网",
+      "tag": "life"
+    },
+    {
+      "title": "中国记协发布关于主流媒体优质IP培养十项举措",
+      "sum": "15日，2026中国新媒体大会开幕式暨主论坛在杭州举行。会上，中华全国新闻工作者协会(以下简称“中国记协”)关于主流媒体优质IP培养的十项举措正式发布，签约仪式同步举行",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749343.shtml",
+      "source": "中新网社会",
+      "tag": "life"
+    },
+    {
+      "title": "泰国批准向外国游客统一收取450泰铢入境费",
+      "sum": "泰国政府15日发布公告称，批准向外国游客统一收取450泰铢(约合人民币90元)旅游入境费的方案。新规将适用于经航空、陆路和海路入境的外国游客，相关收入将用于旅游基础设施建设、旅游安",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749301.shtml",
+      "source": "中新网国际",
+      "tag": "life"
+    },
+    {
+      "title": "中新网评：羽绒降价羽绒服却越卖越贵，合理吗？",
+      "sum": "你有多久没有买羽绒服了？身上穿着的羽绒服是今年的最新款吗？近期，北方多地迎来新一轮降雪天气，气温显著下降，羽绒服成了出门刚需",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749339.shtml",
+      "source": "中新网财经",
+      "tag": "life"
+    },
+    {
+      "title": "烧炭取暖围炉煮茶警惕“隐形杀手”",
+      "sum": "血氧98%，老人却一氧化碳中毒",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-15/10748995.shtml",
+      "source": "中新网健康",
+      "tag": "life"
+    }
+  ]
+}
