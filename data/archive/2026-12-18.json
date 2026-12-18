@@ -1,0 +1,393 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T09:39:16+08:00",
+  "generator": "github-actions-rss",
+  "perTag": 5,
+  "news": [
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "sum": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "sum": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelera",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense p",
+      "sum": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "source": "微软研究院",
+      "tag": "ai"
+    },
+    {
+      "title": "智源：Tac-vla 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-17 · 模型 · 2 下载",
+      "url": "https://hf-mirror.com/models/BAAI/Tac-vla",
+      "source": "智源",
+      "tag": "ai"
+    },
+    {
+      "title": "Mistral：NemoChonk-Nano-95B-A7B-Preview 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-16 · 模型 · 0 下载",
+      "url": "https://hf-mirror.com/models/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "source": "Mistral",
+      "tag": "ai"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "sum": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "sum": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "Mistral：NemoChonk-Flash-422B-A24B-Preview 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-16 · 模型 · 0 下载",
+      "url": "https://hf-mirror.com/models/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "source": "Mistral",
+      "tag": "ai"
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "sum": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "sum": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable tha",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier",
+      "sum": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilem",
+      "url": "https://arxiv.org/abs/2612.27231v1",
+      "source": "arXiv · 2612.27231v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "sum": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means",
+      "url": "https://arxiv.org/abs/2612.27227v1",
+      "source": "arXiv · 2612.27227v1",
+      "tag": "ai"
+    },
+    {
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "sum": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation,",
+      "url": "https://arxiv.org/abs/2612.27226v1",
+      "source": "arXiv · 2612.27226v1",
+      "tag": "ai"
+    },
+    {
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "sum": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument o",
+      "url": "https://arxiv.org/abs/2612.27220v1",
+      "source": "arXiv · 2612.27220v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generati",
+      "sum": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cach",
+      "url": "https://arxiv.org/abs/2612.27215v1",
+      "source": "arXiv · 2612.27215v1",
+      "tag": "ai"
+    },
+    {
+      "title": "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
+      "sum": "12月18日，工业和信息化部等九部门印发《国家人形机器人产业标准体系建设指南(2026版)》。指南提出，到2028年，建成系统科学、协调配套的人形机器人产业标准体系，完成至少100",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750783.shtml",
+      "source": "中新网",
+      "tag": "tech"
+    },
+    {
+      "title": "事关中国，马斯克四次发声",
+      "sum": "当地时间16日，美国企业家马斯克再次发文谈及中国能源结构，这是他近日第四次发声肯定中国新能源发展",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750484.shtml",
+      "source": "中新网国际",
+      "tag": "tech"
+    },
+    {
+      "title": "问界以智慧科技点亮第三届华语音乐文学盛典",
+      "sum": "12月16日，第三届华语音乐文学盛典暨问界2026华语音乐文学之夜在重庆盛大启幕。继2025年首次合作后，问界再度成为本届盛典首席全程战略合作伙伴及唯一指定用车。从初次携手到再度同",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750133.shtml",
+      "source": "中新网文化",
+      "tag": "tech"
+    },
+    {
+      "title": "国内癌症防控等领域专家学者共探粤西癌症早筛体系建设",
+      "sum": "中国营养学会健康管理分会主任委员唐世琪、中国医学科学院肿瘤医院教授陈万青、南方科技大学公共卫生及应急管理学院教授陈可欣等国内癌症防控、健康管理、公共卫生及临床领域专家近日齐聚广东茂",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-15/10749283.shtml",
+      "source": "中新网健康",
+      "tag": "tech"
+    },
+    {
+      "title": "Valve 发布 SteamOS 3.10.3 预览版：内核升级 Linux 7.3，增强多款第三方掌机兼容性",
+      "sum": "Valve 面向 Steam Deck 预览（Preview）通道推送了 SteamOS 3.10.3 系统更新，该版本属于 SteamOS 3.10 系列的早期测试构建，包含尚未",
+      "url": "https://www.ithome.com/1/043/829.htm",
+      "source": "IT之家",
+      "tag": "tech"
+    },
+    {
+      "title": "美国30年期贷款利率降至7.15% 为5周来最低值",
+      "sum": "美国住房金融机构房地美(Freddie Mac)当地时间17日公布数据显示，美国30年期固定抵押贷款平均利率降至7.15%，是近5周以来的最低值",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750762.shtml",
+      "source": "中新网",
+      "tag": "fin"
+    },
+    {
+      "title": "北京朝阳以特色文旅场景吸引年轻客群 奥塔等将焕新亮相",
+      "sum": "北京市朝阳区将围绕时尚、潮流、活力、国际化的区域资源禀赋，持续以特色文旅场景吸引年轻客群，以客群结构优化助推消费升级，以消费升级引领商业更新、企业聚集和产业升级，不断推动活力青年友",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750714.shtml",
+      "source": "中新网社会",
+      "tag": "fin"
+    },
+    {
+      "title": "欧盟对俄罗斯发起第22轮制裁",
+      "sum": "欧盟17日对俄罗斯发起第22轮制裁，涉及能源、金融、贸易、体育、签证等多个领域，同时将针对俄罗斯的经济制裁延长至2029年12月末",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750730.shtml",
+      "source": "中新网国际",
+      "tag": "fin"
+    },
+    {
+      "title": "中外企业家谈海南自贸港封关一年：对未来充满信心",
+      "sum": "“我们原计划将海南分公司升级为外商独资子公司，后来决定把中国区华南总部落地海南。”12月17日，爱玛客服务产业(中国)有限公司总裁王永治说，因看好海南现代服务业发展机遇，企业增加资",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750687.shtml",
+      "source": "中新网财经",
+      "tag": "fin"
+    },
+    {
+      "title": "近期鱼油价格涨幅近八成 消费者该如何理性选购？",
+      "sum": "最近，不少消费者注意到，鱼油的价格出现明显上涨。以某仓储式会员制商店的一款自有品牌鱼油为例，300粒装产品售价从129元上涨到229.9元，单瓶贵了100多元，涨幅近八成。相关话题",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-15/10748717.shtml",
+      "source": "中新网健康",
+      "tag": "fin"
+    },
+    {
+      "title": "今年以来平潭口岸对共建“一带一路”国家出口港口工程设备超2亿元",
+      "sum": "6台起重机及配套设备驶往菲律宾、印度尼西亚 今年以来平潭口岸对共建“一带一路”国家出口港口工程设备超2亿元",
+      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-18/10750786.shtml",
+      "source": "中新网",
+      "tag": "cn"
+    },
+    {
+      "title": "普京表示将回应北约遏制 在受威胁方向部署兵力",
+      "sum": "俄罗斯总统普京17日在俄国防部部务委员会扩大会议上表示，北约持续扩张军事设施、在俄边境附近部署进攻性武器，并以“虚构威胁”为借口对俄实施“全面遏制”，俄方将作出回应，在受到威胁的方",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750731.shtml",
+      "source": "中新网国际",
+      "tag": "cn"
+    },
+    {
+      "title": "从产业一线到民生末梢 浙江民建企业家为高质量发展添活力",
+      "sum": "12月15日，“同心聚力·和合共富”浙江省民建企业家协会、台州市民建企业家协会2026年度工作会议在浙江台州召开，回顾总结了过去一年的工作，并部署2027年重点任务",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750690.shtml",
+      "source": "中新网财经",
+      "tag": "cn"
+    },
+    {
+      "title": "一场冰上盛会架起中俄青年友谊桥",
+      "sum": "12月16日，以“冰雪筑梦·中俄共融”为主题2026年中俄大学生冰雪嘉年华暨哈尔滨体育学院第三十七届冰上运动会在哈尔滨体育学院(国家冰雪运动学院)大学生滑冰馆举行。来自中国国内多所",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-16/10749864.shtml",
+      "source": "中新网体育",
+      "tag": "cn"
+    },
+    {
+      "title": "教育部公布2027年全国硕士研究生招生考试违法违规行为举报电话",
+      "sum": "据教育部网站消息，2027年全国硕士研究生招生考试在即。为严肃考风考纪，维护国家教育考试公平和考生合法权益，国家教育统一考试工作部际联席会议有关成员单位联合部署、齐抓共管，严厉打击",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-17/10750109.shtml",
+      "source": "中新网教育",
+      "tag": "cn"
+    },
+    {
+      "title": "美参众两院推翻特朗普对公开更多爱泼斯坦案文件法案的否决",
+      "sum": "美国国会参议院和众议院当地时间17日均投票推翻美国总统特朗普对公开更多爱泼斯坦案文件法案的否决，这意味着该法案将成为法律",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750740.shtml",
+      "source": "中新网",
+      "tag": "intl"
+    },
+    {
+      "title": "北京朝阳聚力建设“国际潮玩之都” 持续完善文化出海服务体系",
+      "sum": "北京市朝阳区文化产业持续增长，截至目前，北京市朝阳区规模以上文化企业数量达2090家，居全市首位。2027年，将加快泡泡玛特城市乐园二期、全球IP首发中心建设，聚力建设“国际潮玩之",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750705.shtml",
+      "source": "中新网社会",
+      "tag": "intl"
+    },
+    {
+      "title": "美参众两院压倒性多数推翻特朗普的否决，涉爱泼斯坦案法案正式生效，特朗普回应",
+      "sum": "据路透社等外媒报道，当地时间17日，美国国会众议院和参议院先后以压倒性多数推翻美总统特朗普对一项要求强制公开更多与爱泼斯坦案相关文件的法案的否决，使法案正式生效",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750750.shtml",
+      "source": "中新网国际",
+      "tag": "intl"
+    },
+    {
+      "title": "跨越中欧二十余年携手 专家：把国际科研合作优势转化为海南自贸港创新动能",
+      "sum": "一场始于德国实验室的博士后相遇，延续成跨越中欧、历时二十余年的科研携手",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750681.shtml",
+      "source": "中新网财经",
+      "tag": "intl"
+    },
+    {
+      "title": "2030年世界杯名额分配方案确定 中国队“抢票”难度几何？",
+      "sum": "当地时间16日，国际足联理事会在卡塔尔多哈举行会议，确认2030年世界杯决赛圈依旧维持48队参赛规模，46个直通席位分配与2026年世界杯保持一致",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750720.shtml",
+      "source": "中新网体育",
+      "tag": "intl"
+    },
+    {
+      "title": "2027研考准备就绪！教育部提醒广大考生诚信考试",
+      "sum": "据“微言教育”微信公众号消息，2027年全国硕士研究生招生考试将于2026年12月19日至20日举行。教育部深入学习贯彻党的二十届五中全会精神，坚持以考生为中心，会同国家教育统一考",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-18/10750776.shtml",
+      "source": "中新网",
+      "tag": "edu"
+    },
+    {
+      "title": "全国大学生滑雪联赛（华北赛区）在河北举办",
+      "sum": "14日至15日，学体联2026-2027年全国大学生滑雪联赛(华北赛区)在河北滦平金山岭银河滑雪场举办。来自全国27所高校的304名滑雪运动员参赛，角逐全国总决赛资格，也拉开了滦平",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750713.shtml",
+      "source": "中新网体育",
+      "tag": "edu"
+    },
+    {
+      "title": "好故事如何被出版、阅读和看见：番茄小说携手香港联合出版集团举办作家对谈",
+      "sum": "近日，番茄小说与香港联合出版集团在香港共同举办作家对谈，以“好故事如何被出版、阅读和看见”为主题，邀约作家蔡崇达，香港都会大学助理教授邵栋，番茄小说殿堂作家三九音域，番茄小说作家柠",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750137.shtml",
+      "source": "中新网文化",
+      "tag": "edu"
+    },
+    {
+      "title": "一片落叶的“高光时刻”：唐山乡村课堂刻出“人间万象”",
+      "sum": "题：一片落叶的“高光时刻”：唐山乡村课堂刻出“人间万象”",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-17/10750254.shtml",
+      "source": "中新网教育",
+      "tag": "edu"
+    },
+    {
+      "title": "心血管病预防从孩子抓起是治本之策",
+      "sum": "近日，由国家体育总局青少司指导、国家体育总局运动医学研究所主办，应急管理部应急总医院支持的“全国儿童青少年心血管健康调查与干预项目”正扎实推进，一支跨医疗、体育、教育的团队走进全国",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-16/10749416.shtml",
+      "source": "中新网健康",
+      "tag": "edu"
+    },
+    {
+      "title": "我国旅游列车未来或将评定星级",
+      "sum": "“旅游列车未来也会考虑评定星级。”文化和旅游部资源开发司司长满宏卫今天表示，不排除未来会评定四星级、五星级旅游列车",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750749.shtml",
+      "source": "中新网社会",
+      "tag": "cul"
+    },
+    {
+      "title": "冰雪微笑曲线｜倒计时牌下的长春期待",
+      "sum": "15日，“开局之年看中国·冰雪微笑曲线——共赴大冬会青春之约”网络主题宣传活动走进长春，从博物馆里的城市记忆到粉雪乐园的欢腾夜色，触摸这座北国春城迎接2027长春大冬会的真实温度",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750449.shtml",
+      "source": "中新网体育",
+      "tag": "cul"
+    },
+    {
+      "title": "一稻万年：一座馆如何装下“远古中华第一村”？",
+      "sum": "题：一稻万年：一座馆如何装下“远古中华第一村”？",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750680.shtml",
+      "source": "中新网文化",
+      "tag": "cul"
+    },
+    {
+      "title": "杭州2026年入境过夜游客突破200万人次",
+      "sum": "12月17日，杭州市文化广电旅游局在杭州河坊街举办欢迎仪式，迎接2026年第200万名入境过夜游客",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750718.shtml",
+      "source": "中新网社会",
+      "tag": "cul"
+    },
+    {
+      "title": "中央广播电视总台羊年春晚吉祥物发布",
+      "sum": "17日，中央广播电视总台《2027年春节联欢晚会》发布吉祥物形象。“美绵绵”“祥绵绵”“善绵绵”三只吉羊携手亮相",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750589.shtml",
+      "source": "中新网文化",
+      "tag": "cul"
+    },
+    {
+      "title": "CBA常规赛第14轮：浙江队客场胜广东队 豪取六连胜",
+      "sum": "2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第14轮比赛17日晚在广东东莞进行。浙江稠州金租队(简称“浙江队”)客场以79:55战胜广东东阳光队(简称“广东队”)，豪",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750728.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "跑完马拉松到底要休息多久再跑步，请记住这些原则",
+      "sum": "2026年的秋冬季马拉松赛季依旧在继续，不少跑者还在经历着“甜蜜的烦恼”。每个周末或者隔一个周末，就会有一场中签的赛事",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-15/10748917.shtml",
+      "source": "中新网健康",
+      "tag": "sport"
+    },
+    {
+      "title": "粤港澳高中排球少年广州交流球技",
+      "sum": "“每一到两个月就会来到内地进行交流比赛，通过交流可以提高技术、认识新朋友。”来自澳门培正中学排球队的队员姚兆龙说",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750630.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "一根跳绳两代人，世界冠军吕艳飞带沈阳少年刷新吉尼斯世界纪录",
+      "sum": "17日，沈阳两位少年收到两张吉尼斯世界纪录证书。滕雨澄以191次刷新“一分钟双摇跳绳”世界纪录。关博洋、滕雨澄共同完成的“一分钟一带一速度跳绳”以269次刷新世界纪录",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750526.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "全盲“女飞人”刘翠青广西残特奥会加冕“双冠”",
+      "sum": "题：全盲“女飞人”刘翠青广西残特奥会加冕“双冠”",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750519.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "千万别错过！多项民生补贴12月底即将截止申报",
+      "sum": "最近",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750788.shtml",
+      "source": "中新网",
+      "tag": "life"
+    },
+    {
+      "title": "博主伪造百万捐款截图、实际仅捐0.1元，法律责任如何认定？",
+      "sum": "近日，甘肃会宁发生5.8级地震，一名博主在社交平台发布捐款截图，声称已向甘肃省红十字会捐赠100万元，引发网络关注。然而，经核实，该博主的实际捐款金额仅为0.1元",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750722.shtml",
+      "source": "中新网社会",
+      "tag": "life"
+    },
+    {
+      "title": "延吉口岸今年出入境客流突破80万人次 创历史新高",
+      "sum": "据延吉出入境边防检查站统计，截至12月17日，该站今年累计验放出入境人员突破80万人次，同比增长47.7%；验放出入境交通运输工具5000架次，同比增长40.7%，创口岸开通以来历",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750696.shtml",
+      "source": "中新网财经",
+      "tag": "life"
+    },
+    {
+      "title": "专爱找婴幼儿“下手”，这种病毒冬季活跃，家长小心！",
+      "sum": "每到秋冬季，孩子感冒、咳嗽、拉肚子的情况就明显多了起来。除了大家熟知的流感病毒、呼吸道合胞病毒这些“常客”，还有一种容易被忽视的“隐形元凶”——人博卡病毒(human bocavi",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-18/10750784.shtml",
+      "source": "中新网健康",
+      "tag": "life"
+    },
+    {
+      "title": "18至19日黄河以南将有新一轮雨雪冰冻天气 全国大部地区气温持续偏低",
+      "sum": "据中央气象台网站消息，昨日，西北地区、安徽、江西、湖北等地出现降雪或雨夹雪，安徽、湖北、湖南、江西、广东等地出现大雨。预计18日至19日，黄河以南地区将出现大范围雨雪冰冻天气，贵州",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750764.shtml",
+      "source": "中新网",
+      "tag": "life"
+    }
+  ]
+}
