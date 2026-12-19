@@ -1,0 +1,393 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T09:30:56+08:00",
+  "generator": "github-actions-rss",
+  "perTag": 5,
+  "news": [
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "sum": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "sum": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify t",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense p",
+      "sum": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "source": "微软研究院",
+      "tag": "ai"
+    },
+    {
+      "title": "智源：Innata-0-Hand 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-18 · 模型 · 0 下载",
+      "url": "https://hf-mirror.com/models/BAAI/Innata-0-Hand",
+      "source": "智源",
+      "tag": "ai"
+    },
+    {
+      "title": "腾讯：Qwen4-35B-A3B-DSpine2-b8 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-17 · text-generation · 14 下载",
+      "url": "https://hf-mirror.com/models/tencent/Qwen4-35B-A3B-DSpine2-b8",
+      "source": "腾讯",
+      "tag": "ai"
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "sum": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "sum": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "智源：Tac-vla 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-17 · 模型 · 39 下载",
+      "url": "https://hf-mirror.com/models/BAAI/Tac-vla",
+      "source": "智源",
+      "tag": "ai"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "sum": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "sum": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "sum": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However,",
+      "url": "https://arxiv.org/abs/2612.29450v1",
+      "source": "arXiv · 2612.29450v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "sum": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades ",
+      "url": "https://arxiv.org/abs/2612.29447v1",
+      "source": "arXiv · 2612.29447v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "sum": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate outpu",
+      "url": "https://arxiv.org/abs/2612.29444v1",
+      "source": "arXiv · 2612.29444v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Joint Discrete Diffusion",
+      "sum": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks d",
+      "url": "https://arxiv.org/abs/2612.29437v1",
+      "source": "arXiv · 2612.29437v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+      "sum": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a le",
+      "url": "https://arxiv.org/abs/2612.29435v1",
+      "source": "arXiv · 2612.29435v1",
+      "tag": "ai"
+    },
+    {
+      "title": "我国成功发射遥感五十号05星",
+      "sum": "12月19日1时12分，我国在太原卫星发射中心使用长征六号改运载火箭，成功将遥感五十号05星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751444.shtml",
+      "source": "中新网",
+      "tag": "tech"
+    },
+    {
+      "title": "北京东城拟2027年新增中学学位5100个 优化教育空间资源配置",
+      "sum": "北京市东城区将科学应对学龄人口变动，将学位保障作为重大民生举措狠抓推进落实，计划2027年实现新增中学学位5100个。加快推进五中东师校区、171中学革新里校区等重点改扩建项目，优",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751389.shtml",
+      "source": "中新网社会",
+      "tag": "tech"
+    },
+    {
+      "title": "马来西亚最大电子钱包将向商家收取手续费",
+      "sum": "尽管遭到部分商家反对，马来西亚用户规模最大的电子钱包运营商——一触即通数码有限公司(TNG Digital)18日重申，将于2027年1月1日起征收0.5%的商家交易手续费，不会推",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751407.shtml",
+      "source": "中新网国际",
+      "tag": "tech"
+    },
+    {
+      "title": "中国检验检测“黑科技”产品亮相检博会",
+      "sum": "关着灯做实验的“黑灯实验室”，每分钟上万转的离心机，能把总有机碳含量做到小于1ppb(十亿分之一)的超纯水系统……2026第八届国际检验检测技术与装备博览会(简称：检博会)18日在",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751404.shtml",
+      "source": "中新网财经",
+      "tag": "tech"
+    },
+    {
+      "title": "四川省第20届摄影艺术展在蓉开幕",
+      "sum": "12月18日，四川省第20届摄影艺术展在成都市天府影像艺术中心开幕，第二届中国手机摄影大展四川分展区作品展、四川省首届青少年影像大赛作品展同期开展。四川省文联、省市(州)摄影家协会",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751245.shtml",
+      "source": "中新网文化",
+      "tag": "tech"
+    },
+    {
+      "title": "“剧宿”火了！住酒店还能当演员？",
+      "sum": "29年前，电影《甲方乙方》讲述了几名普通人不惜花重金，在“好梦一日游”公司帮助下圆一天角色扮演梦的故事。如今，一种名为“剧宿”的沉浸式文旅新业态在年轻消费群体中迅速走红",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751454.shtml",
+      "source": "中新网",
+      "tag": "fin"
+    },
+    {
+      "title": "敦煌限定版139.9万元，焕新极氪009光辉上市发布",
+      "sum": "12月17日，极氪新一代四座超豪华旗舰——焕新极氪009光辉正式上市，共推出极氪009光辉、极氪009光辉典藏版、极氪009光辉敦煌限定版，售价分别为79.9万元、89.9万元、1",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751422.shtml",
+      "source": "中新网财经",
+      "tag": "fin"
+    },
+    {
+      "title": "近期鱼油价格涨幅近八成 消费者该如何理性选购？",
+      "sum": "最近，不少消费者注意到，鱼油的价格出现明显上涨。以某仓储式会员制商店的一款自有品牌鱼油为例，300粒装产品售价从129元上涨到229.9元，单瓶贵了100多元，涨幅近八成。相关话题",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-15/10748717.shtml",
+      "source": "中新网健康",
+      "tag": "fin"
+    },
+    {
+      "title": "中汽协会回应尊界 V800 刹车踏板总成支架断裂调查结果：吸取经验教训，做好消费者权益保障",
+      "sum": "工业和信息化部、中央网信办、市场监管总局联合调查组 19 日通报关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况。 据央视新闻报道，对此，中国汽车工业协会相关负责人表示，汽",
+      "url": "https://www.ithome.com/1/044/383.htm",
+      "source": "IT之家",
+      "tag": "fin"
+    },
+    {
+      "title": "沁州黄、潞党参带动 山西长治推动特优农业提质增效",
+      "sum": "“‘十五五’时期，长治将持续做强潞党参、沁州黄小米两大特优产业，同步带动杂粮、中药材、果蔬等特色产业协同发展，推动特优农业提质增效、一二三产深度融合，加快实现农业农村现代化。”山西",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751415.shtml",
+      "source": "中新网财经",
+      "tag": "fin"
+    },
+    {
+      "title": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
+      "sum": "据“工信微报”微信公众号消息，针对网络反映的尊界V800汽车制动踏板总成支架断裂问题，2026年10月15日，工业和信息化部、中央网信办、市场监管总局(以下统称三部门)在前期调查工",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751474.shtml",
+      "source": "中新网",
+      "tag": "cn"
+    },
+    {
+      "title": "广东部署防范工作 应对超强厄尔尼诺事件影响",
+      "sum": "据广东省应急管理厅18日消息，受超强厄尔尼诺事件影响，广东今年冬季偏暖、降水偏多、阶段性寒潮突出，明年旱涝急转与强台风风险增大",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751337.shtml",
+      "source": "中新网社会",
+      "tag": "cn"
+    },
+    {
+      "title": "美国移民72年来首现负增长",
+      "sum": "据美联社报道，美国普查局17日发布的统计结果显示，在美国总统特朗普严厉打击非法移民政策下，在截至今年7月1日的过去一年中，美国移民净流失超过2.8万人，72年来首次迁出人口多于迁入",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751307.shtml",
+      "source": "中新网国际",
+      "tag": "cn"
+    },
+    {
+      "title": "教育部公布2027年全国硕士研究生招生考试违法违规行为举报电话",
+      "sum": "据教育部网站消息，2027年全国硕士研究生招生考试在即。为严肃考风考纪，维护国家教育考试公平和考生合法权益，国家教育统一考试工作部际联席会议有关成员单位联合部署、齐抓共管，严厉打击",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-17/10750109.shtml",
+      "source": "中新网教育",
+      "tag": "cn"
+    },
+    {
+      "title": "极端情况可能造成制动踏板功能失效：江淮召回部分尊界汽车，涉 S800、V800、V680",
+      "sum": "IT之家从国家市场监督管理总局获悉，日前，安徽江淮汽车集团股份有限公司根据《缺陷汽车产品召回管理条例》、《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回",
+      "url": "https://www.ithome.com/1/044/381.htm",
+      "source": "IT之家",
+      "tag": "cn"
+    },
+    {
+      "title": "封关一年，中外学者建言海南自贸港提速开放",
+      "sum": "12月18日，海南自贸港全岛封关运作满一年。一年来，海南从“搭建制度框架”迈入“优化制度、落地见效”新阶段。立足新起点，多位学者建言海南如何提速制度型开放，加快吸引全球优质要素集聚",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751460.shtml",
+      "source": "中新网",
+      "tag": "intl"
+    },
+    {
+      "title": "“跨越山河·遇见陕西”——“同心杯”征文及短视频大赛颁奖会在西安举办",
+      "sum": "“跨越山河·遇见陕西”——“同心杯”征文及短视频大赛颁奖会18日在西安举办。来自港澳台海外社团负责人、评审专家、境外获奖代表等各界代表共400余人参加颁奖会",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751363.shtml",
+      "source": "中新网社会",
+      "tag": "intl"
+    },
+    {
+      "title": "哈萨克斯坦应对原核试验场遗留问题获联大决议支持",
+      "sum": "哈萨克斯坦外交部18日发布消息称，联合国大会于当地时间17日通过了关于该国塞米巴拉金斯克地区恢复与发展问题的决议。这是自1997年联大在哈方倡议下通过首项相关决议以来，第12次就该",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751438.shtml",
+      "source": "中新网国际",
+      "tag": "intl"
+    },
+    {
+      "title": "2026创交会暨海交会在穗开幕 赋能大湾区科创发展",
+      "sum": "2026中国创新创业成果交易会暨中国海外人才交流大会18日在广州开幕。大会以“聚全球、创未来”为主题，立足粤港澳大湾区联动全球创新资源，推动两大国家级科创人才平台深度融合，着力构建",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751342.shtml",
+      "source": "中新网财经",
+      "tag": "intl"
+    },
+    {
+      "title": "中澳体育人文交流与国际传播合作启动仪式在厦门举办",
+      "sum": "12月18日，以“羽动中澳，共联世界”为主题的“中澳体育人文交流与国际传播合作启动仪式暨2027澳大利亚羽毛球公开赛中国区合作发布活动”在厦门举办",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-18/10751300.shtml",
+      "source": "中新网体育",
+      "tag": "intl"
+    },
+    {
+      "title": "印尼日惹崇德三语国民学校孔子课堂揭牌",
+      "sum": "12月17日，三一一大学孔子学院下设日惹崇德三语国民学校孔子课堂揭牌仪式在印度尼西亚日惹特区举行。该孔子课堂是印尼第二家、日惹特区目前唯一一家孔子课堂",
+      "url": "https://www.chinanews.com.cn/hr/2026/12-19/10751470.shtml",
+      "source": "中新网",
+      "tag": "edu"
+    },
+    {
+      "title": "上海启动2027届高校毕业生冬季招聘会",
+      "sum": "以“聚临港 筑未来”为主题的上海市2027届高校毕业生冬季招聘会17日在上海海事大学正式启动。招聘会现场汇聚200余家用人单位，提供7000余个用人需求，来自上海高校的5000余名",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751308.shtml",
+      "source": "中新网社会",
+      "tag": "edu"
+    },
+    {
+      "title": "北京昌平明年拟投资69亿元接续实施第三轮回天行动计划",
+      "sum": "位于北京市昌平区的回天地区人口密集，上学、就医、养老、休闲是群众最关心的事。五年来，152个项目建成投用，千人基础教育设施用地实现翻番，千人医疗卫生机构床位数增长超六成，公园服务覆",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751372.shtml",
+      "source": "中新网财经",
+      "tag": "edu"
+    },
+    {
+      "title": "全国大学生滑雪联赛（华北赛区）在河北举办",
+      "sum": "14日至15日，学体联2026-2027年全国大学生滑雪联赛(华北赛区)在河北滦平金山岭银河滑雪场举办。来自全国27所高校的304名滑雪运动员参赛，角逐全国总决赛资格，也拉开了滦平",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750713.shtml",
+      "source": "中新网体育",
+      "tag": "edu"
+    },
+    {
+      "title": "305件（套）元青花珍品集中亮相武汉展出",
+      "sum": "“蓝白之韵——中国元青花瓷特展”18日在湖北省博物馆开幕，来自湖北省博物馆、香港中文大学文物馆等7家文博单位的305件(套)元青花珍品集中亮相",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751028.shtml",
+      "source": "中新网文化",
+      "tag": "edu"
+    },
+    {
+      "title": "西藏政银联合发布“非遗振兴贷” 现场首次授信金额达1.2亿元",
+      "sum": "18日，西藏自治区文化和旅游厅与中国农业银行西藏自治区分行在拉萨联合举行“非遗振兴贷”发布仪式。发布会现场还举行了现场授信仪式，现场首次授信53笔，金额达1.2亿元(人民币，下同)",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751467.shtml",
+      "source": "中新网",
+      "tag": "cul"
+    },
+    {
+      "title": "冰雪微笑曲线｜倒计时牌下的长春期待",
+      "sum": "15日，“开局之年看中国·冰雪微笑曲线——共赴大冬会青春之约”网络主题宣传活动走进长春，从博物馆里的城市记忆到粉雪乐园的欢腾夜色，触摸这座北国春城迎接2027长春大冬会的真实温度",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750449.shtml",
+      "source": "中新网体育",
+      "tag": "cul"
+    },
+    {
+      "title": "“冰雪绘丹青”哈尔滨优秀美术作品展开幕",
+      "sum": "12月18日，由哈尔滨市文学艺术界联合会主办的“美术里的新时代——‘冰雪绘丹青’哈尔滨优秀美术作品展”在哈尔滨美术馆开幕",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751403.shtml",
+      "source": "中新网文化",
+      "tag": "cul"
+    },
+    {
+      "title": "任天堂 12 月 22 日首次揭晓《塞尔达传说》真人电影画面，2027 年 4 月 30 日上映",
+      "sum": "任天堂今晚宣布，将于当地时间 12 月 22 日举行《塞尔达传说》真人电影特别直面会，届时将首次公开电影画面，让观众一窥真人电影呈现的海拉鲁世界。 据任天堂介绍，本次发布会将展示电",
+      "url": "https://www.ithome.com/1/044/334.htm",
+      "source": "IT之家",
+      "tag": "cul"
+    },
+    {
+      "title": "“秦马跃山河——秦陵宝藏系列展”在秦始皇帝陵博物院开展",
+      "sum": "“秦马跃山河——秦陵宝藏系列展”18日在西安市秦始皇帝陵博物院展出，此次展览以“秦马”为主题，带领观众了解秦人与马相伴共生的千年故事",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751384.shtml",
+      "source": "中新网文化",
+      "tag": "cul"
+    },
+    {
+      "title": "2026年全国县域足球冠军赛在广西贵港启幕",
+      "sum": "2026年“全民健身 健康中国”全国县域足球冠军赛18日晚在广西贵港市体育中心开幕。该赛事坚持公益普惠、扎根基层，打造全民参与、全民乐享的足球盛会",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751462.shtml",
+      "source": "中新网",
+      "tag": "sport"
+    },
+    {
+      "title": "女子中巡锦标赛：陈恩慧夺首胜 任怡嘉获封年度积分王",
+      "sum": "2026女子中巡锦标赛18日在广东珠海落幕。马来西亚华裔球员陈恩慧决赛轮打出71杆，以三轮208杆、低于标准杆5杆，1杆优势夺得女子中巡首胜。大连17岁选手任怡嘉获季军，并以明显优",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-18/10751409.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "跑完马拉松到底要休息多久再跑步，请记住这些原则",
+      "sum": "2026年的秋冬季马拉松赛季依旧在继续，不少跑者还在经历着“甜蜜的烦恼”。每个周末或者隔一个周末，就会有一场中签的赛事",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-15/10748917.shtml",
+      "source": "中新网健康",
+      "tag": "sport"
+    },
+    {
+      "title": "CBA常规赛：山西队主场大胜吉林队 暂列联赛第三名",
+      "sum": "18日晚，2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第15轮在山西太原进行，山西汾酒队主场以106:81击败吉林长白山恩都里队，拿下本赛季的第11场胜利，暂列联赛第",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751443.shtml",
+      "source": "中新网",
+      "tag": "sport"
+    },
+    {
+      "title": "2026年中国篮球名人堂入堂名单公布 巴特尔等名宿入选",
+      "sum": "中国篮球协会18日晚公布2026年中国篮球名人堂入堂名单，孟克·巴特尔等8名个人和优秀集体——1984年奥运会中国女篮入选",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-18/10751400.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "江淮江南等地仍有雨雪冰冻天气 全国大部地区气温持续偏低",
+      "sum": "据中央气象台网站消息，昨日，安徽、湖北、湖南、贵州、陕西等地出现中到大雪，局地暴雪；安徽、浙江、福建等地出现大雨，局地暴雨。预计19日，江淮、江南等地仍有雨雪冰冻天气，安徽、浙江部",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751471.shtml",
+      "source": "中新网",
+      "tag": "life"
+    },
+    {
+      "title": "寒潮来袭 长江干线部分航段实施临时交通管制",
+      "sum": "记者从长江海事局获悉，受新一轮寒潮影响，截至18日19时，长江干线安庆、芜湖段因江面能见度不良实施临时交通管制，长江黄石、九江段协助实施临时交通组织。当前，客(汽)渡线停航共15条",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751419.shtml",
+      "source": "中新网社会",
+      "tag": "life"
+    },
+    {
+      "title": "第22批中国援圭亚那医疗队赴莱瑟姆开展义诊活动",
+      "sum": "连日来，第22批中国援圭亚那医疗队赴圭亚那西南部莱瑟姆(Lethem)地区，开展“百队千村行”系列义诊活动。医疗队先后在莱瑟姆地区医院及周边村落开展医疗服务，为当地居民提供疾病诊疗",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751334.shtml",
+      "source": "中新网国际",
+      "tag": "life"
+    },
+    {
+      "title": "交通赋能“中国铅笔第一镇” 助浙江山区产业奔赴大市场",
+      "sum": "在“中国铅笔第一镇”——浙江丽水庆元县竹口镇，每年有超50亿支铅笔沿着龙庆高速奔赴各地",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751344.shtml",
+      "source": "中新网财经",
+      "tag": "life"
+    },
+    {
+      "title": "中新健康｜先声药业董事长兼CEO任晋生正在配合调查",
+      "sum": "12月18日，先声药业发布公告，董事长兼首席执行官(CEO)任晋生目前正配合有关机关的调查",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-18/10751204.shtml",
+      "source": "中新网健康",
+      "tag": "life"
+    }
+  ]
+}
