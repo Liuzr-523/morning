@@ -1,0 +1,393 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T09:29:37+08:00",
+  "generator": "github-actions-rss",
+  "perTag": 5,
+  "news": [
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "sum": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "sum": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify t",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense p",
+      "sum": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "source": "微软研究院",
+      "tag": "ai"
+    },
+    {
+      "title": "智源：Innata-0-Hand 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-18 · 模型 · 0 下载",
+      "url": "https://hf-mirror.com/models/BAAI/Innata-0-Hand",
+      "source": "智源",
+      "tag": "ai"
+    },
+    {
+      "title": "腾讯：Qwen4-35B-A3B-DSpine2-b8 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-17 · text-generation · 3696 下载",
+      "url": "https://hf-mirror.com/models/tencent/Qwen4-35B-A3B-DSpine2-b8",
+      "source": "腾讯",
+      "tag": "ai"
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "sum": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "sum": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "智源：Tac-vla 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-17 · 模型 · 214 下载",
+      "url": "https://hf-mirror.com/models/BAAI/Tac-vla",
+      "source": "智源",
+      "tag": "ai"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "sum": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "sum": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "sum": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However,",
+      "url": "https://arxiv.org/abs/2612.29450v1",
+      "source": "arXiv · 2612.29450v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "sum": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades ",
+      "url": "https://arxiv.org/abs/2612.29447v1",
+      "source": "arXiv · 2612.29447v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "sum": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate outpu",
+      "url": "https://arxiv.org/abs/2612.29444v1",
+      "source": "arXiv · 2612.29444v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Joint Discrete Diffusion",
+      "sum": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks d",
+      "url": "https://arxiv.org/abs/2612.29437v1",
+      "source": "arXiv · 2612.29437v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+      "sum": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a le",
+      "url": "https://arxiv.org/abs/2612.29435v1",
+      "source": "arXiv · 2612.29435v1",
+      "tag": "ai"
+    },
+    {
+      "title": "6G工业场景技术试验启动 全国6G“一盘棋”发展加快推进",
+      "sum": "近日，按照工业和信息化部6G创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动6G工业场景技术试验，探索新一代通信网在工业领域的应用方向",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752156.shtml",
+      "source": "中新网",
+      "tag": "tech"
+    },
+    {
+      "title": "聚焦生命健康前沿领域 良渚生命科技会议推动创新转化",
+      "sum": "2026良渚生命科技会议暨第四届博士生amp;博士后创新创业大赛决赛19日至20日在杭州未来科技城举行。大会由良渚实验室主办，以“联动世界，成就青年，创造未来”为主题，首次将学术会",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752097.shtml",
+      "source": "中新网社会",
+      "tag": "tech"
+    },
+    {
+      "title": "中国科学院院士叶志镇：长三角半导体集群呈“一超多强”格局",
+      "sum": "大会开幕式现场。大会主办方供图 中新网绍兴12月20日电(记者 王逸飞)20日，聚焦集成电路产业创新发展的第二届长三角产业创新发展大会在绍兴开幕。中国科学院院士、浙江大学温州研究院",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752118.shtml",
+      "source": "中新网财经",
+      "tag": "tech"
+    },
+    {
+      "title": "可屏蔽安检？多家电商平台销售“藏手机神器”",
+      "sum": "全国硕士研究生招生考试正在进行，教育部也反复强调纪律红线，手机、智能手表(手环)、智能眼镜、照相扫描设备一律不得带入考点。但记者发现，在主要的几家网络电商平台，都有大量宣称可以屏蔽",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-20/10751936.shtml",
+      "source": "中新网教育",
+      "tag": "tech"
+    },
+    {
+      "title": "山灵预热 M10 参考级无损音乐播放器本月内上市：4 颗 AK4191 + 4 颗 AK4499EX DAC 设计",
+      "sum": "山灵音响发文，宣布旗下 M10 参考级无损音乐播放器将于本月内正式上市。 该产品采用高强度 CNC 铜合金机身，正面配备一块 6 英寸 2560×1440 分辨率夏普 IPS LC",
+      "url": "https://www.ithome.com/1/044/882.htm",
+      "source": "IT之家",
+      "tag": "tech"
+    },
+    {
+      "title": "12月21日央行开展3960亿元隔夜逆回购操作",
+      "sum": "据中国人民银行网站消息，2026年12月21日中国人民银行以固定利率、数量招标方式开展了3960亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752205.shtml",
+      "source": "中新网",
+      "tag": "fin"
+    },
+    {
+      "title": "30万元拖拉机只卖19.8万元 跨省倒卖套取惠农补贴被曝光",
+      "sum": "总台《财经调查》栏目接到群众反映，在个别地区的二手农机市场，一些不法商家通过借户申领、虚购报补、违规倒卖等行为，套取国家的惠农补贴资金",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752106.shtml",
+      "source": "中新网社会",
+      "tag": "fin"
+    },
+    {
+      "title": "（国际观察）中国游客激增八成 巴西抢抓文旅红利",
+      "sum": "巴西旅游部19日公布的数据显示，今年前11个月，巴西共接待国际游客826.9万人次。其中，中国游客同比增长82.6%，突破17.2万人次。同期，外国游客在巴西消费达555亿雷亚尔(",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751860.shtml",
+      "source": "中新网国际",
+      "tag": "fin"
+    },
+    {
+      "title": "第18届中国经济年会举办 看2027中国经济如何蓄势跃升",
+      "sum": "第18届中国经济年会(2026-2027)昨天(20日)在京举办。中央经济工作会议精神如何落地见效？新的一年，中国经济将走出怎样的轨迹？与会专家又对增长给出怎样的判断与分析？",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752146.shtml",
+      "source": "中新网财经",
+      "tag": "fin"
+    },
+    {
+      "title": "陕西滑雪大会落户照金 以赛引流激活冬季文旅消费",
+      "sum": "记者19日从陕西省体育局获悉，陕西省第十三届滑雪大会将于12月26日在铜川照金国际滑雪场启幕",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751642.shtml",
+      "source": "中新网体育",
+      "tag": "fin"
+    },
+    {
+      "title": "12月21日人民币对美元中间价报6.7083 下调23个基点",
+      "sum": "据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月21日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7083元，下调23个基点",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752198.shtml",
+      "source": "中新网",
+      "tag": "cn"
+    },
+    {
+      "title": "法国内政部称7.3万人参与节日假期前的示威游行",
+      "sum": "法国巴黎、马赛、里昂、雷恩等地当地时间19日遭遇节日假期前的示威游行。法国内政部当晚通报，当天共有约7.3万人参加，其中巴黎参与者约为5500人",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751836.shtml",
+      "source": "中新网国际",
+      "tag": "cn"
+    },
+    {
+      "title": "3.6万人竞逐南宁马拉松赛 非洲选手包揽冠军",
+      "sum": "2026南宁马拉松20日鸣枪开赛。今年恰逢南宁马拉松创办二十周年，赛事吸引国内外3.6万名跑者参赛，最终来自非洲肯尼亚和埃塞俄比亚的选手包揽马拉松项目男子组、女子组前三名",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-20/10752056.shtml",
+      "source": "中新网体育",
+      "tag": "cn"
+    },
+    {
+      "title": "越南广宁—中国广西艺术家同台献艺 促两地文化交流互鉴",
+      "sum": "广西壮族自治区文化和旅游厅20日介绍，以“广宁—广西：齐聚一堂 共放异彩”为主题的2026年越南广宁—中国广西文艺晚会近日在越南广宁市规划会展中心举行",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752005.shtml",
+      "source": "中新网文化",
+      "tag": "cn"
+    },
+    {
+      "title": "教育部公布2027年全国硕士研究生招生考试违法违规行为举报电话",
+      "sum": "据教育部网站消息，2027年全国硕士研究生招生考试在即。为严肃考风考纪，维护国家教育考试公平和考生合法权益，国家教育统一考试工作部际联席会议有关成员单位联合部署、齐抓共管，严厉打击",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-17/10750109.shtml",
+      "source": "中新网教育",
+      "tag": "cn"
+    },
+    {
+      "title": "我国大部未来三天以升温为主 中东部降水较少",
+      "sum": "中国天气网讯 今晨(12月21日)，我国南方多地气温创今年下半年来新低，寒意明显。未来三天，我国大部以升温为主，天气逐渐转暖，不过后期还将有冷空气影响，需注意防范。降水方面，我国中",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752173.shtml",
+      "source": "中新网",
+      "tag": "intl"
+    },
+    {
+      "title": "语言资源保护项目“響應”计划丛书湖南湘潭首发",
+      "sum": "由联合国教科文组织“语言文化形象大使”汪涵出资，湘潭大学教授陈山青、陈立中共同主持的“響應”计划丛书，20日在湘潭大学文学与新闻学院办学50周年高质量发展大会上首发",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752123.shtml",
+      "source": "中新网社会",
+      "tag": "intl"
+    },
+    {
+      "title": "布局太平洋纵深岛屿、大幅增加防卫预算 日本暗藏何种图谋？",
+      "sum": "据日本方面20日消息，日本防卫省预计将于明年在冲绳县北大东岛建设并启用新雷达基地。18日，日本政府通过新版“安保三文件”，提出强化太平洋地区防卫能力。2027年度日本防卫省预算案也",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752153.shtml",
+      "source": "中新网国际",
+      "tag": "intl"
+    },
+    {
+      "title": "全球首条搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮",
+      "sum": "全球首条搭载无FMM(ViP)技术第8.6代AMOLED生产线20日在安徽省合肥市点亮",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml",
+      "source": "中新网财经",
+      "tag": "intl"
+    },
+    {
+      "title": "吉林国际高山/单板滑雪挑战赛长春庙香山站举行",
+      "sum": "2026—2027吉林国际高山/单板滑雪挑战赛第二站19日至20日在长春庙香山滑雪场举行。来自各地的滑雪爱好者相聚长春，竞逐雪道，尽展冰雪运动的激情与魅力",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-20/10752019.shtml",
+      "source": "中新网体育",
+      "tag": "intl"
+    },
+    {
+      "title": "短剧让年轻人“上头”，思政教育如何回应",
+      "sum": "前段时间，华中师范大学马克思主义学院教师张楠楠发表题为《刷剧为何停不下来？——当代青年“类麦当劳化”微短剧成瘾的逻辑探究》的论文。这项研究缘起于她的教学观察。在日常授课、课后谈心、",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752169.shtml",
+      "source": "中新网",
+      "tag": "edu"
+    },
+    {
+      "title": "聚焦保护、传承与创新 “文化遗产数智创新研讨会”举办",
+      "sum": "由清华大学美术学院、清华大学艺术博物馆、文物出版社主办的“文化遗产数智创新研讨会”日前在清华大学艺术博物馆举办",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752112.shtml",
+      "source": "中新网文化",
+      "tag": "edu"
+    },
+    {
+      "title": "从“别麻烦人”到“我需要你”：大学生如何建立友谊网",
+      "sum": "晚上11点，宿舍的床帘一拉，热闹的四人间变成一个个独立的小格子。文学系大一学生陈晓微想约一位刚认识的同学周末吃饭，字打了又删。“会不会打扰她？”她很纠结",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-19/10751565.shtml",
+      "source": "中新网教育",
+      "tag": "edu"
+    },
+    {
+      "title": "第三届京津冀东盟学生“我与中国”中文故事短视频总展演在天津举行",
+      "sum": "第三届京津冀东盟学生“我与中国”中文故事短视频总展演19日在天津师范大学举行。活动以“情系山海 共向未来”为主题，以短视频为载体，推动中国与东盟青年互学互鉴、友好交往",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752102.shtml",
+      "source": "中新网文化",
+      "tag": "edu"
+    },
+    {
+      "title": "今日考研！这份提示出门前必看",
+      "sum": "今天起",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-19/10751446.shtml",
+      "source": "中新网教育",
+      "tag": "edu"
+    },
+    {
+      "title": "“与人民同行”2026年文艺志愿服务成果展演在西安举行",
+      "sum": "由陕西实验话剧院、陕西省图书馆、西安市群众艺术馆、渭南市文化艺术中心联合主办的“与人民同行”2026年文艺志愿服务成果展演20日在西安举行",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752103.shtml",
+      "source": "中新网社会",
+      "tag": "cul"
+    },
+    {
+      "title": "多件艺术品遭破坏，罗马一庄园预估损失超1100万欧元",
+      "sum": "据意大利安莎社等外媒当地时间19日报道，意大利首都罗马的阿尔巴尼-托尔洛尼亚庄园发生艺术品遭人为破坏事件，多件雕塑及其他艺术品受损",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751858.shtml",
+      "source": "中新网国际",
+      "tag": "cul"
+    },
+    {
+      "title": "“五羊杯”民间象棋擂台赛年度总决赛在广州举行",
+      "sum": "“五羊杯”系列活动民间象棋擂台赛年度总决赛19日在广州文化公园中心台举行，四位棋手通过两轮单淘汰赛争夺年度总冠军。最终，棋手黎德志夺得年度总决赛冠军，朱少钧获得亚军，黄文俊获得季军",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751970.shtml",
+      "source": "中新网体育",
+      "tag": "cul"
+    },
+    {
+      "title": "从“法拉利大叔”到“闪身步” 舞蹈“名场面”掀起新大众文艺浪潮",
+      "sum": "从“法拉利大叔”到“闪身步”，网友与舞者“线上舞池”热烈相逢",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752145.shtml",
+      "source": "中新网文化",
+      "tag": "cul"
+    },
+    {
+      "title": "云南“神兽”走下屋脊 500多岁明代瓦猫首次公开展出",
+      "sum": "“云南历代瓦猫藏品与瓦猫美术作品展”近日在昆明市龙泉古镇博物馆群落的瓦猫博物馆开幕，集中展出经典瓦猫藏品50尊、瓦猫主题美术作品30幅，展览将持续至2027年2月20日",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752093.shtml",
+      "source": "中新网社会",
+      "tag": "cul"
+    },
+    {
+      "title": "CBA一周综述：宁波队迎首胜 第一集团竞争激烈",
+      "sum": "2026-2027赛季中国男子篮球职业联赛(CBA)本周进行了第13轮至第16轮的较量。宁波队客场战胜新疆队，结束14连败，获得赛季首胜。北京队携六连胜位列积分榜首位，第一集团竞争",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-21/10752139.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "2026广州马拉松落幕 冠军选手点赞广州",
+      "sum": "12月20日7时，2026广州马拉松在广州天河体育中心起跑。埃塞俄比亚选手苏法罗·沃利伊以2小时10分01秒的成绩获得男子组冠军。女子组方面，冠亚季军被朝鲜选手包揽",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-20/10752076.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "“骑跑中国”2026骑跑两项全民系列赛（重庆·铜梁站）鸣枪开赛",
+      "sum": "20日，“骑跑中国”2026骑跑两项全民系列赛(重庆·铜梁站)在铜梁玄天湖景区鸣枪开赛。近千名来自全国各地的骑跑运动爱好者齐聚“中华龙乡”，以龙马精神赴骑跑之约，在湖光山色间竞速驰",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751958.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "“冰超”2026第二届上海合作组织花样滑冰比赛在齐齐哈尔开幕",
+      "sum": "“冰超”2026第二届上海合作组织花样滑冰比赛12月19日晚在齐齐哈尔开幕。来自中国、俄罗斯、哈萨克斯坦、乌兹别克斯坦等上海合作组织相关国家的花样滑冰运动员齐聚“鹤城”参赛",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751954.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "2026年全国滑雪定向挑战赛走进伊春丰林 选手竞速红松林海",
+      "sum": "12月19日至20日，“冰超”·2026年全国滑雪定向挑战赛(伊春丰林站)鸣枪开赛。来自河北、山西、内蒙古、江苏等13个省区市的200余名运动员、教练员齐聚黑龙江省伊春市丰林县，在",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751953.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "中央气象台：全国大部地区气温继续偏低",
+      "sum": "据中央气象台网站21日消息，预计未来三天，我国大部地区气温偏低，23日起新一股冷空气影响我国，关注对能源供应、人体健康、农林牧业生产等的影响。新疆北部有较强降雪，关注对交通出行、农",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752157.shtml",
+      "source": "中新网",
+      "tag": "life"
+    },
+    {
+      "title": "低温蓝色预警：浙江广东等12省区部分地区最低气温偏低7℃以上",
+      "sum": "中国天气网讯 中央气象台12月21日06时发布低温蓝色预警：",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752152.shtml",
+      "source": "中新网社会",
+      "tag": "life"
+    },
+    {
+      "title": "“柬埔寨制造”出海谋求新身价",
+      "sum": "“我们想把更多产品推向世界，单靠大米做不到这一点，所以才有了米饼、三角脆等健康零食。”柬埔寨IBIS大米公司首席运营官布赖恩·莫里森在第19届柬埔寨贸易博览会上对记者说",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752009.shtml",
+      "source": "中新网国际",
+      "tag": "life"
+    },
+    {
+      "title": "普惠养老，账单晒在阳光下",
+      "sum": "",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752143.shtml",
+      "source": "中新网财经",
+      "tag": "life"
+    },
+    {
+      "title": "2026年第三届江布拉克冰原雪地徒步大赛举办",
+      "sum": "12月20日，2026年第三届江布拉克冰原雪地徒步大赛在国家5A级旅游景区江布拉克举行，约800名全国各地徒步运动爱好者在新疆奇台县体验冰雪运动魅力",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-20/10752100.shtml",
+      "source": "中新网体育",
+      "tag": "life"
+    }
+  ]
+}
