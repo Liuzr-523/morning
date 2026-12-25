@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T10:42:59+08:00",
+  "generator": "github-actions-rss",
+  "perTag": 5,
+  "news": [
+    {
+      "title": "Animating worlds",
+      "sum": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "sum": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "智源：Innata-0-WAM-RoboCasa365-FP8-RTN 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-23 · robotics · 46 下载",
+      "url": "https://hf-mirror.com/models/BAAI/Innata-0-WAM-RoboCasa365-FP8-RTN",
+      "source": "智源",
+      "tag": "ai"
+    },
+    {
+      "title": "腾讯：Hy4.1-flash-INT4 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-22 · image-text-to-text · 145 下载",
+      "url": "https://hf-mirror.com/models/tencent/Hy4.1-flash-INT4",
+      "source": "腾讯",
+      "tag": "ai"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "sum": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and ",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "sum": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "腾讯：Hy4.1-flash 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-22 · image-text-to-text · 167 下载",
+      "url": "https://hf-mirror.com/models/tencent/Hy4.1-flash",
+      "source": "腾讯",
+      "tag": "ai"
+    },
+    {
+      "title": "The next generation of game development",
+      "sum": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "sum": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "sum": "A spectral model-merging method reallocates delivered energy across reinforcement-learning experts to improve accuracy and recovery in language and vi",
+      "url": "https://hf-mirror.com/papers/2612.39741",
+      "source": "arXiv · 2612.39741",
+      "tag": "ai"
+    },
+    {
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "sum": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, rada",
+      "url": "https://hf-mirror.com/papers/2612.35524",
+      "source": "arXiv · 2612.35524",
+      "tag": "ai"
+    },
+    {
+      "title": "万亿风口下的新职业！女子给机器人当老师，却担心被它淘汰",
+      "sum": "万亿风口下的新职业！时薪35元，女子给造价上万元机器人当老师，一天工作8小时，有效时长有时仅2小时；教会机器人，却担心被它淘汰",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754578.shtml",
+      "source": "中新网",
+      "tag": "tech"
+    },
+    {
+      "title": "普京发声：停火已生效，双方总体遵守",
+      "sum": "据俄罗斯卫星通讯社24日报道，俄罗斯总统普京表示，俄乌临时停火已经开始，双方总体上予以遵守",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754510.shtml",
+      "source": "中新网国际",
+      "tag": "tech"
+    },
+    {
+      "title": "着力破解需求不足",
+      "sum": "今年上半年，我国光伏行业新增装机同比断崖式下降66.04%。数字背后，是国内光伏应用市场整体承压、集中式光伏招标并网不及预期、业主及开发商持续观望。不仅是光伏，今年前9个月，新能源",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754501.shtml",
+      "source": "中新网财经",
+      "tag": "tech"
+    },
+    {
+      "title": "全新打开三体世界新想象 国创动画《三体短篇集：平行之境》开播",
+      "sum": "以《三体》世界观为基础，历时三年开发与制作，包含《弥望塔》《给魏莱的一封信》《一天》《火鸡科学家》《猎手》《最后的瓦良格人》六部风格各异的故事短片，国创动画《三体短篇集：平行之境》",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753759.shtml",
+      "source": "中新网文化",
+      "tag": "tech"
+    },
+    {
+      "title": "赓续立德树人初心 东南大学原创话剧《燃灯》焕新上演",
+      "sum": "东南大学原创话剧《燃灯》23日在九龙湖校区焦廷标馆焕新展演。该剧以中国工程院院士孙伟为原型，讲述其毕生致力于中国土木工程材料教育与科技事业的故事，生动诠释“燃灯启智、铸材明德、求真",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-24/10754170.shtml",
+      "source": "中新网教育",
+      "tag": "tech"
+    },
+    {
+      "title": "太火爆！一天能挣上千元！这一职业，人才紧缺→",
+      "sum": "今年，国家围绕求职者意愿和市场需求，聚焦冰雪经济、养老托育等行业的紧缺用人需求，开展针对性职业技能提升培训。“冰雪雕塑工”，这门靠师傅带、靠自己琢磨的小众手艺，如今走进培训课堂，学",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754523.shtml",
+      "source": "中新网",
+      "tag": "fin"
+    },
+    {
+      "title": "美国30年期贷款利率升至7.21%",
+      "sum": "美国住房金融机构房地美(Freddie Mac)当地时间24日公布数据显示，美国30年期固定抵押贷款平均利率升至7.21%，该数据已经连续14周维持在7%以上",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754473.shtml",
+      "source": "中新网国际",
+      "tag": "fin"
+    },
+    {
+      "title": "12月25日央行开展180亿元隔夜逆回购操作",
+      "sum": "据中国人民银行网站消息，2026年12月25日中国人民银行以固定利率、数量招标方式开展了180亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754548.shtml",
+      "source": "中新网财经",
+      "tag": "fin"
+    },
+    {
+      "title": "职教报考升温，热度中看变化",
+      "sum": "中国经济网记者 王跃跃",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-24/10753950.shtml",
+      "source": "中新网教育",
+      "tag": "fin"
+    },
+    {
+      "title": "曝字节跳动 Seed 基础研究负责人吴永辉将离职回美国硅谷：入职不到两年，曾是谷歌“17 年老将”",
+      "sum": "据《每日经济新闻》12 月 24 日报道，知情人士透露，字节跳动 Seed 基础研究负责人吴永辉因个人和家庭方面的考虑， 将回到美国硅谷工作生活 。目前，对于这一人事变动字节跳动方",
+      "url": "https://www.ithome.com/1/047/270.htm",
+      "source": "IT之家",
+      "tag": "fin"
+    },
+    {
+      "title": "销量或飙升500%！年夜饭“新宠”，是它→",
+      "sum": "随着元旦、春节双节临近，各地海鲜贸易企业抓紧备货。吉林珲春口岸是我国进口帝王蟹的主要通道，最近，这里的冰冻和鲜活帝王蟹进口量都大幅增加。有企业负责人表示，春节前的半个月的订单销量可",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754527.shtml",
+      "source": "中新网",
+      "tag": "cn"
+    },
+    {
+      "title": "春节出境游预订连续9周上涨 正月初二到初六的机票最划算",
+      "sum": "“我最近在规划全家春节行程，打算去三亚过年。虽然旺季价格不低，但一想到暖阳沙滩，心里就满是期待。”成都市民陈先生说",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754528.shtml",
+      "source": "中新网社会",
+      "tag": "cn"
+    },
+    {
+      "title": "西方为何屡屡抹黑西藏？卢森堡藏学家一文拆穿背后动机与套路｜真相",
+      "sum": "卢森堡知名学者、藏学家艾廷格近期发表评论文章《从“毁灭”到“同化”，西方对中国民族政策话语的演变》，系统性剖析了西方舆论抹黑中国民族政策的虚假宣传手段",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754349.shtml",
+      "source": "中新网国际",
+      "tag": "cn"
+    },
+    {
+      "title": "第二批农村物流高质量发展典型案例公布",
+      "sum": "据交通运输部微信公众号消息，为深入贯彻落实党中央、国务院关于扎实推进乡村全面振兴的决策部署，促进城乡融合发展，提升农村交通运输服务水平，交通运输部办公厅会同商务部办公厅、国家邮政局",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754531.shtml",
+      "source": "中新网财经",
+      "tag": "cn"
+    },
+    {
+      "title": "2026年“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛怒江站收官",
+      "sum": "2026年“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛24日来到怒江傈僳族自治州，开启第四站的比赛。来自21支国内外职业车队与骑行爱好者相聚泸水，在江水与群山相伴的道路上，",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-24/10754307.shtml",
+      "source": "中新网体育",
+      "tag": "cn"
+    },
+    {
+      "title": "中国外文局“一基地、一中心”落地海南",
+      "sum": "中国外文局海南基地、中国外文局海南数据中心24日在海口揭牌。这一基地及中心将统筹中国外文局多语种传播资源，打造服务海南自贸港对外开放的国际传播综合平台",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754594.shtml",
+      "source": "中新网",
+      "tag": "intl"
+    },
+    {
+      "title": "马绍尔群岛籍邮轮“娜蒂卡”号首访三亚",
+      "sum": "马绍尔群岛籍邮轮“娜蒂卡”号24日靠泊三亚凤凰岛国际邮轮港，来自30多个国家和地区的600余名旅客登陆三亚，感受热带滨海风光",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754525.shtml",
+      "source": "中新网社会",
+      "tag": "intl"
+    },
+    {
+      "title": "液化天然气运输船“沙马尔号”被击中后 卡塔尔“气炸”了",
+      "sum": "卡塔尔“气炸”了｜国际早察",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754515.shtml",
+      "source": "中新网国际",
+      "tag": "intl"
+    },
+    {
+      "title": "中欧班列牵手保税仓储 沈阳国际陆港保税物流中心（B 型）通过验收",
+      "sum": "智能卡口、隔离围网、监管仓库、查验场地和海关监控指挥中心一应俱全，联合验收组现场逐项核验。12月24日，受海关总署、财政部、国家税务总局、国家外汇管理局授权，联合验收组对沈阳国际陆",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754393.shtml",
+      "source": "中新网财经",
+      "tag": "intl"
+    },
+    {
+      "title": "孙颖莎连续五年登顶女单年终世界第一",
+      "sum": "北京时间12月23日，2026年国际乒联各单项年终世界第一出炉，孙颖莎以9761分位居女子单打年终世界第一，从2022年到2026年连续五年获得此项荣誉",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-24/10754042.shtml",
+      "source": "中新网体育",
+      "tag": "intl"
+    },
+    {
+      "title": "慢一点，也挺好：成都“慢咖啡”里的特殊学生实训课",
+      "sum": "题：慢一点，也挺好：成都“慢咖啡”里的特殊学生实训课",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754576.shtml",
+      "source": "中新网",
+      "tag": "edu"
+    },
+    {
+      "title": "吉林推出十项便利措施保障大冬会出入境",
+      "sum": "吉林省公安厅出入境管理总队24日介绍，正式推出贯穿落地、停留、离境全链条的十项便利化措施，为长春2027第33届世界大学生冬季运动会(下称“大冬会”)提供出入境服务保障",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-24/10754336.shtml",
+      "source": "中新网体育",
+      "tag": "edu"
+    },
+    {
+      "title": "笔墨不枯燥 吉林大学共创式书法课圈粉学生",
+      "sum": "在吉林大学，书法课不总是从执笔、临摹开始。学生可以畅所欲言、大胆提问，也可以将自己的创意带进课堂；老师顺着年轻人的兴趣，会把话题引向笔墨背后的艺术与历史",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754093.shtml",
+      "source": "中新网文化",
+      "tag": "edu"
+    },
+    {
+      "title": "2026，教育直面重构",
+      "sum": "编者按",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754478.shtml",
+      "source": "中新网教育",
+      "tag": "edu"
+    },
+    {
+      "title": "报告显示系统性红斑狼疮患者生存质量受多重困扰",
+      "sum": "治疗选择日益丰富，患者的期待也愈发具体。中华医学会风湿病学分会候任主任委员、北京大学第一医院风湿免疫科主任张卓莉日前在会上指出，系统性红斑狼疮(SLE)是一种自身免疫性疾病，我国有",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-22/10752967.shtml",
+      "source": "中新网健康",
+      "tag": "edu"
+    },
+    {
+      "title": "超30部经典影片重返大银幕 老电影正被改写成另一种“首映”",
+      "sum": "上个月，《海上钢琴师》以4K修复+CINITY/CINITY LED制式第三次回到内地银幕。据不完全统计，截至11月底，内地院线2026年上映的重映片、老片已超过30部。从《大白鲨",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754606.shtml",
+      "source": "中新网",
+      "tag": "cul"
+    },
+    {
+      "title": "打造“冰雪+森林”文旅新场景 伊春·林都冰雪秘境开园",
+      "sum": "24日晚，伊春·林都冰雪秘境正式开园。园区内，冰雪景观、游乐项目和民俗体验相继开放，吸引众多游客前来游玩",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754545.shtml",
+      "source": "中新网社会",
+      "tag": "cul"
+    },
+    {
+      "title": "马尾船政数字骑行公开赛收官",
+      "sum": "图源：中国体育报 本报讯12月20日，纪念福建船政创办160周年·马尾船政数字骑行公开赛线下总决赛在福州市马尾区中国船政文化园水镜广场举行。来自全国各地的优秀骑行选手在虚拟与现实交",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-23/10753389.shtml",
+      "source": "中新网体育",
+      "tag": "cul"
+    },
+    {
+      "title": "华宵一领衔 原创舞剧《栋梁》将首登国家大剧院舞台",
+      "sum": "由韩真、周莉亚担任总编导的全新原创舞剧《栋梁》将于2027年1月1日至3日首次登台国家大剧院。该剧以林徽因贯穿一生的古建筑测绘为叙事主线，聚焦她和梁思成等一代知识分子守护中华文脉的",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754422.shtml",
+      "source": "中新网文化",
+      "tag": "cul"
+    },
+    {
+      "title": "LG 预热旗下 2027 款智能电视全新 webOS 27 系统：聚合各大平台电视电影内容，预计 CES 2027 亮相",
+      "sum": "LG 宣布，将为 2027 款智能电视重新设计 webOS 主屏幕（也就是 webOS 27 大版本），将重点转向“内容发现和个性化推荐”，相应产品预计将于 CES 2027 亮相",
+      "url": "https://www.ithome.com/1/047/269.htm",
+      "source": "IT之家",
+      "tag": "cul"
+    },
+    {
+      "title": "广东队夺得全国青少年三大球运动会U18男篮冠军 实现赛事三连冠",
+      "sum": "图为双方球员在比赛中。中新社记者 何蓬磊 摄 图为广东队球员在比赛中上篮。中新社记者 何蓬磊 摄 图为双方球员在比赛中拼抢。中新社记者 何蓬磊 摄 图为双方球员在比赛中。中新社记者",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-25/10754587.shtml",
+      "source": "中新网",
+      "tag": "sport"
+    },
+    {
+      "title": "2026年霞台“乡BA”邀请赛在福建霞浦开赛",
+      "sum": "24日晚，“篮情霞浦 梦系两岸”2026年霞台“乡BA”邀请赛在福建省宁德市霞浦县开赛，来自宁德、台湾的8支队伍以赛会友，通过青年体育互动，搭建两岸交流平台",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-24/10754435.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "武汉大众冰雪季将启 双城联动掀起全民冰雪热潮",
+      "sum": "武汉市政府新闻办24日下午召开发布会，武汉市体育局党组成员、副局长洪旭艳介绍2026武汉大众冰雪季相关安排",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754566.shtml",
+      "source": "中新网",
+      "tag": "sport"
+    },
+    {
+      "title": "从成都到巴黎 一家中国电竞俱乐部何以聚集各国青年？",
+      "sum": "题：从成都到巴黎 一家中国电竞俱乐部何以聚集各国青年？",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-24/10754101.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "2026台湾青年京津冀冰雪季活动在北京开幕",
+      "sum": "以“双奥之城 青春之约”为主题的2026台湾青年京津冀冰雪季活动12月23日在北京世园公园中国馆开幕，两岸青年代表及有关人士约500人参加",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-24/10754096.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "长租车位能不能安装充电桩？法院：无需经业主共同讨论通过",
+      "sum": "长租车位能不能安装充电桩？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754557.shtml",
+      "source": "中新网社会",
+      "tag": "life"
+    },
+    {
+      "title": "京冀首条跨省域城市轨道交通22号线12月26日首班车起开通试运营",
+      "sum": "记者从北京市交通委、重大项目办，河北省三河市获悉，2026年12月26日(周六)首班车起，轨道交通22号线(红庙—平谷)及14号线红庙站将开通试运营。作为京冀首条跨省域城市轨道交通",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754532.shtml",
+      "source": "中新网财经",
+      "tag": "life"
+    },
+    {
+      "title": "《中国留学发展报告（2026）》蓝皮书发布",
+      "sum": "《中国留学发展报告(2026)》蓝皮书新书发布会22日在西安举行。记者从发布会上获悉，此次发布的蓝皮书专门增加留学人员回国实习就业项目的相关分析，研究内容更加全面完整",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-22/10753160.shtml",
+      "source": "中新网教育",
+      "tag": "life"
+    },
+    {
+      "title": "暴露后感染率超90% 麻疹高发如何避免中招",
+      "sum": "朝“问”健康丨暴露后感染率超90% 麻疹高发如何避免中招",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-25/10754520.shtml",
+      "source": "中新网健康",
+      "tag": "life"
+    },
+    {
+      "title": "江西高安：丁某某已被免职 正在依规依纪依法处置中",
+      "sum": "据“高品高安”微信公众号消息，江西宜春高安市联合调查组12月24日晚发布情况通报称，近日，网上有涉及高安市黄沙岗镇横港村原党总支部书记丁某某的问题反映，我市高度重视，已责成有关部门",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754521.shtml",
+      "source": "中新网社会",
+      "tag": "life"
+    }
+  ]
+}
