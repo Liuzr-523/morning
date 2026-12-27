@@ -1,0 +1,393 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T09:47:16+08:00",
+  "generator": "github-actions-rss",
+  "perTag": 5,
+  "news": [
+    {
+      "title": "Animating worlds",
+      "sum": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "sum": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "智源：Innata-0-WAM-RoboCasa365-FP8-RTN 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-23 · robotics · 76 下载",
+      "url": "https://hf-mirror.com/models/BAAI/Innata-0-WAM-RoboCasa365-FP8-RTN",
+      "source": "智源",
+      "tag": "ai"
+    },
+    {
+      "title": "腾讯：Hy4.1-flash-INT4 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-22 · image-text-to-text · 3444 下载",
+      "url": "https://hf-mirror.com/models/tencent/Hy4.1-flash-INT4",
+      "source": "腾讯",
+      "tag": "ai"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "sum": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and ",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "sum": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "腾讯：Hy4.1-flash 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-22 · image-text-to-text · 4769 下载",
+      "url": "https://hf-mirror.com/models/tencent/Hy4.1-flash",
+      "source": "腾讯",
+      "tag": "ai"
+    },
+    {
+      "title": "The next generation of game development",
+      "sum": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "sum": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "sum": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigat",
+      "url": "https://arxiv.org/abs/2612.41455v1",
+      "source": "arXiv · 2612.41455v1",
+      "tag": "ai"
+    },
+    {
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "sum": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action e",
+      "url": "https://arxiv.org/abs/2612.41454v1",
+      "source": "arXiv · 2612.41454v1",
+      "tag": "ai"
+    },
+    {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "sum": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesse",
+      "url": "https://arxiv.org/abs/2612.41450v1",
+      "source": "arXiv · 2612.41450v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Strongly Language-Centric Causal World Models",
+      "sum": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet to",
+      "url": "https://arxiv.org/abs/2612.41447v1",
+      "source": "arXiv · 2612.41447v1",
+      "tag": "ai"
+    },
+    {
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot",
+      "sum": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without cost",
+      "url": "https://arxiv.org/abs/2612.41437v1",
+      "source": "arXiv · 2612.41437v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "sum": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only w",
+      "url": "https://arxiv.org/abs/2612.41435v1",
+      "source": "arXiv · 2612.41435v1",
+      "tag": "ai"
+    },
+    {
+      "title": "中国成功发射吉利星座07组卫星",
+      "sum": "",
+      "url": "https://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214951.shtml",
+      "source": "中新网",
+      "tag": "tech"
+    },
+    {
+      "title": "大陆学界首部台湾建筑通史著作《台湾近现代建筑史：上下卷》在厦大发布",
+      "sum": "26日，《台湾近现代建筑史：上下卷》新书发布会在厦门大学举办。该书为国家出版基金项目、国家自然科学基金项目成果，是大陆学界首部台湾建筑通史著作，填补了中国近现代建筑史研究中台湾板块",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755364.shtml",
+      "source": "中新网社会",
+      "tag": "tech"
+    },
+    {
+      "title": "俄罗斯国防部：俄发射“联盟-2.1b”运载火箭",
+      "sum": "据俄罗斯卫星通讯社26日报道，俄罗斯国防部表示，俄空天军从普列谢茨克航天发射场成功发射一枚“联盟-2.1b”运载火箭",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755386.shtml",
+      "source": "中新网国际",
+      "tag": "tech"
+    },
+    {
+      "title": "聚焦智能穿戴产业 江西南昌拓展科技消费新空间",
+      "sum": "2026中国(南昌)智能穿戴产业对接活动26日在江西省南昌市红谷滩区举办。为促进智能穿戴产业链上下游交流合作，活动现场，主办方围绕智能穿戴产业协同、科技创新与消费应用三大方向组织专",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755343.shtml",
+      "source": "中新网财经",
+      "tag": "tech"
+    },
+    {
+      "title": "重庆市第三届青少年无人机大赛启幕 千余名青少年逐梦蓝天",
+      "sum": "26日，重庆市第三届青少年无人机大赛暨青少年航空科技创新活动在“西部低空之城”重庆市梁平区举行。本届赛事以“长空启航·逐梦未来”为主题，设无人机竞赛和航空科普体验两大板块。千余名青",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755239.shtml",
+      "source": "中新网体育",
+      "tag": "tech"
+    },
+    {
+      "title": "暨南大学举办第二届全球变革与中国企业高质量出海论坛",
+      "sum": "第二届全球变革与中国企业高质量出海论坛26日在暨南大学举行。论坛聚焦华商经济发展与中国企业高质量出海，围绕全球变革下的产业结构演进、产业政策、企业竞争力、品牌全球化和国际化路径等议",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755451.shtml",
+      "source": "中新网",
+      "tag": "fin"
+    },
+    {
+      "title": "云南富源致6人死亡交通事故调查报告公布 两车分别超载与超员",
+      "sum": "2026年7月11日7时59分，云南省曲靖市富源县老厂镇沈珠公路K14+100M(老厂镇新堡村委会上普鲁村路段)发生一起道路交通事故，造成6人死亡，两车不同程度受损，直接经济损失达",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755381.shtml",
+      "source": "中新网社会",
+      "tag": "fin"
+    },
+    {
+      "title": "日本舆论反对防卫预算增加 担忧影响经济民生",
+      "sum": "日本政府25日在内阁会议上通过2027财年(2027年4月至2028年3月)预算案，其中防卫费超过13万亿日元(100日元约合4.13元人民币)，连续第15年创新高。日本防卫预算再",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755411.shtml",
+      "source": "中新网国际",
+      "tag": "fin"
+    },
+    {
+      "title": "驶向新蓝海：自驾游如何从“出行方式”长成“产业生态”",
+      "sum": "距离2027年春节还有1个多月，四川成都的陈涵已经开始为一家四口的新年自驾游做攻略。他打算避开热门景区，从成都出发走滇西一线，租一辆带外放电功能的混动SUV，提前订好沿途营地，把充",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755431.shtml",
+      "source": "中新网财经",
+      "tag": "fin"
+    },
+    {
+      "title": "一张雪票串联多元业态 山东济南释放冰雪全链条消费潜力",
+      "sum": "山东济南立足“千泉之城”独特禀赋，以泉水文化为内核，统筹串联冰雪场地、温泉资源、特色美食、古城街区等冬季文旅要素，发展“冰雪+”融合业态，以一张雪票串联多元业态，释放冰雪全链条消费",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755394.shtml",
+      "source": "中新网体育",
+      "tag": "fin"
+    },
+    {
+      "title": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
+      "sum": "1—11月份，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%(按可比口径计算)",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755464.shtml",
+      "source": "中新网",
+      "tag": "cn"
+    },
+    {
+      "title": "百余名专家学者齐聚云南腾冲 共话国家安全与边疆治理",
+      "sum": "国家安全与边疆治理学术研讨会26日在云南省腾冲市召开。百余名国内高校、科研机构的专家学者齐聚“极边第一城”，立足西南边疆区位特点与治理实际，围绕国家安全与边疆治理领域重大理论与实践",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755398.shtml",
+      "source": "中新网社会",
+      "tag": "cn"
+    },
+    {
+      "title": "世界发展越快，越需长远眼光",
+      "sum": "七十多年来，中国通过一个个接续推进的五年规划，为国家发展擘画蓝图。如今，这一长期坚持的发展实践正引起西方国家领导人的关注",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755410.shtml",
+      "source": "中新网国际",
+      "tag": "cn"
+    },
+    {
+      "title": "支持好地配好房 明年房地产市场有哪些新趋势？最新解读",
+      "sum": "住房城乡建设部昨天表示，2027年将落实土地供应与房地产库存挂钩机制，“一项目一策”推动库存处置，支持城市出让“好地块”，企业建设“好房子”；完善住房需求支持政策，支持城市因城施策",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755401.shtml",
+      "source": "中新网财经",
+      "tag": "cn"
+    },
+    {
+      "title": "2026年“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛怒江站收官",
+      "sum": "2026年“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛24日来到怒江傈僳族自治州，开启第四站的比赛。来自21支国内外职业车队与骑行爱好者相聚泸水，在江水与群山相伴的道路上，",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-24/10754307.shtml",
+      "source": "中新网体育",
+      "tag": "cn"
+    },
+    {
+      "title": "家书抵万金 山西4770份新春暖心包发往7个国家",
+      "sum": "山西省2027年“暖侨行动·新春暖心包”起运仪式26日在太原举行。4770份承载三晋乡情的新春暖心包将陆续寄往中国驻7个国家和地区的使领馆，送到海外侨胞手中",
+      "url": "https://www.chinanews.com.cn/txy/2026/12-27/10755444.shtml",
+      "source": "中新网",
+      "tag": "intl"
+    },
+    {
+      "title": "海外博主看中国｜中国农业无人机还能这么用？",
+      "sum": "近日，一位美国的海外博主(Eastern Core)关注到，中国农业无人机展现出了不一样的“本领”：它们不仅能喷洒农药，还能为果园授粉、投放害虫天敌，甚至帮助农民运输水果。从田间地",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755412.shtml",
+      "source": "中新网社会",
+      "tag": "intl"
+    },
+    {
+      "title": "以军称打死黎真主党武装总参谋长",
+      "sum": "以色列国防军26日晚间发表声明称，以军在对黎巴嫩代希耶地区发动的袭击中，打死了黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755434.shtml",
+      "source": "中新网国际",
+      "tag": "intl"
+    },
+    {
+      "title": "广州论坛发布五项成果 研判2027全球政经形势",
+      "sum": "以“创新驱动新质赋能，开放协作共建湾区”为主题的广州论坛2026年年会25日在广州开幕。论坛现场举行年度研究成果发布会，集中发布五份研究报告，涵盖全球政经形势预测、医疗旅游发展、游",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755360.shtml",
+      "source": "中新网财经",
+      "tag": "intl"
+    },
+    {
+      "title": "2026，中国体育的青春刻度",
+      "sum": "岁末之际，回望2026年的中国体育，闪耀国际大赛舞台的年轻选手越来越多",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-25/10754879.shtml",
+      "source": "中新网体育",
+      "tag": "intl"
+    },
+    {
+      "title": "国家艺术基金资助项目粤剧《热血》在南宁首演",
+      "sum": "12月25日晚，2026年度国家艺术基金资助项目粤剧《热血》在广西艺术学校桂花剧场首演",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755457.shtml",
+      "source": "中新网",
+      "tag": "edu"
+    },
+    {
+      "title": "广西学子比拼汉字听写 在笔画间品味汉字意蕴",
+      "sum": "2026年广西汉字听写大赛总决赛近日在南宁举行，来自广西14个设区市的学生代表队同台竞技，品味汉字意蕴与书写魅力",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755384.shtml",
+      "source": "中新网社会",
+      "tag": "edu"
+    },
+    {
+      "title": "长春大冬会滑雪登山测试赛开赛 为正赛保障积累经验",
+      "sum": "2026年全国滑雪登山交流赛暨长春2027第33届世界大学生冬季运动会(下称“长春大冬会”)滑雪登山测试赛，26日在吉林市开赛。来自全国7支代表队的近百名运动员角逐四个小项",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755287.shtml",
+      "source": "中新网体育",
+      "tag": "edu"
+    },
+    {
+      "title": "宋词为何被称为“大宋流行乐”？",
+      "sum": "将宋词称作“大宋流行乐”，会不会流于俗套？24日晚，中南大学人文学院教授杨雨与《风雅·宋词》作者严鼎围绕“大宋流行乐”展开文化对谈，从词体雅俗之辨，到文学解读的多元边界，二人以宋词",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-26/10755132.shtml",
+      "source": "中新网文化",
+      "tag": "edu"
+    },
+    {
+      "title": "中新网评学生吃馒头被停学：学校管理不能只向学生问责",
+      "sum": "学生在课堂上吃馒头，竟被班主任开出停学一个月的告知单。近日，四川资阳市雁江区教育和体育局发布通报，认定学校停学一个月的处理措施，不符合教育部《中小学教育惩戒规则(试行)》相关规定，",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754827.shtml",
+      "source": "中新网教育",
+      "tag": "edu"
+    },
+    {
+      "title": "广西桂林会仙板鸭美食圩启幕",
+      "sum": "2026年会仙板鸭美食圩26日在广西桂林市临桂区会仙镇沐宦头村玻璃田景区启幕。活动以会仙板鸭非遗腌制技艺为主线，融合徐霞客文化、八仙民俗和本地农文旅资源，设置民俗巡游、美食品鉴、产",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755456.shtml",
+      "source": "中新网",
+      "tag": "cul"
+    },
+    {
+      "title": "潮玩体育补链广州文旅 湾区都市冲浪综合体动工",
+      "sum": "广州市花都区委宣传部26日发布消息称，逐浪暨体育公园项目开工仪式当天在广州花都举行。立足广州文商旅体融合产业升级方向，这个面向粤港澳大湾区的冲浪运动度假综合体启动建设，补齐新潮板类",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755352.shtml",
+      "source": "中新网社会",
+      "tag": "cul"
+    },
+    {
+      "title": "山西晋中：47项冰雪赛事联动 激活冬季文旅“热效应”",
+      "sum": "2026年山西省“奔跑吧·少年”儿童青少年主题健身活动冬季体育活动周暨“怡然见晋中·欢乐冬雪季”2026—2027年大众冰雪季26日在晋中市启动。该市推出47项冰雪赛事活动，推动冰",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755310.shtml",
+      "source": "中新网体育",
+      "tag": "cul"
+    },
+    {
+      "title": "辛生书屋的故事让北京读者与海岛“寻光相遇”",
+      "sum": "海口渔村的风，吹进了北京的书店。《寻光而至——辛生书屋的故事》北京读者见面会日前在京举行，随之而来的除了一本新书，还有海岛落日、书屋日常，以及那些被善意接住的人生片段",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-26/10755379.shtml",
+      "source": "中新网文化",
+      "tag": "cul"
+    },
+    {
+      "title": "藏医药文化论坛在青海举行 数智赋能古籍文献活化利用",
+      "sum": "“藏医药古籍文献现存5000余种，长期以来保存分散、检索不便，文献知识间的关联难以有效呈现。对此，我们精选1100种藏医药经典古籍文献，搭建专题知识库，推动藏医药古籍从‘保存对象’",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-26/10755375.shtml",
+      "source": "中新网健康",
+      "tag": "cul"
+    },
+    {
+      "title": "CBA常规赛：山西队终结青岛队四连胜",
+      "sum": "12月26日晚，在山西太原进行的2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第18轮比赛中，山西汾酒队在主场以105比95战胜青岛崂山啤酒队，收获两连胜的同时终结对手",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755424.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "全国大众冰雪季主会场首次在广东启动",
+      "sum": "以“冰雪耀湾区 一起向未来”为主题的第十三届全国大众冰雪季主会场启动仪式26日在深圳市前海冰雪世界举行，这是全国大众冰雪季主会场首次在广东启动",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755406.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "黑龙江双鸭山：2026 “冰超” 冰泳挑战赛开赛",
+      "sum": "冰雪迎盛会，寒冬燃激情。12月26日，黑龙江省双鸭山市2026“冰超”冰泳挑战赛在岭东区东湖冬泳基地开赛。本次赛事以“冰雪燃情地·火热双鸭山”为主题，吸引了100余名选手参赛，为广",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755365.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "2026长沙橘子洲红色半程马拉松赛鸣枪开赛",
+      "sum": "26日，特步·2026橘子洲红色半程马拉松赛在长沙橘子洲百米高喷广场鸣枪开赛。本届赛事为第七届橘子洲“红马”，共4500余名跑者参赛",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755348.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "第十三届北京市民快乐冰雪季系列活动冰雪嘉年华启动",
+      "sum": "第十三届北京市民快乐冰雪季系列活动·北京冰雪嘉年华26日在紫竹院公园启动，吸引了300多名冰雪爱好者到场参与。其中，“老北京打雪仗”攻垒对抗赛是本届嘉年华重点打造的特色项目",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755322.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "中央气象台：全国大部天气晴好 西藏西部南部等地有降雪",
+      "sum": "据中央气象台网站消息，昨日，全国大部降水稀少，新疆西部山区、山东半岛等地降雪较强。预计未来三天，新疆西部、西藏西部和南部等地部分地区将有较强降雪，关注对交通、农牧业、生产生活、旅游",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755459.shtml",
+      "source": "中新网",
+      "tag": "life"
+    },
+    {
+      "title": "新闻调查丨老人“去看病难” 陪诊行业需求大、订单少该如何破局？",
+      "sum": "老人行动不便，子女分身乏术，看病多靠亲友邻居，难免欠下人情。陪诊，正成为补上家庭照护缺口的新选择。2025年末，全国60岁及以上人口达到3.2338亿，占总人口的23%。与此同时，",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755430.shtml",
+      "source": "中新网社会",
+      "tag": "life"
+    },
+    {
+      "title": "巴西南部一养老院火灾致14人死亡",
+      "sum": "巴西圣卡塔琳娜州消防部门26日通报，该州贝卢港市一家养老院发生的火灾已造成14人死亡，另有7人被送医救治",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755429.shtml",
+      "source": "中新网国际",
+      "tag": "life"
+    },
+    {
+      "title": "《中国留学发展报告（2026）》蓝皮书发布",
+      "sum": "《中国留学发展报告(2026)》蓝皮书新书发布会22日在西安举行。记者从发布会上获悉，此次发布的蓝皮书专门增加留学人员回国实习就业项目的相关分析，研究内容更加全面完整",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-22/10753160.shtml",
+      "source": "中新网教育",
+      "tag": "life"
+    },
+    {
+      "title": "新版医保药品目录明年1月1日实施 将给患者带来什么",
+      "sum": "增加107种新药，新版医保药品目录2027年1月1日起落地执行",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755433.shtml",
+      "source": "中新网健康",
+      "tag": "life"
+    }
+  ]
+}
