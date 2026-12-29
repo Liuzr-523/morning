@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T10:17:39+08:00",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T12:20:57+08:00",
   "generator": "github-actions-rss",
   "perTag": 5,
   "news": [
@@ -20,14 +20,14 @@
     },
     {
       "title": "智源：Innata-0-WAM-RoboCasa365-FP8-RTN 发布新模型（开源权重）",
-      "sum": "发布于 2026-12-23 · robotics · 87 下载",
+      "sum": "发布于 2026-12-23 · robotics · 100 下载",
       "url": "https://hf-mirror.com/models/BAAI/Innata-0-WAM-RoboCasa365-FP8-RTN",
       "source": "智源",
       "tag": "ai"
     },
     {
       "title": "腾讯：Hy4.1-flash-INT4 发布新模型（开源权重）",
-      "sum": "发布于 2026-12-22 · image-text-to-text · 3908 下载",
+      "sum": "发布于 2026-12-22 · image-text-to-text · 4322 下载",
       "url": "https://hf-mirror.com/models/tencent/Hy4.1-flash-INT4",
       "source": "腾讯",
       "tag": "ai"
@@ -40,15 +40,8 @@
       "tag": "ai"
     },
     {
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "sum": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google",
-      "tag": "ai"
-    },
-    {
       "title": "腾讯：Hy4.1-flash 发布新模型（开源权重）",
-      "sum": "发布于 2026-12-22 · image-text-to-text · 6320 下载",
+      "sum": "发布于 2026-12-22 · image-text-to-text · 7959 下载",
       "url": "https://hf-mirror.com/models/tencent/Hy4.1-flash",
       "source": "腾讯",
       "tag": "ai"
@@ -61,150 +54,122 @@
       "tag": "ai"
     },
     {
-      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
-      "sum": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigat",
-      "url": "https://arxiv.org/abs/2612.41455v1",
-      "source": "arXiv · 2612.41455v1",
+      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "sum": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel ",
+      "url": "https://hf-mirror.com/papers/2612.42213",
+      "source": "arXiv · 2612.42213",
       "tag": "ai"
     },
     {
-      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-      "sum": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action e",
-      "url": "https://arxiv.org/abs/2612.41454v1",
-      "source": "arXiv · 2612.41454v1",
+      "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+      "sum": "ContrastFlow, a training-free test-time method, improves robot action generation by masking attended visual tokens and amplifying contrast in velocity",
+      "url": "https://hf-mirror.com/papers/2612.27445",
+      "source": "arXiv · 2612.27445",
       "tag": "ai"
     },
     {
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "sum": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesse",
-      "url": "https://arxiv.org/abs/2612.41450v1",
-      "source": "arXiv · 2612.41450v1",
+      "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time",
+      "sum": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-ti",
+      "url": "https://hf-mirror.com/papers/2612.41890",
+      "source": "arXiv · 2612.41890",
       "tag": "ai"
     },
     {
-      "title": "Strongly Language-Centric Causal World Models",
-      "sum": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet to",
-      "url": "https://arxiv.org/abs/2612.41447v1",
-      "source": "arXiv · 2612.41447v1",
+      "title": "Code2World2Action: Code-Guided World Action Models",
+      "sum": "A coding agent builds a physics-based simulated twin of a scene, verifies a programmatic plan, and renders a twin video that a world action model foll",
+      "url": "https://hf-mirror.com/papers/2612.42338",
+      "source": "arXiv · 2612.42338",
       "tag": "ai"
     },
     {
-      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot",
-      "sum": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without cost",
-      "url": "https://arxiv.org/abs/2612.41437v1",
-      "source": "arXiv · 2612.41437v1",
+      "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+      "sum": "Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherm",
+      "url": "https://hf-mirror.com/papers/2612.38874",
+      "source": "arXiv · 2612.38874",
       "tag": "ai"
     },
     {
-      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
-      "sum": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only w",
-      "url": "https://arxiv.org/abs/2612.41435v1",
-      "source": "arXiv · 2612.41435v1",
-      "tag": "ai"
-    },
-    {
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic R",
-      "sum": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a singl",
-      "url": "https://arxiv.org/abs/2612.41432v1",
-      "source": "arXiv · 2612.41432v1",
-      "tag": "ai"
-    },
-    {
-      "title": "与高市早苗会谈20分钟 日本文部科学大臣宣布已递交辞呈",
-      "sum": "据日本广播协会(NHK)报道，当地时间28日，日本文部科学大臣关芳弘向首相高市早苗递交辞呈",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755800.shtml",
+      "title": "美媒：特朗普称，“无论你喜欢与否，台湾都被视为中国的一部分”",
+      "sum": "据美国Axios新闻网当地时间12月27日报道，美国总统特朗普称不会签署针对中国的芯片出口管制法案",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756494.shtml",
       "source": "中新网",
       "tag": "tech"
     },
     {
-      "title": "第23届中国人力资源管理新年报告会暨中国人才发展高峰论坛举行",
-      "sum": "近日，2027(第23届)中国人力资源管理新年报告会暨中国人才发展高峰论坛在中国人民大学举行。论坛以“一体推进教育科技人才发展，加快引领新质生产力”为主题，来自政产学研等领域的约3",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755673.shtml",
+      "title": "快递进村 大山深处青年过上新生活",
+      "sum": "在茶园里忙农活、做记录，骑电动车去取快递，成为牟睿在村里的日常状态。00后牟睿是西南大学硕士研究生，今年3月她来到贵州湄潭茶叶科技小院，研究抹茶种植",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756376.shtml",
       "source": "中新网社会",
       "tag": "tech"
     },
     {
-      "title": "俄媒称约20架美国军机向佛罗里达州集结 古巴国家主席称不会投降",
-      "sum": "据俄罗斯媒体卫星通讯社26日报道，根据该媒体分析的飞行数据，当天，约有20架美国空军飞机从美国各地多个基地陆续抵达佛罗里达州",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755530.shtml",
-      "source": "中新网国际",
-      "tag": "tech"
-    },
-    {
-      "title": "链接资本园区校友资源 长沙“满天星杯”赋能青年科创成果转化",
-      "sum": "27日，“满天星杯”2026中南大学校友及大学生科创大赛决赛在长沙经开区星创荟创新服务中心开赛。69支创业团队同台路演，集中展示在高端制造、新一代信息技术、新材料、新能源、医疗健康",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755697.shtml",
+      "title": "美企高管：中国成为企业全球创新策源地 规划新一轮在华投资",
+      "sum": "“我们规划了新一轮在华千万人民币的投资。面向市场新需求，要深化本土创新与产业协同，让中国创新不仅服务中国市场，也走向全球。”近日，丹纳赫中国生命科学平台总裁胡翔宇接受中新网记者专访",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756416.shtml",
       "source": "中新网财经",
       "tag": "tech"
     },
     {
-      "title": "重庆市第三届青少年无人机大赛启幕 千余名青少年逐梦蓝天",
-      "sum": "26日，重庆市第三届青少年无人机大赛暨青少年航空科技创新活动在“西部低空之城”重庆市梁平区举行。本届赛事以“长空启航·逐梦未来”为主题，设无人机竞赛和航空科普体验两大板块。千余名青",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755239.shtml",
-      "source": "中新网体育",
+      "title": "第十二届全国艺术院校哲学社会科学发展论坛在天津开幕",
+      "sum": "第十二届全国艺术院校哲学社会科学发展论坛26日在天津美术学院开幕。来自全国百余所艺术院校、综合性大学及相关科研机构的200余位专家学者和科研管理工作者参会",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755644.shtml",
+      "source": "中新网文化",
       "tag": "tech"
     },
     {
-      "title": "12月28日央行开展560亿元隔夜逆回购操作",
-      "sum": "据中国人民银行网站消息，2026年12月28日中国人民银行以固定利率、数量招标方式开展了560亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755760.shtml",
+      "title": "赓续立德树人初心 东南大学原创话剧《燃灯》焕新上演",
+      "sum": "东南大学原创话剧《燃灯》23日在九龙湖校区焦廷标馆焕新展演。该剧以中国工程院院士孙伟为原型，讲述其毕生致力于中国土木工程材料教育与科技事业的故事，生动诠释“燃灯启智、铸材明德、求真",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-24/10754170.shtml",
+      "source": "中新网教育",
+      "tag": "tech"
+    },
+    {
+      "title": "古巴国家主席：美国真正目的是控制古巴，古巴人民不会被吓倒",
+      "sum": "哈瓦那消息：据古巴媒体当地时间12月28日报道，古巴国家主席迪亚斯-卡内尔当天表示，美国对古巴发动军事打击，其真正目的是控制古巴，攫取其资源，控制其经济。他强调，古巴人民不会被军事",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756466.shtml",
       "source": "中新网",
       "tag": "fin"
     },
     {
-      "title": "第十三届中国青年创青春大赛消费专项赛在沪闭幕 2.9万余名青年参与",
-      "sum": "第十三届中国青年创青春大赛消费新业态新模式新场景专项赛闭幕会27日在上海举行。共青团中央书记处第一书记阿东，上海市委副书记、市长朱忠明出席并致辞。共青团中央书记处书记王艺出席",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755658.shtml",
+      "title": "宣传能保暖、安全、可机洗 网红加热马甲暗藏哪些隐患？",
+      "sum": "冬季气温走低，各类保暖装备迎来销售旺季。一种温控加热马甲近期走红，把马甲口袋里的插头接上充电宝，按一下开关，就可以发热，穿着暖和，洗起来也方便，还有温度调节功能。不少消费者说，这简",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756347.shtml",
       "source": "中新网社会",
       "tag": "fin"
     },
     {
-      "title": "澳大利亚学者：美众议院禁止进口中国汽车戳破了“自由贸易”谎言",
-      "sum": "美国国会众议院日前通过《2026年联网汽车安全法案》，禁止来自中国以及其他被美方列为“外国对手”的相关汽车进入美国市场，禁令期限至少持续至2042年。澳大利亚经济学家史蒂夫·基恩1",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755687.shtml",
-      "source": "中新网国际",
-      "tag": "fin"
-    },
-    {
-      "title": "年轻人“为回忆买单”，撬动内需新空间",
-      "sum": "近日举行的中央经济工作会议，提出做好明年经济工作要把握好的若干重大问题，排在首位的是“培育和激发内需潜力”。会议提出，“要整体优化扩大内需政策，推动消费扩容提质”，并对实施零售业创",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755754.shtml",
+      "title": "聚焦业务平台、数据管理 两项物流数字化国家标准发布",
+      "sum": "记者今天了解到，市场监管总局近日批准发布《物流企业数字化 第2部分：业务平台要求》《物流企业数字化 第3部分：数据管理要求》两项国家标准，将自2027年6月1日起正式实施",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756462.shtml",
       "source": "中新网财经",
       "tag": "fin"
     },
     {
-      "title": "一张雪票串联多元业态 山东济南释放冰雪全链条消费潜力",
-      "sum": "山东济南立足“千泉之城”独特禀赋，以泉水文化为内核，统筹串联冰雪场地、温泉资源、特色美食、古城街区等冬季文旅要素，发展“冰雪+”融合业态，以一张雪票串联多元业态，释放冰雪全链条消费",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755394.shtml",
-      "source": "中新网体育",
+      "title": "职教报考升温，热度中看变化",
+      "sum": "中国经济网记者 王跃跃",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-24/10753950.shtml",
+      "source": "中新网教育",
       "tag": "fin"
     },
     {
-      "title": "第一观察｜总书记的2026，一瞬一帧的印记",
-      "sum": "2026，“十五五”开局起步，我们踏上强国建设、民族复兴的关键一程，心有豪迈，勇毅前行",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755768.shtml",
+      "title": "独显市场难做，英特尔 Xe4 Druid 恐缺席消费级游戏显卡",
+      "sum": "消息源 @jaykihn0 昨日（12 月 28 日）在 X 平台发布推文， 爆料称英特尔基于 Xe4 架构的 Druid 系列可能不会推出面向消费市场的游戏显卡。 在社交平台上被",
+      "url": "https://www.ithome.com/1/048/826.htm",
+      "source": "IT之家",
+      "tag": "fin"
+    },
+    {
+      "title": "打造关中东部公铁联运核心枢纽 陕西渭南国际现代物流港项目开工",
+      "sum": "渭南国际现代物流港项目27日在陕西省渭南市高新区开工。该项目总投资约63亿元人民币，是《西安铁路枢纽规划(2016—2030年)》货运系统布局的重要组成部分、西渭融合重点合作项目，",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756489.shtml",
       "source": "中新网",
       "tag": "cn"
     },
     {
-      "title": "哪些职业资格证书可享个税专项附加扣除",
-      "sum": "(政策问答·回应关切)",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755713.shtml",
-      "source": "中新网社会",
-      "tag": "cn"
-    },
-    {
-      "title": "大批军机抵达佛州 美军动作频频 古巴强硬表态：不惧怕战争",
-      "sum": "公开飞行数据显示，26日有超过20架美国空军飞机从美国多座军事基地抵达佛罗里达州，该州与古巴的最近距离约150公里。这一部署正值多方披露美国正酝酿针对古巴的行动预案之时，外界关于美",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755714.shtml",
+      "title": "美国警告：法国、西班牙、瑞士、冰岛、墨西哥、智利使领馆周边或现示威活动，可能升级为暴力事件，美国公民避开受影响区域",
+      "sum": "综合外媒报道，美国国务院领事事务局当地时间28日发布安全提醒，称墨西哥、瑞士、西班牙、法国、智利和冰岛的美国外交机构附近可能举行示威活动，建议美国公民提高警惕，避开受影响区域",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756392.shtml",
       "source": "中新网国际",
-      "tag": "cn"
-    },
-    {
-      "title": "我国建立新药首发价格形成机制 让创新药更快惠及百姓",
-      "sum": "央视网消息(新闻联播)：国家医保局近日发布通知，建立新药首发价格形成机制，在价格政策、挂网服务上向高质量创新药品倾斜",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755694.shtml",
-      "source": "中新网财经",
       "tag": "cn"
     },
     {
@@ -215,30 +180,44 @@
       "tag": "cn"
     },
     {
-      "title": "凝聚多边共识，携手应对全球性挑战",
-      "sum": "(国际论坛)",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755789.shtml",
+      "title": "教育部、财政部部署进一步推进义务教育薄弱环节改善与能力提升工作",
+      "sum": "据教育部网站消息，近日，教育部、财政部印发《关于进一步推进义务教育薄弱环节改善与能力提升工作的意见》(以下简称《意见》)，推动各地进一步加强义务教育学校标准化建设，持续巩固提升办学",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-28/10755972.shtml",
+      "source": "中新网教育",
+      "tag": "cn"
+    },
+    {
+      "title": "摩尔线程 MUSA 6 全栈软硬件一体化解决方案发布，国内首发支持 Windows 和 WSL",
+      "sum": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程 MUSA 6 全栈软硬件一体化解决方案正式发布。 IT之",
+      "url": "https://www.ithome.com/1/048/967.htm",
+      "source": "IT之家",
+      "tag": "cn"
+    },
+    {
+      "title": "鸠山由纪夫怒批高市早苗：唯美是从！",
+      "sum": "据日本富士电视台(FNN)等日本媒体报道，日本首相高市早苗28日就美国对古巴采取军事行动一事表态时，回避对美方行动作出明确评价，引发日本前首相鸠山由纪夫批评",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756490.shtml",
       "source": "中新网",
       "tag": "intl"
     },
     {
-      "title": "中东部气温回升昼夜温差加大 新疆西藏等地警惕较强降雪",
-      "sum": "中国天气网讯 今明天(12月28日至29日)，我国中东部大部地区以晴为主，气温逐步回升，仅在新疆、西藏等部分地区有较强降雪。受静稳天气影响，华北、黄淮等地能见度转差。低能见度、道路",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755743.shtml",
+      "title": "中东部将先回暖后迎寒潮 明天南北方多地迎雨雪天气",
+      "sum": "中国天气网讯 今明两天(12月29日至30日)，中东部气温将持续回升，但后天起寒潮来袭，大部地区将迎来显著降温。此外，今天中东部降水仍然稀少，但西藏、新疆等地有明显降雪；明天新疆、",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756364.shtml",
       "source": "中新网社会",
       "tag": "intl"
     },
     {
-      "title": "化学教授萨伊契奇宣布赢得塞尔维亚总统选举，武契奇祝贺",
-      "sum": "，武契奇祝贺｜国际早察",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755750.shtml",
+      "title": "超半数美国人反对军事打击古巴，民众在白宫外举行抗议集会",
+      "sum": "综合外媒报道，当地时间12月28日晚间，在美国对古巴发动军事打击后，抗议者聚集在美国白宫外的拉斐特公园，举行集会抗议美国对古巴动武",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756427.shtml",
       "source": "中新网国际",
       "tag": "intl"
     },
     {
-      "title": "陕西省滑雪大会铜川照金启幕 冰雪赛事助推文体旅商融合",
-      "sum": "“全民健身 运动三秦”陕西省第十三届滑雪大会26日在铜川照金国际滑雪场启幕，千余名滑雪爱好者齐聚此间，共享冰雪运动盛宴",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755487.shtml",
+      "title": "雷挺婕获得2026女子快棋世界冠军",
+      "sum": "当地时间12月28日，2026国际棋联快棋和超快棋世锦赛在土耳其继续进行",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-29/10756363.shtml",
       "source": "中新网体育",
       "tag": "intl"
     },
@@ -250,143 +229,143 @@
       "tag": "intl"
     },
     {
-      "title": "中国拟修法完善教师待遇保障 强化权益保障",
-      "sum": "教师法修订草案28日提请十四届全国人大常委会第二十六次会议审议。草案进一步完善教师待遇保障、强化权益保障，明确公办中小学、幼儿园教师工资等所需相关经费按照财政事权和支出责任划分原则",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755798.shtml",
+      "title": "雪山脚下，同住一个“家”",
+      "sum": "12月8日清晨，香格里拉室外5摄氏度，寒风挟着碎雪。记者跟随校方推开迪庆藏族自治州民族中学一间学生宿舍的门，暖意扑面：暖气片正烫，拧开水龙头，热水须臾而出。室外与室内的冷暖，是这所",
+      "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756474.shtml",
       "source": "中新网",
       "tag": "edu"
     },
     {
-      "title": "长春大冬会滑雪登山测试赛开赛 为正赛保障积累经验",
-      "sum": "2026年全国滑雪登山交流赛暨长春2027第33届世界大学生冬季运动会(下称“长春大冬会”)滑雪登山测试赛，26日在吉林市开赛。来自全国7支代表队的近百名运动员角逐四个小项",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755287.shtml",
+      "title": "中餐非遗保护传承高层论坛在扬州举行 聚焦“传承、育人与产业”",
+      "sum": "12月29日，由扬州大学主办的“中餐非遗时代的文化传承、人才培养与产业发展”高层论坛在江苏扬州举行。扬州市委常委、宣传部部长蔡颖蔚在开幕式上表示，中餐非物质文化遗产保护传承，扬州有",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756453.shtml",
+      "source": "中新网社会",
+      "tag": "edu"
+    },
+    {
+      "title": "2026海南“村VA”东南亚邀请赛收官 印度尼西亚队夺冠",
+      "sum": "2026海南“村VA”东南亚邀请赛27日晚在文昌排球馆收官。当日23时49分，随着最后一球落地，印度尼西亚队以3:1战胜海南师范大学队，夺得冠军",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-28/10755887.shtml",
       "source": "中新网体育",
       "tag": "edu"
     },
     {
-      "title": "“和光同尘——卢江枫绘画作品展”在京开幕",
-      "sum": "由清华大学美术学院绘画系主办的“和光同尘——卢江枫绘画作品展”日前在北京798一九空间开幕。展览展出清华大学美术学院博士研究生卢江枫创作的42幅绘画作品，被认为呈现出其围绕中西文化",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755616.shtml",
+      "title": "勾勒海洋图景与历史记忆 “潮声——徐义绘画作品展”启幕",
+      "sum": "28日，“潮声——徐义绘画作品展”在北京宋庄美术馆开幕。展览由清华大学美术学院绘画系与宋庄美术馆联合主办，集中呈现了艺术家徐义50幅综合材料及影像等作品",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-28/10756071.shtml",
       "source": "中新网文化",
       "tag": "edu"
     },
     {
-      "title": "中新网评学生吃馒头被停学：学校管理不能只向学生问责",
-      "sum": "学生在课堂上吃馒头，竟被班主任开出停学一个月的告知单。近日，四川资阳市雁江区教育和体育局发布通报，认定学校停学一个月的处理措施，不符合教育部《中小学教育惩戒规则(试行)》相关规定，",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754827.shtml",
+      "title": "我国拟修法保障高素质专业化教师队伍建设",
+      "sum": "12月28日，教师法修订草案提请十四届全国人大常委会第二十六次会议初次审议。修改教师法有助于以法治力量推动培养造就高素质专业化教师队伍，对推进教育公平与质量提升、筑牢教育强国建设根",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-28/10755804.shtml",
       "source": "中新网教育",
       "tag": "edu"
     },
     {
-      "title": "全国中医药专家齐聚青海 为高原医学研究建言献策",
-      "sum": "27日，“高原中医·津青共铸”天津中医药大学第一附属医院青海医院开诊学术论坛在青海省西宁市举办",
-      "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755557.shtml",
-      "source": "中新网健康",
-      "tag": "edu"
+      "title": "俄罗斯要建伯力审判博物馆，日军细菌战罪行不容抵赖",
+      "sum": "零时差 | 俄罗斯要建伯力审判博物馆，日军细菌战罪行不容抵赖",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756404.shtml",
+      "source": "中新网",
+      "tag": "cul"
     },
     {
-      "title": "聚焦中国特色城市发展道路等，与会专家共探新思路",
-      "sum": "“学习贯彻党的二十届五中全会精神研讨会暨《千年丝绸之路 二十六座城》新书座谈会”26日在京举办。本次会议聚焦中国特色城市发展道路与现代化人民城市建设、城市文化传承保护与活化利用、城",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755699.shtml",
+      "title": "广东·翁源兰花促销大会：兰韵迎新促产销",
+      "sum": "海内外兰友、采购客商、行业专家28日齐聚广东韶关，在2026广东·翁源兰花促销大会上，赏精品兰、看新品首发、谈产销合作，一场集展示展销、商贸对接、文化体验于一体的兰花盛会如约而至",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756455.shtml",
       "source": "中新网社会",
       "tag": "cul"
     },
     {
-      "title": "超万名跑者竞逐惠州马拉松 以奔跑对话东坡文脉",
-      "sum": "2026TCL惠州马拉松27日在惠州体育馆鸣枪起跑，本届赛事由惠州市人民政府主办，赛事将东坡文化、城市风貌与全民健身深度融合，16000名跑者以脚步丈量山海惠州，以奔跑对话东坡文脉",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755656.shtml",
+      "title": "戴高乐将军乡间故居被法国列为历史古迹",
+      "sum": "据法国媒体报道，法国文化部长佩加尔当地时间27日宣布，位于法国上马恩省科隆贝双教堂村的戴高乐将军乡间故居“拉布瓦瑟里庄园”已被列为历史古迹。这项认定已获得戴高乐家属的同意，保护范围",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756388.shtml",
+      "source": "中新网国际",
+      "tag": "cul"
+    },
+    {
+      "title": "CBA常规赛：山西队主场31分大胜福建队",
+      "sum": "12月28日，在山西太原进行的2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第19轮比赛中，山西汾酒队主场以99比68战胜福建晋江文旅队，收获三连胜，战绩升至14胜5负",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-29/10756382.shtml",
       "source": "中新网体育",
       "tag": "cul"
     },
     {
-      "title": "专家：彩调传承需以人为本 用乡土韵味续新声",
-      "sum": "12月27日，纪念广西戏剧院彩调剧团建团70周年老艺术家座谈会在南宁召开，彩调艺术家和业界人士齐聚一堂，围绕演员塑造、经典复排、剧团建设等议题，为广西彩调剧种传承发展献策",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755677.shtml",
+      "title": "“百戏迎春”贺岁演出季在北京启幕 南北好戏将轮番登场",
+      "sum": "“百戏迎春”贺岁演出季27日在位于北京丰台的全国地方戏演出中心启幕。本次演出季将持续至2027年2月21日，历时近两个月，为市民开启辞旧迎新、贺岁纳福的双节文化体验",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-29/10756378.shtml",
       "source": "中新网文化",
       "tag": "cul"
     },
     {
-      "title": "藏医药文化论坛在青海举行 数智赋能古籍文献活化利用",
-      "sum": "“藏医药古籍文献现存5000余种，长期以来保存分散、检索不便，文献知识间的关联难以有效呈现。对此，我们精选1100种藏医药经典古籍文献，搭建专题知识库，推动藏医药古籍从‘保存对象’",
-      "url": "https://www.chinanews.com.cn/jk/2026/12-26/10755375.shtml",
-      "source": "中新网健康",
-      "tag": "cul"
+      "title": "2026赛季中国足球女子职业联赛颁奖典礼在沈阳举行",
+      "sum": "2026赛季中国足球女子职业联赛颁奖典礼28日晚在沈阳举行。现场颁发女超、女甲两级联赛年度个人与集体奖项",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-29/10756449.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
     },
     {
-      "title": "漫威《复仇者联盟 5》上映 12 天票房破 10 亿，中国影史第 138 部",
-      "sum": "据猫眼专业版数据，电影《复仇者联盟 5》上映 12 天，总票房破 10 亿。值得一提的是，这也是中国影史第 138 部 10 亿电影。 IT之家注意到，《复仇者联盟 5》已于 12",
-      "url": "https://www.ithome.com/1/048/239.htm",
-      "source": "IT之家",
-      "tag": "cul"
+      "title": "2026年第九届粤港杯男子篮球赛首回合 广东队先下一城",
+      "sum": "记者28日从赛事组委会获悉，2026年第九届粤港杯男子篮球赛首回合近日在湛江市体育中心进行，广东队以93:83战胜香港队，在主场先下一城",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-28/10756259.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
     },
     {
-      "title": "中国冰雪旅游三号线七台河首推仪式举行",
-      "sum": "27日，黑龙江省七台河市第九届“冠军传奇·冰雪嘉年华”、第二届“冰超”联赛启动暨中国冰雪旅游三号线七台河首推仪式在湖滨广场举行。鸡西、七台河、双鸭山、鹤岗四市联合发布“鸡七双鹤”冰",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755763.shtml",
+      "title": "萨米·盖尔范德担任广州龙狮篮球俱乐部主教练",
+      "sum": "据“广州龙狮篮球俱乐部”公众号28日消息，经双方协商并达成一致，德隆·帕金斯(Doron Perkins)离队，不再担任广州龙狮队主教练职务",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-28/10756171.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "黑龙江跳绳小将全国锦标赛揽“两金”",
+      "sum": "黑龙江省跳绳运动协会28日发布消息，2026年全国跳绳锦标赛28日在浙江上虞收官。黑龙江省最终收获两枚金牌、一枚银牌和两枚铜牌",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-28/10755959.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "2026年中国台球俱乐部职业联赛总决赛成都收官 上海久狮加冕总冠军",
+      "sum": "2026年中国台球俱乐部职业联赛(CBL)总决赛27日在成都落下帷幕。上海久狮俱乐部提前一个比赛日锁定联赛总冠军，上饶灵山星牌获得亚军，莫干山康溪夺得季军",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-28/10755844.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "注意防风保暖 元旦假期天气情况最新预报",
+      "sum": "转眼间，2026年已经进入倒计时，跨年和元旦假期的天气如何？一起了解",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756481.shtml",
       "source": "中新网",
-      "tag": "sport"
+      "tag": "life"
     },
     {
-      "title": "喀麦隆首都发生踩踏事件致21死31伤",
-      "sum": "喀麦隆总理府当地时间27日发布通报说，26日晚，该国首都雅温得一座体育场在一场演唱会开始前发生踩踏事件，造成21人死亡、31人受伤",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755712.shtml",
-      "source": "中新网国际",
-      "tag": "sport"
-    },
-    {
-      "title": "CBA一周综述：北京、浙江连胜 上海遇挑战",
-      "sum": "2026-2027赛季中国男子篮球职业联赛(CBA)本周展开了第16轮至第19轮的较量。北京队继续领跑积分榜，并刷新队史多项纪录；浙江队豪取11连胜，升至积分榜次席；卫冕冠军上海队",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-28/10755721.shtml",
-      "source": "中新网体育",
-      "tag": "sport"
-    },
-    {
-      "title": "全国万名跑者竞速河源",
-      "sum": "2026河源万绿湖马拉松(简称“河马”)27日在河源鸣枪开跑，吸引全国各地万名跑者在新丰江、东江两岸“向着诗和远方奔跑”",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755696.shtml",
-      "source": "中新网体育",
-      "tag": "sport"
-    },
-    {
-      "title": "“羊”帆起航 全国新年登高健身大会湖南主会场活动举行",
-      "sum": "12月27日，“中国体育彩票”2027全国新年登高健身大会(湖南省主会场)在张家界桑植县举行，1500余名户外运动爱好者相聚贺龙元帅故里，登高望远、喜迎新年",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755653.shtml",
-      "source": "中新网体育",
-      "tag": "sport"
-    },
-    {
-      "title": "京沪高铁首次开行一站直达列车",
-      "sum": "新华社权威快报 | 京沪高铁首次开行一站直达列车",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755757.shtml",
+      "title": "嵩山上的“气象哨兵”",
+      "sum": "中新网郑州12月29日电 题：嵩山上的“气象哨兵”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756450.shtml",
       "source": "中新网社会",
       "tag": "life"
     },
     {
-      "title": "巴西南部一养老院火灾致14人死亡",
-      "sum": "巴西圣卡塔琳娜州消防部门26日通报，该州贝卢港市一家养老院发生的火灾已造成14人死亡，另有7人被送医救治",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755429.shtml",
+      "title": "泰国新年假期旅游收入预计超200亿泰铢",
+      "sum": "泰国国家旅游局28日通报，将在曼谷举办跨年庆典活动，结合灯光、无人机及烟花表演，吸引市民和外国游客参与。该局预计，2027年新年假期期间，泰国旅游业收入将达到204.4亿泰铢，同比",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756336.shtml",
       "source": "中新网国际",
       "tag": "life"
     },
     {
-      "title": "事关医保、税费、汽车 这些新规1月1日起实施",
-      "sum": "2027年1月1日起",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755728.shtml",
+      "title": "我国冬季旅游市场南北两旺",
+      "sum": "央视网消息(新闻联播)：我国南北纬度跨度大，气候类型丰富。这个冬天，北上追雪、南下避寒的游客，让今年冬季旅游市场呈现“南北两旺、双向奔赴”的特征",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756327.shtml",
       "source": "中新网财经",
       "tag": "life"
     },
     {
-      "title": "居家可治 阿尔茨海默病治疗有新突破",
-      "sum": "阿尔茨海默病进展隐匿，目前无法治愈或逆转病程。近日，一种治疗早期阿尔茨海默病的皮下注射药物开出全国首张处方，为早期患者带来更便捷的治疗新选择",
-      "url": "https://www.chinanews.com.cn/jk/2026/12-28/10755745.shtml",
+      "title": "这3个“睡大觉”误区，小心让你越睡越累",
+      "sum": "“黄金睡眠时长”真不是8小时",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-29/10756458.shtml",
       "source": "中新网健康",
-      "tag": "life"
-    },
-    {
-      "title": "两万余人居住的保护区，如何成为候鸟天堂",
-      "sum": "",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755748.shtml",
-      "source": "中新网社会",
       "tag": "life"
     }
   ]
