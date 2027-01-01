@@ -1,0 +1,337 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T11:02:58+08:00",
+  "generator": "github-actions-rss",
+  "perTag": 5,
+  "news": [
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "sum": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google",
+      "tag": "ai"
+    },
+    {
+      "title": "Animating worlds",
+      "sum": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "tag": "ai"
+    },
+    {
+      "title": "微软：MoGe-4D 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-27 · depth-estimation · 119 下载",
+      "url": "https://hf-mirror.com/models/microsoft/MoGe-4D",
+      "source": "微软",
+      "tag": "ai"
+    },
+    {
+      "title": "智源：Innata-0-WAM-RoboCasa365-FP8-RTN 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-23 · robotics · 129 下载",
+      "url": "https://hf-mirror.com/models/BAAI/Innata-0-WAM-RoboCasa365-FP8-RTN",
+      "source": "智源",
+      "tag": "ai"
+    },
+    {
+      "title": "腾讯：Joi-C1-Avatar 发布新模型（开源权重）",
+      "sum": "发布于 2026-12-22 · image-to-video · 0 下载",
+      "url": "https://hf-mirror.com/models/tencent/Joi-C1-Avatar",
+      "source": "腾讯",
+      "tag": "ai"
+    },
+    {
+      "title": "In Search of Lost Consistency in Dataset Distillation",
+      "sum": "Dataset distillation can reduce training costs but only partially replaces full datasets, while distilled data rank hyperparameters more reliably than",
+      "url": "https://hf-mirror.com/papers/2612.43762",
+      "source": "arXiv · 2612.43762",
+      "tag": "ai"
+    },
+    {
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "sum": "UniPR expresses omni-modal content as a shared executable program with declarative and realization layers, enabling training-free understanding and ge",
+      "url": "https://hf-mirror.com/papers/2612.48314",
+      "source": "arXiv · 2612.48314",
+      "tag": "ai"
+    },
+    {
+      "title": "这一年，中国的航天答卷",
+      "sum": "帧藏2026｜这一年，中国的航天答卷",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758349.shtml",
+      "source": "中新网",
+      "tag": "tech"
+    },
+    {
+      "title": "国际媒体热议习近平主席新年贺词：传递中华文化“光彩熠熠”的魅力",
+      "sum": "新年前夕，中国国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。多家国际媒体高度关注，报道聚焦中国2026年多领域发展成就，指出中华文化正“光彩熠熠”",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758284.shtml",
+      "source": "中新网国际",
+      "tag": "tech"
+    },
+    {
+      "title": "从秀场到工厂 山东机器人加速“打卡上班”",
+      "sum": "在泰山不规则石阶上，足式机器人挑战陡峭台阶，模拟泰山挑山工负重转运物资，在真实山地环境中检验运动控制、环境感知和负载能力；在钢厂高炉、港口码头、高铁工地、电力巡检现场，一批机器人正",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758228.shtml",
+      "source": "中新网财经",
+      "tag": "tech"
+    },
+    {
+      "title": "专家：中医药科学化要用数据说话",
+      "sum": "“中医药科学化要用数据说话。” 中国医药企业管理协会名誉会长于明德近日在《中华医药发展史》书稿研讨会上表示，把中医药的故事讲好、讲清楚、说明白，有助于中医药走进现代医学",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-31/10757660.shtml",
+      "source": "中新网健康",
+      "tag": "tech"
+    },
+    {
+      "title": "理想汽车 2026 年 12 月交付 41,553 辆、全年 409,264 辆，L6 获 2026 年度增程车型销冠",
+      "sum": "2027 年 1 月 1 日，理想汽车公布 2026 年 12 月交付数据。当月，理想汽车交付新车 41,553 辆。截至 2026 年 12 月 31 日，理想汽车历史累计交付量",
+      "url": "https://www.ithome.com/1/050/708.htm",
+      "source": "IT之家",
+      "tag": "tech"
+    },
+    {
+      "title": "《厦门经济特区民营经济促进条例》施行 鼓励深化对台合作",
+      "sum": "厦门2027年1月1日起施行《厦门经济特区民营经济促进条例》(以下简称“条例”)。条例鼓励民营经济组织与台湾地区高等院校、科研机构、企业在先进制造、精致农业、跨境电商、闽南文创等领",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758362.shtml",
+      "source": "中新网",
+      "tag": "fin"
+    },
+    {
+      "title": "“暖冰热雪 嗨游辽宁——相约十五冬”2026—2027冬游辽宁消费季在沈阳启幕",
+      "sum": "“暖冰热雪 嗨游辽宁——相约十五冬”2026—2027冬游辽宁消费季主场活动暨沈阳冰雪梦工场开幕仪式，2026年12月31日晚在沈阳棋盘山举行",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758256.shtml",
+      "source": "中新网社会",
+      "tag": "fin"
+    },
+    {
+      "title": "美国30年期贷款利率升至7.25% 创6周来最高值",
+      "sum": "美国住房金融机构房地美(Freddie Mac)当地时间12月31日公布数据显示，美国30年期固定抵押贷款平均利率升至7.25%，是自11月19日以来的最高值。该数据已经连续15周",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml",
+      "source": "中新网国际",
+      "tag": "fin"
+    },
+    {
+      "title": "轻体育带动“顺便消费”",
+      "sum": "当FISE上海站选手们在上海徐汇西岸梦中心坡道上飞舞时，这里没有检票口、没有围挡；它们与上海宝山校园里翻飞的彩绳、上海静安大宁公园罗马广场上的三人篮球，共同指向一个赛道——轻体育正",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758303.shtml",
+      "source": "中新网财经",
+      "tag": "fin"
+    },
+    {
+      "title": "小鹏汇天：网传“大规模裁员”说法不属实",
+      "sum": "针对网传裁员消息，小鹏汇天方面向每日经济新闻回应称，目前公司基于研发和适航进程进行跨平台、跨产品线的内部资源优化配置，并优先在公司内部进行人才流动， 网传“大规模裁员”说法不属实 ",
+      "url": "https://www.ithome.com/1/050/666.htm",
+      "source": "IT之家",
+      "tag": "fin"
+    },
+    {
+      "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
+      "sum": "新华社快讯：习近平向瑞士新任联邦主席卡西斯致贺电",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758364.shtml",
+      "source": "中新网",
+      "tag": "cn"
+    },
+    {
+      "title": "广州铁路警方多措并举护航元旦旅客平安出行",
+      "sum": "2027年元旦期间，铁路迎来客流高峰。广州铁路警方紧盯元旦假期客流特点，坚持提前谋划、靠前部署，统筹站车防控、线路巡护、隐患排查、便民服务等各项举措，织密立体化治安防控网，全力保障",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758308.shtml",
+      "source": "中新网社会",
+      "tag": "cn"
+    },
+    {
+      "title": "德总理默茨呼吁民众以信心和耐心迎接2027年",
+      "sum": "德国总理默茨12月31日晚发表新年致辞表示，当前世界形势充满挑战，德国国内情况也尚未达到人们所期望的状态。他呼吁民众保持信心，并对政府多一些耐心和信任",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758289.shtml",
+      "source": "中新网国际",
+      "tag": "cn"
+    },
+    {
+      "title": "广州南沙：以规则衔接探路粤港澳制度融合",
+      "sum": "广州粤港澳大湾区研究院研究员朱元冰2026年12月31日接受中新社记者专访时表示，此次中国国务院办公厅发函同意南沙相关的重大规划，进一步凸显南沙独特战略定位，为深化粤港澳协同合作指",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758181.shtml",
+      "source": "中新网财经",
+      "tag": "cn"
+    },
+    {
+      "title": "宁夏发布“十五五”体育发展规划 到2030年人均体育场地面积达4平方米",
+      "sum": "12月31日，记者从“开局起步‘十五五’建设美丽新宁夏”自治区级专项规划解读系列新闻发布会(第十场)获悉，《宁夏体育事业发展“十五五”规划》正式对外发布，为未来一段时期全区体育事业",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758176.shtml",
+      "source": "中新网体育",
+      "tag": "cn"
+    },
+    {
+      "title": "外籍创业者逐梦海南自贸港",
+      "sum": "随着海南自由贸易港建设不断推进，制度型开放红利持续释放，国际化营商环境不断优化，这片热带岛屿成为吸引全球创业者的热土。来自不同国家的人扎根于此，书写属于自己的逐梦故事",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758323.shtml",
+      "source": "中新网",
+      "tag": "intl"
+    },
+    {
+      "title": "70万个气球、33声钟响、1360公斤心愿彩纸……全球相继迎接2027年",
+      "sum": "2027年已在世界各地次第启幕，有人在漫天烟花中迎来零点的钟声，有人在诚挚的期许中告别旧年……",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758304.shtml",
+      "source": "中新网国际",
+      "tag": "intl"
+    },
+    {
+      "title": "国产商用飞机C909和C919载客超5000万人次",
+      "sum": "2026年，我国国产商用飞机迎来多个重要里程碑。大飞机C919累计承运旅客突破千万人次，首次执飞国际商业航线。支线客机C909迎来商业运营十周年，已成为我国支线航空运输市场的主力机",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758273.shtml",
+      "source": "中新网财经",
+      "tag": "intl"
+    },
+    {
+      "title": "雷挺婕获得2026女子快棋世界冠军",
+      "sum": "当地时间12月28日，2026国际棋联快棋和超快棋世锦赛在土耳其继续进行",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-29/10756363.shtml",
+      "source": "中新网体育",
+      "tag": "intl"
+    },
+    {
+      "title": "2026 年全年及 12 月汽车销量 / 交付汇总：理想超 40 万辆（实时更新）",
+      "sum": "2027 开年首日，各家汽车品牌也陆续交出了上个月和过去一年的成绩单。IT之家为大家实时更新和汇总如下。 零跑汽车： 超额达成年度百万目标，全球交付 1,003,337 辆，同比增",
+      "url": "https://www.ithome.com/1/050/695.htm",
+      "source": "IT之家",
+      "tag": "intl"
+    },
+    {
+      "title": "当学位开始“潮汐” 浙江探路均衡教育动态解法",
+      "sum": "题：当学位开始“潮汐” 浙江探路均衡教育动态解法",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758248.shtml",
+      "source": "中新网社会",
+      "tag": "edu"
+    },
+    {
+      "title": "“友谊之桥·岁和中柬”2027新年联欢晚会在金边举行",
+      "sum": "当地时间12月30日，“友谊之桥·岁和中柬”2027新年联欢晚会在柬埔寨国立理工学院举行。来自中柬两国文化教育界、民间机构代表，以及青年志愿者和当地学校师生等欢聚一堂，用丰富多彩的",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757920.shtml",
+      "source": "中新网国际",
+      "tag": "edu"
+    },
+    {
+      "title": "长春大冬会火炬传递1月1日启动 双城同步接力",
+      "sum": "长春2027第33届世界大学生冬季运动会(下称“长春大冬会”)采用长春市、吉林市双赛区办赛模式，本次火炬传递也以此为基础进行了创新优化：通过分段运行、隔点推进的实施方式，实现两地同",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-30/10757324.shtml",
+      "source": "中新网体育",
+      "tag": "edu"
+    },
+    {
+      "title": "《张岂之集》出版项目正式启动",
+      "sum": "记者31日从陕西师范大学出版总社获悉，陕西师范大学出版总社与西北大学中国思想文化研究所联合举办的《张岂之集》(15卷)项目启动会近日在西安举行",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758035.shtml",
+      "source": "中新网文化",
+      "tag": "edu"
+    },
+    {
+      "title": "郑庆华任北京理工大学党委书记",
+      "sum": "据“北京理工大学”微信公众号消息，日前，中央批准：郑庆华同志任北京理工大学党委书记，不再担任同济大学党委书记职务。12月31日，北京理工大学召开教师干部会议。受中央组织部领导同志委",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-31/10757760.shtml",
+      "source": "中新网教育",
+      "tag": "edu"
+    },
+    {
+      "title": "山东国风演艺“添彩”跨年夜 游客“入戏”启新岁",
+      "sum": "“2026年，我演了300多场《趵突夜画》。跨年夜，我想借这台演出把济南名士的才情风骨、泉城的文化温度传递给观众。”2026年12月31日晚，“云雾润蒸”的趵突泉畔，演员靳沁颖身着",
+      "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758360.shtml",
+      "source": "中新网",
+      "tag": "cul"
+    },
+    {
+      "title": "博物馆也这么“卷”！72个跨年特展抢客，快来长三角享受文化盛宴",
+      "sum": "上海博物馆“大音希声：八大山人诞辰四百周年书画艺术大展”爆了！开展三天，展览日均参观者超过1.5万人次",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758292.shtml",
+      "source": "中新网社会",
+      "tag": "cul"
+    },
+    {
+      "title": "驼铃响彻阴山脚下 “中国戈壁红驼之乡”迎跨年盛会",
+      "sum": "31日，内蒙古自治区巴彦淖尔市乌拉特后旗第十届骆驼文化冬季那达慕开幕。作为“中国戈壁红驼之乡”，当地以红驼文化为载体，融合民俗展演、传统赛事、市集展销，在跨年之际为游客献上一场独具",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758099.shtml",
+      "source": "中新网体育",
+      "tag": "cul"
+    },
+    {
+      "title": "回眸2026 中国人的文化生活蒸蒸日上",
+      "sum": "2026年，中国人的生活里充盈着文化之美，烟火日常里有诗，也有远方。从文博场馆到影院剧院，从家门口的文化馆到旅途中的目的地，这一年，中国人的文化生活正从观看走向深度参与、亲身体验。",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758276.shtml",
+      "source": "中新网文化",
+      "tag": "cul"
+    },
+    {
+      "title": "2027北京新年倒计时活动举办 钟鼓齐鸣上演“时间接力”",
+      "sum": "2026年12月31日晚，2027北京新年倒计时活动在大钟寺古钟博物馆、八达岭长城双会场举办。活动以“钟鼓齐鸣、京彩启程”为主题，大钟寺古钟博物馆内一声钟响，八达岭长城下八声鼓应，",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758325.shtml",
+      "source": "中新网",
+      "tag": "cul"
+    },
+    {
+      "title": "中国男足公布2027年第一期集训名单",
+      "sum": "中国足球协会12月31日公布了中国男足国家队2027年第一期集训名单，共有28名球员入选。在U17世界杯上表现出色的年轻前锋赵松源在列，王钰栋、韦世豪缺席",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758123.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "周秦故里迎新年 陕西宝鸡万人联动健步行",
+      "sum": "“周秦故里 活力新城”2027宝鸡全民健身大联动主会场健步行活动31日在宝鸡市行政中心南广场启幕，2100余名市民沿着渭河健身长廊迈步前行，以健身运动的形式辞旧迎新",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758112.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "四省区八城雪地争锋 东北地区雪地足球赛在沈阳稻梦小镇开赛",
+      "sum": "雪地赛场内，球鞋踩雪咯吱作响，队员急停变向时雪花四溅，有人脚底打滑随即起身再抢，场边呐喊声此起彼伏。2026年12月31日下午，2026—2027东北地区雪地足球赛暨辽宁省沈阳市第",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758098.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "述评：从亚运赛场到街头巷尾，浙江体育书写双向生长",
+      "sum": "在爱知·名古屋亚运会的泳池边，浙江健儿触壁冲线，协力刷新境外亚运参赛战绩；在黄龙体育中心看台上，4万余名观众在绿茵场旁加油呐喊；傍晚的县城体育馆里，普通人换下工装，披上家乡球衣踏上",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758078.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "宁夏“十五五”夯实青训根基 推行“168”模式布局百个训练点",
+      "sum": "12月31日，记者从宁夏回族自治区体育局获悉，“十五五”期间，宁夏将从完善培养体系、深化体教融合、搭建赛事平台、强化基础保障四方面发力，健全青少年体育后备人才培育链条，为竞技体育长",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758039.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "北京白塔寺上演民族音乐会 民众在经典旋律中辞旧迎新",
+      "sum": "由北京市白塔寺管理处主办的“樂在妙应”迎新年民族音乐会12月31日晚在妙应寺白塔下奏响。观众在汉族、蒙古族、藏族等民族音乐的雅韵中，奔赴一场传统与现代交织的跨年之约",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758309.shtml",
+      "source": "中新网社会",
+      "tag": "life"
+    },
+    {
+      "title": "5个健康提醒转给家人 出现这些症状需警惕",
+      "sum": "冬春季是流感等急性呼吸道传染病、诺如病毒胃肠炎、食源性疾病、一氧化碳中毒及低温相关健康风险的高发期。以下从五方面提示主要表现和防护建议",
+      "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758293.shtml",
+      "source": "中新网健康",
+      "tag": "life"
+    },
+    {
+      "title": "上海约谈滴滴、享道、T3、曹操、高德等 10 家重点网约车及聚合平台，规范计价、加价、抽成与费用公示",
+      "sum": "今日上午，上海市交通委会同市公安局、市市场监管局约谈滴滴、享道、T3、曹操、高德等 10 家重点网约车与聚合平台。 上海市交通委要求各平台以提升市民出行体验为目标，压实主体责任。会",
+      "url": "https://www.ithome.com/1/050/667.htm",
+      "source": "IT之家",
+      "tag": "life"
+    },
+    {
+      "title": "送单路上突发车辆故障，谁来为骑手提供稳定应急救援？",
+      "sum": "既要处理待送订单，也要寻找维修渠道",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758299.shtml",
+      "source": "中新网社会",
+      "tag": "life"
+    },
+    {
+      "title": "聚焦“数智孪生·人机共生” 专家学者建言医防融合全程管理",
+      "sum": "“梳理生命历程，我们追求的是更长的健康寿命，更少的失能痛苦，实现有质量、有尊严的老年生活。”四川省人民医院主任医师刘玉萍近日在一场会议上表示",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-31/10758247.shtml",
+      "source": "中新网健康",
+      "tag": "life"
+    }
+  ]
+}
