@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T11:02:58+08:00",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T10:50:23+08:00",
   "generator": "github-actions-rss",
   "perTag": 5,
   "news": [
@@ -12,22 +12,15 @@
       "tag": "ai"
     },
     {
-      "title": "Animating worlds",
-      "sum": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "url": "https://openai.com/index/animating-worlds",
-      "source": "OpenAI",
-      "tag": "ai"
-    },
-    {
       "title": "微软：MoGe-4D 发布新模型（开源权重）",
-      "sum": "发布于 2026-12-27 · depth-estimation · 119 下载",
+      "sum": "发布于 2026-12-27 · depth-estimation · 908 下载",
       "url": "https://hf-mirror.com/models/microsoft/MoGe-4D",
       "source": "微软",
       "tag": "ai"
     },
     {
       "title": "智源：Innata-0-WAM-RoboCasa365-FP8-RTN 发布新模型（开源权重）",
-      "sum": "发布于 2026-12-23 · robotics · 129 下载",
+      "sum": "发布于 2026-12-23 · robotics · 133 下载",
       "url": "https://hf-mirror.com/models/BAAI/Innata-0-WAM-RoboCasa365-FP8-RTN",
       "source": "智源",
       "tag": "ai"
@@ -40,38 +33,101 @@
       "tag": "ai"
     },
     {
-      "title": "In Search of Lost Consistency in Dataset Distillation",
-      "sum": "Dataset distillation can reduce training costs but only partially replaces full datasets, while distilled data rank hyperparameters more reliably than",
-      "url": "https://hf-mirror.com/papers/2612.43762",
-      "source": "arXiv · 2612.43762",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "sum": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions ",
+      "url": "https://arxiv.org/abs/2612.51184v1",
+      "source": "arXiv · 2612.51184v1",
       "tag": "ai"
     },
     {
-      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
-      "sum": "UniPR expresses omni-modal content as a shared executable program with declarative and realization layers, enabling training-free understanding and ge",
-      "url": "https://hf-mirror.com/papers/2612.48314",
-      "source": "arXiv · 2612.48314",
+      "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+      "sum": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurfa",
+      "url": "https://arxiv.org/abs/2612.51164v1",
+      "source": "arXiv · 2612.51164v1",
       "tag": "ai"
     },
     {
-      "title": "这一年，中国的航天答卷",
-      "sum": "帧藏2026｜这一年，中国的航天答卷",
-      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758349.shtml",
+      "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+      "sum": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when n",
+      "url": "https://arxiv.org/abs/2612.51148v1",
+      "source": "arXiv · 2612.51148v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learnin",
+      "sum": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete",
+      "url": "https://arxiv.org/abs/2612.51130v1",
+      "source": "arXiv · 2612.51130v1",
+      "tag": "ai"
+    },
+    {
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Mod",
+      "sum": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a com",
+      "url": "https://arxiv.org/abs/2612.51122v1",
+      "source": "arXiv · 2612.51122v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficie",
+      "sum": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such",
+      "url": "https://arxiv.org/abs/2612.51117v1",
+      "source": "arXiv · 2612.51117v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Modeling Longitudinal Patient States with an EHR World Model",
+      "sum": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic hea",
+      "url": "https://arxiv.org/abs/2612.51114v1",
+      "source": "arXiv · 2612.51114v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict",
+      "sum": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed ",
+      "url": "https://arxiv.org/abs/2612.51113v1",
+      "source": "arXiv · 2612.51113v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Cor",
+      "sum": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a sto",
+      "url": "https://arxiv.org/abs/2612.51103v1",
+      "source": "arXiv · 2612.51103v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing",
+      "sum": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via lon",
+      "url": "https://arxiv.org/abs/2612.51096v1",
+      "source": "arXiv · 2612.51096v1",
+      "tag": "ai"
+    },
+    {
+      "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot C",
+      "sum": "Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks",
+      "url": "https://arxiv.org/abs/2612.51095v1",
+      "source": "arXiv · 2612.51095v1",
+      "tag": "ai"
+    },
+    {
+      "title": "广东省青少年科技模型教育竞赛清远连南开赛",
+      "sum": "中国体育彩票2026年广东省青少年科技模型教育竞赛活动(以下简称“赛事”)1日在清远市连南瑶族自治县开赛，吸引来自广东省212个参赛单位的1208名运动员、351名领队和教练参加",
+      "url": "https://www.chinanews.com.cn/dwq/2027/01-02/10758848.shtml",
       "source": "中新网",
       "tag": "tech"
     },
     {
-      "title": "国际媒体热议习近平主席新年贺词：传递中华文化“光彩熠熠”的魅力",
-      "sum": "新年前夕，中国国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。多家国际媒体高度关注，报道聚焦中国2026年多领域发展成就，指出中华文化正“光彩熠熠”",
-      "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758284.shtml",
-      "source": "中新网国际",
+      "title": "习近平主席新年贺词里的科技热词，是成绩单更是动员令",
+      "sum": "时序流转，岁华新至。",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758720.shtml",
+      "source": "中新网财经",
       "tag": "tech"
     },
     {
-      "title": "从秀场到工厂 山东机器人加速“打卡上班”",
-      "sum": "在泰山不规则石阶上，足式机器人挑战陡峭台阶，模拟泰山挑山工负重转运物资，在真实山地环境中检验运动控制、环境感知和负载能力；在钢厂高炉、港口码头、高铁工地、电力巡检现场，一批机器人正",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758228.shtml",
-      "source": "中新网财经",
+      "title": "从南宋山水图到微纳米机器人 多元数字艺术呈现“情绪宇宙”",
+      "sum": "《情绪宇宙——数字艺术展》于2026年12月31日在京开幕，该展汇集中央美术学院、中国科学院、北京电影学院等高校及科研机构艺术家与跨学科创作者，以多元视角呈现前沿创作成果",
+      "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758551.shtml",
+      "source": "中新网文化",
       "tag": "tech"
     },
     {
@@ -82,72 +138,65 @@
       "tag": "tech"
     },
     {
-      "title": "理想汽车 2026 年 12 月交付 41,553 辆、全年 409,264 辆，L6 获 2026 年度增程车型销冠",
-      "sum": "2027 年 1 月 1 日，理想汽车公布 2026 年 12 月交付数据。当月，理想汽车交付新车 41,553 辆。截至 2026 年 12 月 31 日，理想汽车历史累计交付量",
-      "url": "https://www.ithome.com/1/050/708.htm",
+      "title": "已去世实况主大头照遭 Twitch 改造为抽卡表情包，官方道歉下架",
+      "sum": "经常观看 Twitch 直播的用户大多对「LUL」这一表情并不陌生。该表情以一张闭眼大笑的人脸为主体，源自已故游戏评论类 YouTube 博主 TotalBiscuit（本名 Jo",
+      "url": "https://www.ithome.com/1/050/885.htm",
       "source": "IT之家",
       "tag": "tech"
     },
     {
-      "title": "《厦门经济特区民营经济促进条例》施行 鼓励深化对台合作",
-      "sum": "厦门2027年1月1日起施行《厦门经济特区民营经济促进条例》(以下简称“条例”)。条例鼓励民营经济组织与台湾地区高等院校、科研机构、企业在先进制造、精致农业、跨境电商、闽南文创等领",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758362.shtml",
+      "title": "香港工展会消费气氛火热 醒狮舞动共贺新年",
+      "sum": "香港中华厂商联合会(简称“厂商会”)1日在香港维多利亚公园第60届工展会上，举行“瑞狮跃动·回归三十载”特别活动。30头醒狮舞动登场，与香港市民及海内外游客共贺新年，拉开香港回归祖",
+      "url": "https://www.chinanews.com.cn/dwq/2027/01-02/10758853.shtml",
       "source": "中新网",
       "tag": "fin"
     },
     {
-      "title": "“暖冰热雪 嗨游辽宁——相约十五冬”2026—2027冬游辽宁消费季在沈阳启幕",
-      "sum": "“暖冰热雪 嗨游辽宁——相约十五冬”2026—2027冬游辽宁消费季主场活动暨沈阳冰雪梦工场开幕仪式，2026年12月31日晚在沈阳棋盘山举行",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758256.shtml",
-      "source": "中新网社会",
-      "tag": "fin"
-    },
-    {
-      "title": "美国30年期贷款利率升至7.25% 创6周来最高值",
-      "sum": "美国住房金融机构房地美(Freddie Mac)当地时间12月31日公布数据显示，美国30年期固定抵押贷款平均利率升至7.25%，是自11月19日以来的最高值。该数据已经连续15周",
-      "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml",
-      "source": "中新网国际",
-      "tag": "fin"
-    },
-    {
-      "title": "轻体育带动“顺便消费”",
-      "sum": "当FISE上海站选手们在上海徐汇西岸梦中心坡道上飞舞时，这里没有检票口、没有围挡；它们与上海宝山校园里翻飞的彩绳、上海静安大宁公园罗马广场上的三人篮球，共同指向一个赛道——轻体育正",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758303.shtml",
+      "title": "1月1日起 个人消费贷等4类贷款延续享受财政贴息政策",
+      "sum": "工商银行、农业银行、中国银行等多家银行日前发布个人消费贷款贴息实施细则，从1月1日起，居民申请个人消费贷款和信用卡分期业务，符合贴息条件的消费可以享受最长1年的财政贴息。贴息比例为",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758830.shtml",
       "source": "中新网财经",
       "tag": "fin"
     },
     {
-      "title": "小鹏汇天：网传“大规模裁员”说法不属实",
-      "sum": "针对网传裁员消息，小鹏汇天方面向每日经济新闻回应称，目前公司基于研发和适航进程进行跨平台、跨产品线的内部资源优化配置，并优先在公司内部进行人才流动， 网传“大规模裁员”说法不属实 ",
-      "url": "https://www.ithome.com/1/050/666.htm",
-      "source": "IT之家",
+      "title": "上海浦东2027迎新健康走 文旅消费活动接续登场",
+      "sum": "1月1日上午，“浦东再出发奋进新征程”2027浦东新区元旦迎新健康走活动在浦东展览馆启动。来自社会各界的2027名参与者以健步走的方式迎接新年，沿途感受浦东开发开放历程和城市发展新",
+      "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758555.shtml",
+      "source": "中新网体育",
       "tag": "fin"
     },
     {
-      "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
-      "sum": "新华社快讯：习近平向瑞士新任联邦主席卡西斯致贺电",
-      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758364.shtml",
+      "title": "2026年杭州二手房网签约8.79万套",
+      "sum": "据杭州贝壳研究院1月1日发布数据，2026年杭州二手房网签约8.79万套，较2025年的8.8456万套小幅下降约0.6%，整体保持基本稳定，成交量位居近六年第三",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758762.shtml",
+      "source": "中新网财经",
+      "tag": "fin"
+    },
+    {
+      "title": "美《2026年网联汽车安全法案》成法 中国机电商会：严重关切、坚决反对",
+      "sum": "12月30日，美方将《2026年网联汽车安全法案》签署成法。该法以“国家安全”为名，行产业保护之实，对中国网联汽车及相关软硬件企业设置系统性市场准入壁垒。中国机电产品进出口商会对此",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758732.shtml",
+      "source": "中新网财经",
+      "tag": "fin"
+    },
+    {
+      "title": "元旦升旗背后的南昌：一座“英雄城”的百年倒计时与青春奔赴",
+      "sum": "题：元旦升旗背后的南昌：一座“英雄城”的百年倒计时与青春奔赴",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758876.shtml",
       "source": "中新网",
       "tag": "cn"
     },
     {
-      "title": "广州铁路警方多措并举护航元旦旅客平安出行",
-      "sum": "2027年元旦期间，铁路迎来客流高峰。广州铁路警方紧盯元旦假期客流特点，坚持提前谋划、靠前部署，统筹站车防控、线路巡护、隐患排查、便民服务等各项举措，织密立体化治安防控网，全力保障",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758308.shtml",
+      "title": "河南五市协同立法保护、开发南太行旅游资源",
+      "sum": "2027年1月1日，《安阳市南太行山区旅游发展促进条例》(简称《条例》)正式施行。这是河南省首部以山域生态空间为对象的协同立法实践，由安阳牵头，联合鹤壁、新乡、焦作、济源，统筹保护",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758701.shtml",
       "source": "中新网社会",
       "tag": "cn"
     },
     {
-      "title": "德总理默茨呼吁民众以信心和耐心迎接2027年",
-      "sum": "德国总理默茨12月31日晚发表新年致辞表示，当前世界形势充满挑战，德国国内情况也尚未达到人们所期望的状态。他呼吁民众保持信心，并对政府多一些耐心和信任",
-      "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758289.shtml",
-      "source": "中新网国际",
-      "tag": "cn"
-    },
-    {
-      "title": "广州南沙：以规则衔接探路粤港澳制度融合",
-      "sum": "广州粤港澳大湾区研究院研究员朱元冰2026年12月31日接受中新社记者专访时表示，此次中国国务院办公厅发函同意南沙相关的重大规划，进一步凸显南沙独特战略定位，为深化粤港澳协同合作指",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758181.shtml",
+      "title": "1月5日起国内航线燃油附加费将下调 买春运机票最多降低60元",
+      "sum": "记者从多家航空公司了解到，从1月5日起销售的国内航线机票，燃油附加费将进行下调，旅客购买春运机票最多可以降低60元",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758824.shtml",
       "source": "中新网财经",
       "tag": "cn"
     },
@@ -159,58 +208,65 @@
       "tag": "cn"
     },
     {
-      "title": "外籍创业者逐梦海南自贸港",
-      "sum": "随着海南自由贸易港建设不断推进，制度型开放红利持续释放，国际化营商环境不断优化，这片热带岛屿成为吸引全球创业者的热土。来自不同国家的人扎根于此，书写属于自己的逐梦故事",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758323.shtml",
+      "title": "场次稳定票价持续回落 《2026中国电影市场数据洞察》发布",
+      "sum": "2027年1月1日，猫眼研究院发布《2026中国电影市场数据洞察》。数据显示，2026 年，中国内地全年票房累计341.10亿元，总观影人次8.69亿，场均人次为近6年最低；总场次",
+      "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758524.shtml",
+      "source": "中新网文化",
+      "tag": "cn"
+    },
+    {
+      "title": "特朗普：美国和以色列对伊朗发动的军事行动“远未结束”",
+      "sum": "当地时间1月1日晚，美国总统特朗普在接受采访时表示，美国和以色列对伊朗发动的军事行动“远未结束”，并称此次军事行动将持续很长时间，“无论付出什么代价”",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758874.shtml",
       "source": "中新网",
       "tag": "intl"
     },
     {
-      "title": "70万个气球、33声钟响、1360公斤心愿彩纸……全球相继迎接2027年",
-      "sum": "2027年已在世界各地次第启幕，有人在漫天烟花中迎来零点的钟声，有人在诚挚的期许中告别旧年……",
-      "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758304.shtml",
+      "title": "我国中东部多地晴朗干燥 气温将陆续回升",
+      "sum": "中东部大部维持晴朗干燥模式 气温将陆续回升",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758834.shtml",
+      "source": "中新网社会",
+      "tag": "intl"
+    },
+    {
+      "title": "特朗普宣称打击伊朗“十分成功” 将召开新闻发布会",
+      "sum": "美国总统特朗普1日在社交媒体上宣称，将于美国东部时间2日早上9时就对伊朗“十分成功的”打击召开新闻发布会",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758847.shtml",
       "source": "中新网国际",
       "tag": "intl"
     },
     {
-      "title": "国产商用飞机C909和C919载客超5000万人次",
-      "sum": "2026年，我国国产商用飞机迎来多个重要里程碑。大飞机C919累计承运旅客突破千万人次，首次执飞国际商业航线。支线客机C909迎来商业运营十周年，已成为我国支线航空运输市场的主力机",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758273.shtml",
+      "title": "最大回撤约39%！2027年金价怎么走？最新研判→",
+      "sum": "2026年12月31日收盘，纽商所2027年2月交割的黄金期货价格报每盎司3596.70美元，上涨1.79%。但从全年看，2026年国际金价累计下跌约17%，创2013年以来最大年",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml",
       "source": "中新网财经",
       "tag": "intl"
     },
     {
-      "title": "雷挺婕获得2026女子快棋世界冠军",
-      "sum": "当地时间12月28日，2026国际棋联快棋和超快棋世锦赛在土耳其继续进行",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-29/10756363.shtml",
+      "title": "万名跑者齐聚F1赛道 2027蒸蒸日上迎新跑鸣笛开赛",
+      "sum": "2027上海嘉定半程马拉松暨蒸蒸日上迎新跑1日在上海国际赛车场鸣笛开赛。6506名选手从发车直道奔涌而出，在世界一级方程式锦标赛(F1)中国大奖赛的赛道上，用脚步写下新年的第一个“",
+      "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758645.shtml",
       "source": "中新网体育",
       "tag": "intl"
     },
     {
-      "title": "2026 年全年及 12 月汽车销量 / 交付汇总：理想超 40 万辆（实时更新）",
-      "sum": "2027 开年首日，各家汽车品牌也陆续交出了上个月和过去一年的成绩单。IT之家为大家实时更新和汇总如下。 零跑汽车： 超额达成年度百万目标，全球交付 1,003,337 辆，同比增",
-      "url": "https://www.ithome.com/1/050/695.htm",
-      "source": "IT之家",
-      "tag": "intl"
-    },
-    {
-      "title": "当学位开始“潮汐” 浙江探路均衡教育动态解法",
-      "sum": "题：当学位开始“潮汐” 浙江探路均衡教育动态解法",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758248.shtml",
-      "source": "中新网社会",
+      "title": "安徽全椒开启“儒林戏剧季”",
+      "sum": "1月1日，南京艺术学院戏剧与影视学院学生在太平古城表演《儒林市井·一梦太平》。刘鸿鹤 摄 1月1日，“锦绣·儒林戏剧季”在安徽全椒太平古城启幕。活动依托吴敬梓故里和《儒林外史》文化",
+      "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758841.shtml",
+      "source": "中新网",
       "tag": "edu"
     },
     {
-      "title": "“友谊之桥·岁和中柬”2027新年联欢晚会在金边举行",
-      "sum": "当地时间12月30日，“友谊之桥·岁和中柬”2027新年联欢晚会在柬埔寨国立理工学院举行。来自中柬两国文化教育界、民间机构代表，以及青年志愿者和当地学校师生等欢聚一堂，用丰富多彩的",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757920.shtml",
-      "source": "中新网国际",
+      "title": "“沉浸式访古”“考据式旅游”成为出游新选项 为何年轻人热衷与古人“对话”？",
+      "sum": "前不久，在浙江湖州的赵孟頫墓前，访古爱好者孙骏从包里拿出一枚自己根据《我侬词》设计的书法书签，拍照定格下一场跨越时空的相逢。孙骏是“访古游”的常客，上大学以来的6年间，她已经到访过",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758799.shtml",
+      "source": "中新网财经",
       "tag": "edu"
     },
     {
-      "title": "长春大冬会火炬传递1月1日启动 双城同步接力",
-      "sum": "长春2027第33届世界大学生冬季运动会(下称“长春大冬会”)采用长春市、吉林市双赛区办赛模式，本次火炬传递也以此为基础进行了创新优化：通过分段运行、隔点推进的实施方式，实现两地同",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-30/10757324.shtml",
+      "title": "双城接力 长春大冬会火炬完成传递",
+      "sum": "2027年1月1日，长春2027第33届世界大学生冬季运动会(下称“长春大冬会”)火炬传递在长春市、吉林市举行。冬奥冠军武大靖担任长春市主赛区第一棒火炬手，冬奥冠军李坚柔担任吉林市",
+      "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758462.shtml",
       "source": "中新网体育",
       "tag": "edu"
     },
@@ -222,23 +278,16 @@
       "tag": "edu"
     },
     {
-      "title": "郑庆华任北京理工大学党委书记",
-      "sum": "据“北京理工大学”微信公众号消息，日前，中央批准：郑庆华同志任北京理工大学党委书记，不再担任同济大学党委书记职务。12月31日，北京理工大学召开教师干部会议。受中央组织部领导同志委",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-31/10757760.shtml",
+      "title": "拓宽成才路径 浙江综合高中改革试点走向“深水区”",
+      "sum": "题：拓宽成才路径 浙江综合高中改革试点走向“深水区”",
+      "url": "https://www.chinanews.com.cn/edu/2027/01-01/10758761.shtml",
       "source": "中新网教育",
       "tag": "edu"
     },
     {
-      "title": "山东国风演艺“添彩”跨年夜 游客“入戏”启新岁",
-      "sum": "“2026年，我演了300多场《趵突夜画》。跨年夜，我想借这台演出把济南名士的才情风骨、泉城的文化温度传递给观众。”2026年12月31日晚，“云雾润蒸”的趵突泉畔，演员靳沁颖身着",
-      "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758360.shtml",
-      "source": "中新网",
-      "tag": "cul"
-    },
-    {
-      "title": "博物馆也这么“卷”！72个跨年特展抢客，快来长三角享受文化盛宴",
-      "sum": "上海博物馆“大音希声：八大山人诞辰四百周年书画艺术大展”爆了！开展三天，展览日均参观者超过1.5万人次",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758292.shtml",
+      "title": "杭州：民众赏“古”登高迎新年",
+      "sum": "1月1日，杭州大兜路历史文化街区吸引大量民众。王逸飞 摄 中新网杭州1月1日电(记者 王逸飞)2027年元旦假期首日，中国各地民众以多样方式迎接新年。在浙江杭州，大量游人选择用一场",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758757.shtml",
       "source": "中新网社会",
       "tag": "cul"
     },
@@ -250,87 +299,94 @@
       "tag": "cul"
     },
     {
-      "title": "回眸2026 中国人的文化生活蒸蒸日上",
-      "sum": "2026年，中国人的生活里充盈着文化之美，烟火日常里有诗，也有远方。从文博场馆到影院剧院，从家门口的文化馆到旅途中的目的地，这一年，中国人的文化生活正从观看走向深度参与、亲身体验。",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758276.shtml",
+      "title": "广西柳州原创彩调剧《刘三姐》惠民演出“搬”进公园",
+      "sum": "1月1日，柳州原创彩调剧《刘三姐》惠民演出在广西柳州市鱼峰公园歌仙广场歌圩大舞台上演。演出把剧场“搬”进被誉为“全国山歌圣地”的鱼峰山，让游客和市民沉浸式感受柳州风情",
+      "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758752.shtml",
       "source": "中新网文化",
       "tag": "cul"
     },
     {
-      "title": "2027北京新年倒计时活动举办 钟鼓齐鸣上演“时间接力”",
-      "sum": "2026年12月31日晚，2027北京新年倒计时活动在大钟寺古钟博物馆、八达岭长城双会场举办。活动以“钟鼓齐鸣、京彩启程”为主题，大钟寺古钟博物馆内一声钟响，八达岭长城下八声鼓应，",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758325.shtml",
-      "source": "中新网",
+      "title": "第十一届全国医务人员摄影大展在湘启幕",
+      "sum": "2026年12月31日，“我遇见最美的光”第十一届全国医务人员摄影大展在长沙启幕，来自卫生健康、摄影文艺、行业媒体的各界嘉宾、获奖代表齐聚一堂，共赏艺术佳作，共探医院人文建设的发展",
+      "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758329.shtml",
+      "source": "中新网健康",
       "tag": "cul"
     },
     {
-      "title": "中国男足公布2027年第一期集训名单",
-      "sum": "中国足球协会12月31日公布了中国男足国家队2027年第一期集训名单，共有28名球员入选。在U17世界杯上表现出色的年轻前锋赵松源在列，王钰栋、韦世豪缺席",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758123.shtml",
-      "source": "中新网体育",
-      "tag": "sport"
-    },
-    {
-      "title": "周秦故里迎新年 陕西宝鸡万人联动健步行",
-      "sum": "“周秦故里 活力新城”2027宝鸡全民健身大联动主会场健步行活动31日在宝鸡市行政中心南广场启幕，2100余名市民沿着渭河健身长廊迈步前行，以健身运动的形式辞旧迎新",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758112.shtml",
-      "source": "中新网体育",
-      "tag": "sport"
-    },
-    {
-      "title": "四省区八城雪地争锋 东北地区雪地足球赛在沈阳稻梦小镇开赛",
-      "sum": "雪地赛场内，球鞋踩雪咯吱作响，队员急停变向时雪花四溅，有人脚底打滑随即起身再抢，场边呐喊声此起彼伏。2026年12月31日下午，2026—2027东北地区雪地足球赛暨辽宁省沈阳市第",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758098.shtml",
-      "source": "中新网体育",
-      "tag": "sport"
-    },
-    {
-      "title": "述评：从亚运赛场到街头巷尾，浙江体育书写双向生长",
-      "sum": "在爱知·名古屋亚运会的泳池边，浙江健儿触壁冲线，协力刷新境外亚运参赛战绩；在黄龙体育中心看台上，4万余名观众在绿茵场旁加油呐喊；傍晚的县城体育馆里，普通人换下工装，披上家乡球衣踏上",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758078.shtml",
-      "source": "中新网体育",
-      "tag": "sport"
-    },
-    {
-      "title": "宁夏“十五五”夯实青训根基 推行“168”模式布局百个训练点",
-      "sum": "12月31日，记者从宁夏回族自治区体育局获悉，“十五五”期间，宁夏将从完善培养体系、深化体教融合、搭建赛事平台、强化基础保障四方面发力，健全青少年体育后备人才培育链条，为竞技体育长",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758039.shtml",
-      "source": "中新网体育",
-      "tag": "sport"
-    },
-    {
-      "title": "北京白塔寺上演民族音乐会 民众在经典旋律中辞旧迎新",
-      "sum": "由北京市白塔寺管理处主办的“樂在妙应”迎新年民族音乐会12月31日晚在妙应寺白塔下奏响。观众在汉族、蒙古族、藏族等民族音乐的雅韵中，奔赴一场传统与现代交织的跨年之约",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758309.shtml",
-      "source": "中新网社会",
-      "tag": "life"
-    },
-    {
-      "title": "5个健康提醒转给家人 出现这些症状需警惕",
-      "sum": "冬春季是流感等急性呼吸道传染病、诺如病毒胃肠炎、食源性疾病、一氧化碳中毒及低温相关健康风险的高发期。以下从五方面提示主要表现和防护建议",
-      "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758293.shtml",
-      "source": "中新网健康",
-      "tag": "life"
-    },
-    {
-      "title": "上海约谈滴滴、享道、T3、曹操、高德等 10 家重点网约车及聚合平台，规范计价、加价、抽成与费用公示",
-      "sum": "今日上午，上海市交通委会同市公安局、市市场监管局约谈滴滴、享道、T3、曹操、高德等 10 家重点网约车与聚合平台。 上海市交通委要求各平台以提升市民出行体验为目标，压实主体责任。会",
-      "url": "https://www.ithome.com/1/050/667.htm",
+      "title": "演员徐娇吐槽“电影票买错场次不给改签，哪怕是后天的票”，网友直呼“霸王条款”引发共鸣",
+      "sum": "今天下午，演员徐娇在微博晒出自己的电影票购买记录，吐槽电影票改签规则：“哪怕是后天的电影票，发现买错场次了，都不给改签。” 徐娇晒出的订单截图显示，该订单不支持改签、不支持退票。随",
+      "url": "https://www.ithome.com/1/050/815.htm",
       "source": "IT之家",
-      "tag": "life"
+      "tag": "cul"
     },
     {
-      "title": "送单路上突发车辆故障，谁来为骑手提供稳定应急救援？",
-      "sum": "既要处理待送订单，也要寻找维修渠道",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758299.shtml",
+      "title": "长安一杆启新岁 斯诺克赛事东风渐盛",
+      "sum": "2027西安斯诺克大师挑战赛1日在陕西省体育馆开赛。奥沙利文、特鲁姆普、塞尔比、威廉姆斯、威尔逊等顶尖选手齐聚古城，在新年首日上演巅峰对决。胜负之外，亦展现出斯诺克在东方市场的发展",
+      "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758793.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "2026 年汽车销量 / 交付榜出炉：比亚迪 460 万辆再夺冠，零跑狂飙增长 68% 新势力一哥",
+      "sum": "2027 年第一天，一大批汽车厂商 / 品牌已经公布了 2026 全年汽车销量 / 交付数据，IT之家为大家汇总榜单如下（截至发稿，官方未公布全年数据的不计入统计）： 从目前数据来",
+      "url": "https://www.ithome.com/1/050/835.htm",
+      "source": "IT之家",
+      "tag": "sport"
+    },
+    {
+      "title": "全国新年登高健身大会（广东省主会场）在佛山西樵山启幕",
+      "sum": "2027年全国新年登高健身大会(广东省主会场)活动1日在佛山西樵山北牌坊启幕",
+      "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758727.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "从地质宫到冰雪赛道：一支火炬里的吉林“传承接力”",
+      "sum": "题：从地质宫到冰雪赛道：一支火炬里的吉林“传承接力”",
+      "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758699.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "粤港澳大湾区女子半程马拉松在广州增城开跑",
+      "sum": "2027粤港澳大湾区女子半程马拉松1日在广州市增城区开跑。来自全国各地的女性跑者迎着新年第一缕晨光，分批从起跑线涌出，汇成一道跃动的粉色风景线",
+      "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758666.shtml",
+      "source": "中新网体育",
+      "tag": "sport"
+    },
+    {
+      "title": "“百万抗癌针”有了医保报销 患者能省多少钱？哪些人能用上？",
+      "sum": "作为新版医保目录最受关注的创新疗法之一——CAR#8209;T，也就是嵌合抗原受体T细胞治疗药品也首次被纳入国家基本医保。昨天，多名接受治疗的患者拿到了CAR-T医保治疗“账单”，",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758805.shtml",
       "source": "中新网社会",
       "tag": "life"
     },
     {
-      "title": "聚焦“数智孪生·人机共生” 专家学者建言医防融合全程管理",
-      "sum": "“梳理生命历程，我们追求的是更长的健康寿命，更少的失能痛苦，实现有质量、有尊严的老年生活。”四川省人民医院主任医师刘玉萍近日在一场会议上表示",
-      "url": "https://www.chinanews.com.cn/jk/2026/12-31/10758247.shtml",
+      "title": "这些常见药千万别随便乱吃！严重时可能危及生命",
+      "sum": "“抗菌药物=消炎药”吗？",
+      "url": "https://www.chinanews.com.cn/jk/2027/01-02/10758798.shtml",
       "source": "中新网健康",
+      "tag": "life"
+    },
+    {
+      "title": "军属电子凭证让优待服务和实惠触手可及",
+      "sum": "为贯彻落实《中华人民共和国军人地位和权益保障法》有关要求，从今天(1月1日)开始，正式启用军人家属证",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758789.shtml",
+      "source": "中新网社会",
+      "tag": "life"
+    },
+    {
+      "title": "浙江医疗观察：优质资源如何在基层扎根",
+      "sum": "十年前，浙江宁波慈溪市龙山医院由社区卫生服务中心和卫生院整合组建，基础薄弱、服务能力有限。如今，这家医院已成长为二级甲等综合医院，越来越多患者能够在当地得到及时救治",
+      "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758767.shtml",
+      "source": "中新网健康",
+      "tag": "life"
+    },
+    {
+      "title": "（走进中国乡村）飞天鳌鱼带火古村夜游 安徽唐模留住八方游客",
+      "sum": "题：飞天鳌鱼带火古村夜游 安徽唐模留住八方游客",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758784.shtml",
+      "source": "中新网社会",
       "tag": "life"
     }
   ]
